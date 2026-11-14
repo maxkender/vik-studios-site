@@ -76,7 +76,11 @@ function initNav() {
     setMenu(false);
     if (scrollToTarget(hash)) {
       e.preventDefault();
-      history.replaceState(null, '', hash === '#top' ? location.pathname : hash);
+      try {
+        history.replaceState(null, '', hash === '#top' ? location.pathname : hash);
+      } catch {
+        /* sandboxed frames may refuse history changes — the scroll already happened */
+      }
     }
   });
 
