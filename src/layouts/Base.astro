@@ -1,18 +1,24 @@
 ---
 import '@fontsource-variable/plus-jakarta-sans/wght.css';
+import '@fontsource-variable/geist-mono/wght.css';
 import '../styles/global.css';
 import Sprite from '../components/Sprite.astro';
-import { site, localePath, type Locale } from '../config';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import { site, href, type Locale, type PageKey } from '../config';
+import { t } from '../content';
 
 interface Props {
   locale: Locale;
+  /** Which page this is; omit for pages outside the main set (404). */
+  page?: PageKey;
   title: string;
   description: string;
-  /** Path of this page without locale prefix, e.g. '' for home. */
   noindex?: boolean;
 }
-const { locale, title, description, noindex = false } = Astro.props;
-const canonical = new URL(localePath[locale], site.url).href;
+const { locale, page, title, description, noindex = false } = Astro.props;
+const c = t(locale);
+const url = (l: Locale) => new URL(href(l, page ?? 'home'), site.url).href;
 const ogImage = new URL('/og.png', site.url).href;
 
 const jsonLd = {
@@ -22,6 +28,7 @@ const jsonLd = {
   legalName: site.legalName,
   url: site.url,
   logo: new URL('/icon-512.png', site.url).href,
+  slogan: c.footer.tagline,
   email: site.email,
   sameAs: [site.appStoreDeveloper[locale], ...Object.values(site.socials).filter(Boolean)],
 };
@@ -35,22 +42,26 @@ const jsonLd = {
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
-    <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="en" href={new URL(localePath.en, site.url).href} />
-    <link rel="alternate" hreflang="fr" href={new URL(localePath.fr, site.url).href} />
-    <link rel="alternate" hreflang="x-default" href={new URL(localePath.en, site.url).href} />
+    {page && (
+      <Fragment>
+        <link rel="canonical" href={url(locale)} />
+        <link rel="alternate" hreflang="en" href={url('en')} />
+        <link rel="alternate" hreflang="fr" href={url('fr')} />
+        <link rel="alternate" hreflang="x-default" href={url('en')} />
+      </Fragment>
+    )}
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#00113D" />
+    <meta name="theme-color" content="#000A26" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
+    {page && <meta property="og:url" content={url(locale)} />}
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -61,18 +72,17 @@ const jsonLd = {
     <meta name="twitter:image" content={ogImage} />
 
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
-
     <script is:inline>
-      (function () {
-        var d = document.documentElement;
-        d.classList.remove('no-js');
-        d.classList.add('js');
-      })();
+      document.documentElement.classList.replace('no-js', 'js');
     </script>
   </head>
   <body>
     <Sprite />
-    <slot />
+    <Nav locale={locale} page={page} c={c} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer locale={locale} page={page} c={c} />
     <script>
       import '../scripts/main';
     </script>

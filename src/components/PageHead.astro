@@ -1,0 +1,19 @@
+---
+import Mark from './Mark.astro';
+
+interface Props {
+  label: string;
+  title: string;
+  intro?: string;
+}
+const { label, title, intro } = Astro.props;
+---
+
+<header class="pagehead" id="top">
+  <div class="pagehead__mark" aria-hidden="true"><Mark pad={0} /></div>
+  <div class="wrap">
+    <p class="label">{label}</p>
+    <h1 class="pagehead__title">{title}</h1>
+    {intro && <p class="pagehead__intro">{intro}</p>}
+  </div>
+</header>

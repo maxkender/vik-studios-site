@@ -2,66 +2,179 @@ import type { Content } from './en';
 
 const fr: Content = {
   meta: {
-    title: 'Vik Studios — Deux fondateurs. Un million de téléchargements.',
-    description:
-      'Vik Studios est un studio d’apps mobiles AI-native : plus d’un million de téléchargements, 1 M$ d’ARR cumulé et des utilisateurs dans 40 pays, avec Sophia, Micabo et UnSwipe.',
+    home: {
+      title: 'Vik Studios — Nous créons les apps que vous aimez',
+      description:
+        'Vik Studios est un petit studio d’apps parisien. Nous concevons, développons et faisons grandir des apps mobiles disponibles en 26 langues, utilisées dans plus de 40 pays.',
+    },
+    apps: {
+      title: 'Nos apps — Vik Studios',
+      description: 'Sophia, Micabo et UnSwipe : les apps mobiles conçues, développées et portées par Vik Studios.',
+    },
+    about: {
+      title: 'Qui sommes-nous — Vik Studios',
+      description: 'Un petit studio d’apps parisien, autofinancé et rentable, fondé par deux étudiants d’HEC Paris.',
+    },
+    work: {
+      title: 'Travailler avec nous — Vik Studios',
+      description: 'Partenariats, presse et talents : comment joindre Vik Studios.',
+    },
   },
   nav: {
-    numbers: 'Chiffres',
     apps: 'Apps',
-    studio: 'Studio',
-    contact: 'Contact',
+    about: 'Qui sommes-nous',
+    work: 'Travailler avec nous',
     menu: 'Menu',
     close: 'Fermer',
     switchLabel: 'Switch to English',
     skip: 'Aller au contenu',
   },
-  hero: {
-    eyebrow: 'Studio d’apps AI-native',
-    title: ['Deux fondateurs.', 'Un million de téléchargements.'],
-    sub: 'Nous créons des apps mobiles avec l’IA à chaque étape — et les gens continuent de les télécharger. Trois apps, 40 pays, 1 M$ d’ARR cumulé.',
-    primary: 'Voir les apps',
-    secondary: 'Nous écrire',
-    hintDrag: 'Allez-y. Lancez-les.',
-    hintTap: 'Touchez-les. Elles sautent.',
-    pills: [
-      { value: '1M+', label: 'téléchargements' },
-      { value: '1 M$', label: 'd’ARR' },
-      { value: '40', label: 'pays' },
+  home: {
+    eyebrow: 'Studio d’apps · Paris',
+    title: ['Nous créons les apps', 'que vous aimez'],
+    intro:
+      'Vik Studios est un petit studio d’apps parisien. Nous concevons, développons et faisons grandir des apps mobiles disponibles en 26 langues, utilisées dans plus de 40 pays. Autofinancé, rentable, et ce n’est que le début.',
+    primary: 'Voir nos apps',
+    secondary: 'Travailler avec nous',
+    stats: [
+      { value: '500k+', label: 'téléchargements' },
+      { value: '40+', label: 'pays' },
+      { value: '26', label: 'langues' },
+      { value: '4,7★', label: 'pour Sophia' },
+      { value: '0 €', label: 'levés' },
     ],
-  },
-  numbers: {
-    label: 'En chiffres',
-    rows: [
-      { prefix: '', value: 1000000, suffix: '+', label: 'téléchargements', note: 'et ça continue' },
-      { prefix: '', value: 1000000, suffix: ' $', label: 'd’ARR cumulé', note: 'sur trois apps' },
-      { prefix: '', value: 40, suffix: '', label: 'pays', note: 'où nos apps sont utilisées' },
-    ],
-  },
-  apps: {
-    label: 'Les apps',
-    title: ['Trois apps.', 'Faites maison.'],
-    store: 'App Store',
-    items: {
-      sophia: 'La culture générale, au quotidien',
-      micabo: 'Réviser avec l’IA',
-      unswipe: 'Les réseaux, sans le scroll',
+    apps: {
+      label: 'Nos apps',
+      title: 'Trois apps, faites maison.',
+      cta: 'Voir toutes les apps',
+      open: 'Découvrir',
+    },
+    who: {
+      label: 'Qui sommes-nous',
+      title: 'Autofinancé, rentable, et ce n’est que le début.',
+      text: 'Nous sommes Adrien et Maximilien. Nous avons lancé Vik Studios pendant nos études à HEC Paris et nous le menons toujours de la même façon : une petite équipe, proche du produit, qui répond à celles et ceux qui utilisent nos apps plutôt qu’à des investisseurs.',
+      cta: 'Notre histoire',
+    },
+    cta: {
+      title: 'Un projet en tête ?',
+      text: 'Partenariats, presse, ou envie de construire avec nous.',
+      button: 'Travailler avec nous',
     },
   },
-  studio: {
-    label: 'Le studio',
-    title: 'On préfère livrer que pitcher.',
-    text: 'Vik Studios, c’est Adrien et Maximilien, deux étudiants d’HEC Paris qui créent des apps grand public avec l’IA à chaque étape. Pas de bureau. Pas de roadmap en cinquante slides. Des produits, sortis vite, puis affinés par celles et ceux qui les utilisent.',
-    role: 'Co-fondateur',
+  apps: {
+    label: 'Nos apps',
+    title: 'Des apps auxquelles on revient.',
+    intro:
+      'Chaque app Vik part d’un besoin simple, du quotidien, et elle est conçue, développée et portée par la même petite équipe.',
+    download: 'Télécharger dans l’',
+    store: 'App Store',
+    getPlay: 'Disponible sur',
+    play: 'Google Play',
+    items: {
+      sophia: {
+        category: 'Éducation',
+        line: 'La culture générale, au quotidien',
+        tagline: 'La culture générale, dix minutes par jour.',
+        description:
+          'Des leçons courtes en histoire, sciences, philosophie, géopolitique ou économie. Chacune se termine par un quiz, pour retenir l’essentiel.',
+        features: ['Des centaines de leçons', 'Un quiz après chaque cours', 'Notée 4,7★ sur l’App Store'],
+      },
+      micabo: {
+        category: 'Éducation · IA',
+        line: 'Réviser avec l’IA',
+        tagline: 'Vos cours, transformés en fiches et en cartes de révision.',
+        description:
+          'Importez un PDF, une photo du tableau ou une vidéo. Micabo rédige la fiche, crée les cartes et planifie vos révisions jusqu’au jour de l’examen.',
+        features: ['Import PDF, photo, Word ou YouTube', 'Fiches et cartes générées par l’IA', 'Répétition espacée et mode examen'],
+      },
+      unswipe: {
+        category: 'Productivité',
+        line: 'Les réseaux, sans le scroll',
+        tagline: 'Vos réseaux sociaux, sans le défilement infini.',
+        description:
+          'UnSwipe retire les Reels, les Shorts et les fils « Pour toi » d’Instagram, TikTok, YouTube et X. Vos messages et vos abonnements, eux, ne changent pas.',
+        features: ['Reels, Shorts et « Pour toi » masqués', 'Des réglages application par application', 'Un mode strict pour tenir dans la durée'],
+      },
+    },
   },
-  contact: {
-    label: 'Contact',
-    title: 'Une idée en tête ?',
-    text: 'Presse, partenariats ou idée folle. Tout arrive dans la même boîte mail.',
-    copy: 'Copier l’adresse',
-    copied: 'Copié',
+  about: {
+    label: 'Qui sommes-nous',
+    title: 'Un petit studio parisien, qui construit pour le monde entier.',
+    intro:
+      'Vik Studios est un petit studio d’apps parisien. Nous concevons, développons et faisons grandir des apps mobiles disponibles en 26 langues, utilisées dans plus de 40 pays. Autofinancé, rentable, et ce n’est que le début.',
+    story: {
+      title: 'Deux fondateurs, une même façon de travailler.',
+      text: [
+        'Nous sommes Adrien et Maximilien. Nous avons lancé Vik Studios pendant nos études à HEC Paris, avec une idée simple : créer des apps que nous garderions vraiment sur nos propres téléphones.',
+        'Nous faisons tout nous-mêmes, du premier croquis à la mise en ligne sur l’App Store. Ensuite, nous restons aux côtés de chaque app : nous lisons les avis, nous observons les usages et nous publions des améliorations chaque semaine.',
+      ],
+    },
+    principles: {
+      label: 'Notre façon de faire',
+      title: 'Quatre choses auxquelles nous tenons.',
+      items: [
+        {
+          title: 'Petit, par choix',
+          text: 'Deux fondateurs, aucun intermédiaire. Ceux qui conçoivent une app sont ceux qui répondent à ses utilisateurs.',
+        },
+        {
+          title: 'L’IA à chaque étape',
+          text: 'Nous utilisons l’IA pour la recherche, le design, le code et la traduction. Elle donne à une petite équipe la portée d’une grande.',
+        },
+        {
+          title: 'International dès le premier jour',
+          text: 'Nos apps sont disponibles en 26 langues et utilisées dans plus de 40 pays.',
+        },
+        {
+          title: 'Autofinancé',
+          text: '0 € levés. Le studio est rentable, ce qui nous laisse libres de construire ce que nos utilisateurs demandent.',
+        },
+      ],
+    },
+    timeline: {
+      label: 'Jusqu’ici',
+      title: 'Une année, trois apps.',
+      items: [
+        { date: 'Avril 2026', text: 'Sophia arrive sur l’App Store.' },
+        { date: 'Septembre 2026', text: 'Lancement de Micabo.' },
+        { date: 'Octobre 2026', text: 'Lancement d’UnSwipe.' },
+        { date: 'Aujourd’hui', text: 'Plus de 500 000 téléchargements, dans plus de 40 pays.' },
+      ],
+    },
+    founders: {
+      label: 'Les fondateurs',
+      title: 'L’équipe.',
+      role: 'Co-fondateur',
+    },
+  },
+  work: {
+    label: 'Travailler avec nous',
+    title: 'Construisons quelque chose ensemble.',
+    intro:
+      'Nous sommes une petite équipe, alors nous faisons simple : dites-nous qui vous êtes et ce que vous avez en tête. Nous lisons tout.',
+    lanes: [
+      {
+        title: 'Partenariats',
+        text: 'Marques, écoles, créateurs et partenaires de distribution qui veulent toucher nos utilisateurs, ou proposer l’une de nos apps aux leurs.',
+      },
+      {
+        title: 'Presse',
+        text: 'Vous écrivez sur les apps grand public, les produits conçus avec l’IA ou les fondateurs étudiants ? Parlons-en.',
+      },
+      {
+        title: 'Nous rejoindre',
+        text: 'Nous aimons rencontrer des designers, des développeurs et des profils growth qui livrent. Envoyez-nous ce que vous avez construit.',
+      },
+    ],
+    contact: {
+      title: 'Écrivez-nous',
+      text: 'Une seule adresse pour tout. C’est Maximilien qui répond.',
+      copy: 'Copier l’adresse',
+      copied: 'Copié',
+    },
   },
   footer: {
+    tagline: 'Nous créons les apps que vous aimez',
     rights: 'Tous droits réservés.',
     developer: 'App Store',
     top: 'Retour en haut',

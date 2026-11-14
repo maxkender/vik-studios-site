@@ -1,0 +1,50 @@
+---
+import { storeData, type AppSlug } from '../data/apps';
+import type { Locale } from '../config';
+import type { Content } from '../content/en';
+
+interface Props {
+  slug: AppSlug;
+  name: string;
+  locale: Locale;
+  c: Content;
+  /** Compact text links instead of badges. */
+  compact?: boolean;
+}
+const { slug, name, locale, c, compact = false } = Astro.props;
+const store = storeData(slug, locale);
+---
+
+{compact ? (
+  <div class="storelinks">
+    <a href={store.url} target="_blank" rel="noopener" aria-label={`${name} — ${c.apps.store}`}>
+      <svg class="ico" aria-hidden="true"><use href="#i-apple" /></svg>
+      {c.apps.store}
+    </a>
+    {store.play && (
+      <a href={store.play} target="_blank" rel="noopener" aria-label={`${name} — ${c.apps.play}`}>
+        <svg class="ico" aria-hidden="true"><use href="#i-play" /></svg>
+        {c.apps.play}
+      </a>
+    )}
+  </div>
+) : (
+  <div class="badges">
+    <a class="badge" href={store.url} target="_blank" rel="noopener" aria-label={`${name} — ${c.apps.download}${c.apps.store}`}>
+      <svg aria-hidden="true"><use href="#i-apple" /></svg>
+      <span>
+        <small>{c.apps.download}</small>
+        <b>{c.apps.store}</b>
+      </span>
+    </a>
+    {store.play && (
+      <a class="badge" href={store.play} target="_blank" rel="noopener" aria-label={`${name} — ${c.apps.getPlay} ${c.apps.play}`}>
+        <svg aria-hidden="true"><use href="#i-play" /></svg>
+        <span>
+          <small>{c.apps.getPlay}</small>
+          <b>{c.apps.play}</b>
+        </span>
+      </a>
+    )}
+  </div>
+)}

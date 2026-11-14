@@ -1,8 +1,7 @@
 /**
- * Page behaviours: navigation, the hero pit, number count-up,
- * the app-icon tilt, section reveals and the copy-address button.
+ * Page behaviours: navigation, the hero's pointer parallax, the app-icon tilt,
+ * section reveals and the copy-address button. No dependencies.
  */
-import { initPit } from './pit';
 
 const $ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = document) => root.querySelector<T>(sel);
 const $$ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = document) => [
@@ -33,73 +32,33 @@ function setMenu(open: boolean) {
   if (label) label.textContent = (open ? label.dataset.close : label.dataset.open) ?? '';
 }
 burger?.addEventListener('click', () => setMenu(burger.getAttribute('aria-expanded') !== 'true'));
-menu?.addEventListener('click', (e) => {
-  if ((e.target as Element).closest('a')) setMenu(false);
-});
 addEventListener('keydown', (e) => {
   if (e.key === 'Escape') setMenu(false);
 });
-matchMedia('(min-width: 861px)').addEventListener('change', () => setMenu(false));
+matchMedia('(min-width: 901px)').addEventListener('change', () => setMenu(false));
 
-/* Hero pit ---------------------------------------------------------------- */
-const pit = $('[data-pit]');
-if (pit) {
-  // Let the headline land first, then drop everything in.
-  const go = () => setTimeout(() => initPit(pit), 350);
-  if (document.readyState === 'complete') go();
-  else addEventListener('load', go, { once: true });
-}
-
-/* Numbers count up once, when they come into view ------------------------- */
-function countUp(el: HTMLElement) {
-  const target = Number(el.dataset.count);
-  const out = $('[data-count-value]', el);
-  if (!out || !Number.isFinite(target)) return;
-  const locale = el.dataset.locale || 'en';
-  const format = (n: number) => Math.round(n).toLocaleString(locale);
-  const duration = target > 1000 ? 1900 : 1100;
-  const t0 = performance.now();
-  const step = (now: number) => {
-    const p = Math.min(1, (now - t0) / duration);
-    const eased = 1 - Math.pow(1 - p, 4);
-    out.textContent = format(target * eased);
-    if (p < 1) requestAnimationFrame(step);
-  };
-  requestAnimationFrame(step);
-}
-
-/* Reveals ----------------------------------------------------------------- */
-if (!reduce && 'IntersectionObserver' in window) {
-  const targets = $$('.number, .lineup__head, .lineup__list > li, .studio__grid > *, .contact__inner > *');
-  targets.forEach((el) => {
-    el.classList.add('reveal');
-    // siblings come in one after the other
-    const index = [...(el.parentElement?.children ?? [])].indexOf(el);
-    el.style.transitionDelay = `${Math.min(index, 4) * 90}ms`;
+/* Hero: the logo and the apps around it shift slightly with the pointer ---- */
+const hero = $('[data-hero]');
+const orbit = $('[data-orbit]');
+if (hero && orbit && fine && !reduce) {
+  const layers = $$('[data-depth]', orbit).map((el) => ({ el, depth: Number(el.dataset.depth) || 0 }));
+  const RANGE = 16; // px at depth 1
+  hero.addEventListener('pointermove', (e) => {
+    const r = hero.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    for (const { el, depth } of layers) {
+      el.style.translate = `${(x * depth * RANGE * 2).toFixed(1)}px ${(y * depth * RANGE * 2).toFixed(1)}px`;
+    }
   });
-  const io = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        const el = entry.target as HTMLElement;
-        el.classList.add('is-in');
-        io.unobserve(el);
-        const counter = el.matches('.number') ? $('[data-count]', el) : null;
-        if (counter) countUp(counter);
-      }
-    },
-    { rootMargin: '0px 0px -10% 0px' },
-  );
-  targets.forEach((el) => io.observe(el));
+  hero.addEventListener('pointerleave', () => layers.forEach(({ el }) => (el.style.translate = '0px 0px')));
 }
 
-/* App icons lean towards the pointer; the section takes their colour ------ */
-const lineup = $('[data-lineup]');
-if (lineup && fine && !reduce) {
-  $$('[data-tilt]', lineup).forEach((card) => {
+/* App icons lean towards the pointer -------------------------------------- */
+if (fine && !reduce) {
+  $$('[data-tilt]').forEach((card) => {
     const icon = $('.appcard__icon', card);
     if (!icon) return;
-    card.addEventListener('pointerenter', () => lineup.style.setProperty('--flood', `${card.dataset.color}55`));
     card.addEventListener('pointermove', (e) => {
       const r = icon.getBoundingClientRect();
       const x = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
@@ -110,23 +69,34 @@ if (lineup && fine && !reduce) {
       card.style.setProperty('--gy', `${y * 100}%`);
     });
     card.addEventListener('pointerleave', () => {
-      lineup.style.removeProperty('--flood');
       card.style.setProperty('--ry', '0deg');
       card.style.setProperty('--rx', '0deg');
     });
   });
 }
 
-/* Remember an explicit language choice ------------------------------------ */
-$$('[data-locale]').forEach((link) =>
-  link.addEventListener('click', () => {
-    try {
-      localStorage.setItem('vik-locale', link.dataset.locale!);
-    } catch {
-      /* storage unavailable */
-    }
-  }),
-);
+/* Sections fade up as they enter the screen ------------------------------- */
+const reveals = $$('[data-reveal]');
+if ('IntersectionObserver' in window) {
+  reveals.forEach((el) => {
+    // siblings come in one after the other
+    const index = [...(el.parentElement?.children ?? [])].indexOf(el);
+    el.style.transitionDelay = `${Math.min(index, 4) * 80}ms`;
+  });
+  const io = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add('is-in');
+        io.unobserve(entry.target);
+      }
+    },
+    { rootMargin: '0px 0px -8% 0px' },
+  );
+  reveals.forEach((el) => io.observe(el));
+} else {
+  reveals.forEach((el) => el.classList.add('is-in'));
+}
 
 /* Copy the contact address ------------------------------------------------ */
 const copy = $<HTMLButtonElement>('[data-copy]');
@@ -138,7 +108,7 @@ if (copy) {
       copy.textContent = copy.dataset.copied!;
       setTimeout(() => (copy.textContent = label), 2000);
     } catch {
-      /* clipboard refused — the address is on screen right above */
+      /* clipboard refused — the address is on the button right next to this one */
     }
   });
 }

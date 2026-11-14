@@ -1,18 +1,19 @@
 ---
 import Logo from './Logo.astro';
-import { localePath, type Locale } from '../config';
+import { href, type Locale, type PageKey } from '../config';
 import type { Content } from '../content/en';
 
 interface Props {
   locale: Locale;
+  page?: PageKey;
   c: Content;
 }
-const { locale, c } = Astro.props;
+const { locale, page, c } = Astro.props;
 const other: Locale = locale === 'en' ? 'fr' : 'en';
-const links = [
-  { href: '#numbers', label: c.nav.numbers },
-  { href: '#apps', label: c.nav.apps },
-  { href: '#studio', label: c.nav.studio },
+const links: { key: PageKey; label: string }[] = [
+  { key: 'apps', label: c.nav.apps },
+  { key: 'about', label: c.nav.about },
+  { key: 'work', label: c.nav.work },
 ];
 ---
 
@@ -20,20 +21,22 @@ const links = [
 
 <header class="nav" data-nav>
   <div class="nav__bar wrap">
-    <a class="nav__logo" href={localePath[locale]} aria-label="Vik Studios">
+    <a class="nav__logo" href={href(locale)} aria-label="Vik Studios">
       <Logo />
     </a>
 
     <nav class="nav__links" aria-label={c.nav.menu}>
-      {links.map((l) => <a href={l.href}>{l.label}</a>)}
+      {links.slice(0, 2).map((l) => (
+        <a href={href(locale, l.key)} aria-current={page === l.key ? 'page' : undefined}>{l.label}</a>
+      ))}
     </nav>
 
     <div class="nav__right">
-      <a class="lang" href={localePath[other]} hreflang={other} lang={other} aria-label={c.nav.switchLabel} data-locale={other}>
+      <a class="lang" href={href(other, page)} hreflang={other} lang={other} aria-label={c.nav.switchLabel}>
         <span class:list={{ 'is-on': locale === 'en' }}>EN</span>
         <span class:list={{ 'is-on': locale === 'fr' }}>FR</span>
       </a>
-      <a class="btn btn--sm nav__cta" href="#contact">{c.nav.contact}</a>
+      <a class="btn btn--sm nav__cta" href={href(locale, 'work')}>{c.nav.work}</a>
       <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-burger>
         <span class="sr-only" data-open={c.nav.menu} data-close={c.nav.close}>{c.nav.menu}</span>
         <i aria-hidden="true"></i>
@@ -45,9 +48,11 @@ const links = [
 
 <div class="menu" id="menu" data-menu inert>
   <nav class="menu__links" aria-label={c.nav.menu}>
-    {[...links, { href: '#contact', label: c.nav.contact }].map((l) => <a href={l.href}>{l.label}</a>)}
+    {links.map((l) => (
+      <a href={href(locale, l.key)} aria-current={page === l.key ? 'page' : undefined}>{l.label}</a>
+    ))}
   </nav>
-  <a class="lang" href={localePath[other]} hreflang={other} lang={other} aria-label={c.nav.switchLabel} data-locale={other}>
+  <a class="lang" href={href(other, page)} hreflang={other} lang={other} aria-label={c.nav.switchLabel}>
     <span class:list={{ 'is-on': locale === 'en' }}>EN</span>
     <span class:list={{ 'is-on': locale === 'fr' }}>FR</span>
   </a>

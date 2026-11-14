@@ -17,6 +17,14 @@ export const site = {
     tiktok: '',
     x: '',
   },
+  /**
+   * Photos. Drop the files in /public/photos and set the paths, e.g. '/photos/studio.jpg'.
+   * While a path is empty, the page shows a branded panel instead.
+   */
+  photos: {
+    /** Wide picture on the "Who we are" page (landscape, about 16:9). */
+    studio: '',
+  },
 };
 
 export const founders = [
@@ -24,11 +32,10 @@ export const founders = [
     name: 'Adrien',
     initial: 'A',
     school: 'HEC Paris',
-    /** Optional: drop a portrait in /public/team and set e.g. '/team/adrien.jpg'. */
+    /** Portrait, about 4:5 — e.g. '/photos/adrien.jpg'. */
     photo: '',
     linkedin: '',
-    /** Colours of the placeholder shown until a photo is set. */
-    tiles: ['violet', 'cyan', 'blue'],
+    color: 'violet',
   },
   {
     name: 'Maximilien',
@@ -36,10 +43,20 @@ export const founders = [
     school: 'HEC Paris',
     photo: '',
     linkedin: '',
-    tiles: ['blue', 'amber', 'coral'],
+    color: 'blue',
   },
 ] as const;
 
 export type Locale = 'en' | 'fr';
 export const locales: Locale[] = ['en', 'fr'];
-export const localePath: Record<Locale, string> = { en: '/', fr: '/fr/' };
+
+/** The site's pages. English lives at the root, French under /fr/. */
+export const pages = {
+  home: '',
+  apps: 'apps/',
+  about: 'about/',
+  work: 'work-with-us/',
+} as const;
+export type PageKey = keyof typeof pages;
+
+export const href = (locale: Locale, page: PageKey = 'home') => (locale === 'fr' ? '/fr/' : '/') + pages[page];

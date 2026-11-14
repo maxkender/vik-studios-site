@@ -1,32 +1,58 @@
 ---
 import Logo from './Logo.astro';
-import { site, localePath, type Locale } from '../config';
+import { apps, storeData } from '../data/apps';
+import { site, href, type Locale, type PageKey } from '../config';
 import type { Content } from '../content/en';
 
 interface Props {
   locale: Locale;
+  page?: PageKey;
   c: Content;
 }
-const { locale, c } = Astro.props;
+const { locale, page, c } = Astro.props;
 const other: Locale = locale === 'en' ? 'fr' : 'en';
 const socials = Object.entries(site.socials).filter(([, url]) => url);
 const year = new Date().getFullYear();
 ---
 
 <footer class="footer">
-  <div class="wrap footer__inner">
+  <div class="wrap">
+    <div class="footer__top">
+      <p class="footer__tagline">{c.footer.tagline}</p>
+      <div class="footer__cols">
+        <ul>
+          <li><a href={href(locale, 'apps')}>{c.nav.apps}</a></li>
+          <li><a href={href(locale, 'about')}>{c.nav.about}</a></li>
+          <li><a href={href(locale, 'work')}>{c.nav.work}</a></li>
+        </ul>
+        <ul>
+          {apps.map((app) => (
+            <li>
+              <a href={storeData(app.slug, locale).url} target="_blank" rel="noopener">{app.name}</a>
+            </li>
+          ))}
+        </ul>
+        <ul>
+          <li><a href={site.appStoreDeveloper[locale]} target="_blank" rel="noopener">{c.footer.developer}</a></li>
+          {socials.map(([name, url]) => (
+            <li>
+              <a href={url} target="_blank" rel="noopener" style="text-transform: capitalize">{name}</a>
+            </li>
+          ))}
+          <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+        </ul>
+      </div>
+    </div>
+
+    {/* The logo, as wide as the page. */}
     <a class="footer__logo" href="#top" aria-label={c.footer.top}><Logo /></a>
-    <nav class="footer__links" aria-label="Footer">
-      <a href={site.appStoreDeveloper[locale]} target="_blank" rel="noopener">{c.footer.developer}</a>
-      {socials.map(([name, url]) => (
-        <a href={url} target="_blank" rel="noopener" style="text-transform: capitalize">{name}</a>
-      ))}
-      <a href={`mailto:${site.email}`}>{site.email}</a>
-      <a class="lang" href={localePath[other]} hreflang={other} lang={other} aria-label={c.nav.switchLabel} data-locale={other}>
+
+    <div class="footer__bottom">
+      <span>© {year} {site.legalName}. {c.footer.rights}</span>
+      <a class="lang" href={href(other, page)} hreflang={other} lang={other} aria-label={c.nav.switchLabel}>
         <span class:list={{ 'is-on': locale === 'en' }}>EN</span>
         <span class:list={{ 'is-on': locale === 'fr' }}>FR</span>
       </a>
-    </nav>
-    <p class="footer__legal">© {year} {site.legalName}. {c.footer.rights}</p>
+    </div>
   </div>
 </footer>

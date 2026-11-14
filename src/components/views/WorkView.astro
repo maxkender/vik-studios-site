@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../PageHead.astro';
+import { site, type Locale } from '../../config';
+import { t } from '../../content';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const c = t(locale);
+const w = c.work;
+const colors = ['violet', 'cyan', 'amber'];
+---
+
+<Base locale={locale} page="work" title={c.meta.work.title} description={c.meta.work.description}>
+  <PageHead label={w.label} title={w.title} intro={w.intro} />
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <ul class="lanes">
+        {w.lanes.map((lane, i) => (
+          <li class="lane" data-reveal style={`--c: var(--${colors[i]})`}>
+            <i class="lane__tile" aria-hidden="true" />
+            <h2>{lane.title}</h2>
+            <p>{lane.text}</p>
+          </li>
+        ))}
+      </ul>
+
+      <div class="band band--contact" data-reveal>
+        <h2 class="h2">{w.contact.title}</h2>
+        <p class="lede">{w.contact.text}</p>
+        <div class="band__actions">
+          <a class="btn" href={`mailto:${site.email}`}>{site.email}</a>
+          <button class="btn btn--ghost" type="button" data-copy={site.email} data-copied={w.contact.copied}>{w.contact.copy}</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

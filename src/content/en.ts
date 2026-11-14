@@ -1,65 +1,178 @@
 const en = {
   meta: {
-    title: 'Vik Studios — Two founders. One million downloads.',
-    description:
-      'Vik Studios is an AI-native mobile app studio: 1M+ downloads, $1M in combined ARR and users in 40 countries, with Sophia, Micabo and UnSwipe.',
+    home: {
+      title: 'Vik Studios — We build the apps you love',
+      description:
+        'Vik Studios is a small app studio from Paris. We design, build and grow mobile apps in up to 26 languages, for people in 40+ countries.',
+    },
+    apps: {
+      title: 'Our apps — Vik Studios',
+      description: 'Sophia, Micabo and UnSwipe: the mobile apps designed, built and grown by Vik Studios.',
+    },
+    about: {
+      title: 'Who we are — Vik Studios',
+      description: 'A small, bootstrapped and profitable app studio from Paris, founded by two HEC Paris students.',
+    },
+    work: {
+      title: 'Work with us — Vik Studios',
+      description: 'Partnerships, press and people who want to build with us: how to reach Vik Studios.',
+    },
   },
   nav: {
-    numbers: 'Numbers',
     apps: 'Apps',
-    studio: 'Studio',
-    contact: 'Contact',
+    about: 'Who we are',
+    work: 'Work with us',
     menu: 'Menu',
     close: 'Close',
     switchLabel: 'Passer en français',
     skip: 'Skip to content',
   },
-  hero: {
-    eyebrow: 'AI-native app studio',
-    title: ['Two founders.', 'One million downloads.'],
-    sub: 'We build mobile apps with AI at every step — and people keep downloading them. Three apps, 40 countries, $1M in combined ARR.',
-    primary: 'Meet the apps',
-    secondary: 'Get in touch',
-    hintDrag: 'Go on. Throw them around.',
-    hintTap: 'Tap them. They jump.',
-    pills: [
-      { value: '1M+', label: 'downloads' },
-      { value: '$1M', label: 'ARR' },
-      { value: '40', label: 'countries' },
+  home: {
+    eyebrow: 'App studio · Paris',
+    title: ['We build the apps', 'you love'],
+    intro:
+      'Vik Studios is a small app studio from Paris. We design, build and grow mobile apps in up to 26 languages, for people in 40+ countries. Bootstrapped, profitable, and just getting started.',
+    primary: 'See our apps',
+    secondary: 'Work with us',
+    stats: [
+      { value: '500k+', label: 'downloads' },
+      { value: '40+', label: 'countries' },
+      { value: '26', label: 'languages' },
+      { value: '4.7★', label: 'for Sophia' },
+      { value: '€0', label: 'raised' },
     ],
-  },
-  numbers: {
-    label: 'By the numbers',
-    rows: [
-      { prefix: '', value: 1000000, suffix: '+', label: 'downloads', note: 'and counting' },
-      { prefix: '$', value: 1000000, suffix: '', label: 'combined ARR', note: 'across three apps' },
-      { prefix: '', value: 40, suffix: '', label: 'countries', note: 'where people use our apps' },
-    ],
-  },
-  apps: {
-    label: 'The apps',
-    title: ['Three apps.', 'All homemade.'],
-    store: 'App Store',
-    items: {
-      sophia: 'General knowledge, daily',
-      micabo: 'Study with AI',
-      unswipe: 'Social, minus the scroll',
+    apps: {
+      label: 'Our apps',
+      title: 'Three apps, made in-house.',
+      cta: 'See all apps',
+      open: 'Discover',
+    },
+    who: {
+      label: 'Who we are',
+      title: 'Bootstrapped, profitable, and just getting started.',
+      text: 'We are Adrien and Maximilien. We started Vik Studios as students at HEC Paris and still run it the same way: a small team, close to the product, answering to the people who use our apps rather than to investors.',
+      cta: 'Our story',
+    },
+    cta: {
+      title: 'Have something in mind?',
+      text: 'Partnerships, press, or people who want to build with us.',
+      button: 'Work with us',
     },
   },
-  studio: {
-    label: 'The studio',
-    title: 'We’d rather ship than pitch.',
-    text: 'Vik Studios is Adrien and Maximilien, two HEC Paris students building consumer apps with AI in every part of the process. No office. No fifty-slide roadmap. Just products, released fast and sharpened by the people who use them.',
-    role: 'Co-founder',
+  apps: {
+    label: 'Our apps',
+    title: 'Apps people come back to.',
+    intro:
+      'Every Vik app starts from a simple, everyday need, and is designed, built and grown by the same small team.',
+    download: 'Download on the',
+    store: 'App Store',
+    getPlay: 'Get it on',
+    play: 'Google Play',
+    items: {
+      sophia: {
+        category: 'Education',
+        line: 'General knowledge, daily',
+        tagline: 'General knowledge, ten minutes a day.',
+        description:
+          'Short lessons in history, science, philosophy, geopolitics and economics. Each one ends with a quiz, so the essentials stay with you.',
+        features: ['Hundreds of lessons', 'A quiz after every course', 'Rated 4.7★ on the App Store'],
+      },
+      micabo: {
+        category: 'Education · AI',
+        line: 'Study with AI',
+        tagline: 'Your courses, turned into summaries and flashcards.',
+        description:
+          'Import a PDF, a photo of the whiteboard or a video. Micabo writes the summary, creates the cards and plans your revision up to exam day.',
+        features: ['Import PDF, photo, Word or YouTube', 'AI-generated summaries and flashcards', 'Spaced repetition and exam mode'],
+      },
+      unswipe: {
+        category: 'Productivity',
+        line: 'Social, minus the scroll',
+        tagline: 'Your social apps, without the endless scroll.',
+        description:
+          'UnSwipe removes Reels, Shorts and For You feeds from Instagram, TikTok, YouTube and X. Your messages and the accounts you follow stay exactly as they are.',
+        features: ['Reels, Shorts and For You hidden', 'Settings for each app', 'A strict mode that helps you stick with it'],
+      },
+    },
   },
-  contact: {
-    label: 'Contact',
-    title: 'Got something big?',
-    text: 'Press, partnerships or a wild idea. It all lands in the same inbox.',
-    copy: 'Copy address',
-    copied: 'Copied',
+  about: {
+    label: 'Who we are',
+    title: 'A small studio from Paris, building for the world.',
+    intro:
+      'Vik Studios is a small app studio from Paris. We design, build and grow mobile apps in up to 26 languages, for people in 40+ countries. Bootstrapped, profitable, and just getting started.',
+    story: {
+      title: 'Two founders, one way of working.',
+      text: [
+        'We are Adrien and Maximilien. We started Vik Studios as students at HEC Paris, with a simple idea: make apps we would actually keep on our own phones.',
+        'We do everything ourselves, from the first sketch to the App Store release, and then we stay with each app: we read the reviews, we watch how people use it, and we ship improvements every week.',
+      ],
+    },
+    principles: {
+      label: 'How we work',
+      title: 'Four things we hold on to.',
+      items: [
+        {
+          title: 'Small on purpose',
+          text: 'Two founders, no layers. The people who design an app are the people who answer its users.',
+        },
+        {
+          title: 'AI at every step',
+          text: 'We use AI across research, design, code and localisation. It gives a small team the reach of a large one.',
+        },
+        {
+          title: 'Global from day one',
+          text: 'Our apps ship in up to 26 languages and are used in more than 40 countries.',
+        },
+        {
+          title: 'Bootstrapped',
+          text: '€0 raised. The studio is profitable, which keeps us free to build what our users ask for.',
+        },
+      ],
+    },
+    timeline: {
+      label: 'So far',
+      title: 'One year, three apps.',
+      items: [
+        { date: 'April 2026', text: 'Sophia launches on the App Store.' },
+        { date: 'September 2026', text: 'Micabo launches.' },
+        { date: 'October 2026', text: 'UnSwipe launches.' },
+        { date: 'Today', text: '500k+ downloads, in 40+ countries.' },
+      ],
+    },
+    founders: {
+      label: 'The founders',
+      title: 'Meet the team.',
+      role: 'Co-founder',
+    },
+  },
+  work: {
+    label: 'Work with us',
+    title: 'Let’s build something together.',
+    intro:
+      'We are a small team, so we keep it simple: tell us who you are and what you have in mind. We read everything.',
+    lanes: [
+      {
+        title: 'Partnerships',
+        text: 'Brands, schools, creators and distribution partners who want to reach our users, or bring one of our apps to theirs.',
+      },
+      {
+        title: 'Press',
+        text: 'Writing about consumer apps, AI-built products or student founders? We are happy to talk.',
+      },
+      {
+        title: 'Join us',
+        text: 'We like meeting designers, engineers and growth people who ship. Send us what you have built.',
+      },
+    ],
+    contact: {
+      title: 'Write to us',
+      text: 'One address for everything. Maximilien answers.',
+      copy: 'Copy address',
+      copied: 'Copied',
+    },
   },
   footer: {
+    tagline: 'We build the apps you love',
     rights: 'All rights reserved.',
     developer: 'App Store',
     top: 'Back to top',

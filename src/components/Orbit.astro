@@ -1,0 +1,47 @@
+---
+/**
+ * Home hero visual: the Vik mark at the centre, the apps in orbit around it.
+ * Layers carry a data-depth so they shift slightly with the pointer.
+ */
+import Mark from './Mark.astro';
+import { apps, storeData } from '../data/apps';
+import { href, type Locale } from '../config';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const R = 46; // orbit radius, % of the box
+const at = (deg: number, r = R) => {
+  const a = (deg * Math.PI) / 180;
+  return `left:${(50 + r * Math.cos(a)).toFixed(2)}%;top:${(50 + r * Math.sin(a)).toFixed(2)}%`;
+};
+const dots = [
+  { deg: 120, r: R, color: 'amber' },
+  { deg: -12, r: R, color: 'coral' },
+  { deg: 250, r: R, color: 'cyan' },
+  { deg: 20, r: 31, color: 'violet' },
+  { deg: 215, r: 31, color: 'blue' },
+];
+---
+
+<div class="orbit" data-orbit>
+  <div class="orbit__glow" data-depth="-0.4" aria-hidden="true"></div>
+  <div class="orbit__ring orbit__ring--inner" data-depth="0.25" aria-hidden="true"></div>
+  <div class="orbit__ring orbit__ring--outer" data-depth="0.5" aria-hidden="true"></div>
+
+  {dots.map((d) => (
+    <i class="orbit__dot" data-depth="0.5" style={`${at(d.deg, d.r)};--c: var(--${d.color})`} aria-hidden="true" />
+  ))}
+
+  <div class="orbit__mark" data-depth="0.8">
+    <Mark title="Vik Studios" pad={0} />
+  </div>
+
+  {apps.map((app, i) => (
+    <a class="orbit__app" href={`${href(locale, 'apps')}#${app.slug}`} data-depth="1.3" style={`${at(app.orbit)};--glow:${app.color};--i:${i}`} aria-label={app.name}>
+      <img src={storeData(app.slug, locale).icon} alt="" width="512" height="512" decoding="async" />
+      <span class="orbit__name">{app.name}</span>
+    </a>
+  ))}
+</div>

@@ -1,8 +1,15 @@
 # Vik Studios — website
 
-Marketing site for [Vik Studios](https://vikstudios.com), the AI-native mobile app studio behind Sophia, Micabo and UnSwipe.
+Website for [Vik Studios](https://vikstudios.com), the app studio behind Sophia, Micabo and UnSwipe.
 
-Static site built with [Astro](https://astro.build). English at `/` (the base language), French at `/fr/`. The only library is [matter-js](https://brm.io/matter-js/), for the physics in the hero.
+Static site built with [Astro](https://astro.build), no runtime dependencies. English is the base language at `/`; French mirrors every page under `/fr/`.
+
+| Page | English | French |
+| --- | --- | --- |
+| Home | `/` | `/fr/` |
+| Apps | `/apps/` | `/fr/apps/` |
+| Who we are | `/about/` | `/fr/about/` |
+| Work with us | `/work-with-us/` | `/fr/work-with-us/` |
 
 ## Run it
 
@@ -20,41 +27,47 @@ Requires Node 20+.
 
 | What | Where |
 | --- | --- |
-| Contact email, social links, founders | `src/config.ts` |
-| All copy (English / French) | `src/content/en.ts`, `src/content/fr.ts` |
-| Headline numbers (downloads, ARR, countries) | `numbers.rows` and `hero.pills` in the content files |
-| App list, glow colour per app | `src/data/apps.ts` |
+| Contact email, social links, founders, photo slots | `src/config.ts` |
+| All copy, including the headline numbers | `src/content/en.ts`, `src/content/fr.ts` |
+| App list, Google Play links, colours | `src/data/apps.ts` |
 | App icons and App Store links | `src/data/app-store.json` — generated |
-| Page sections | `src/components/*.astro` |
+| One file per page | `src/components/views/*.astro` |
+| Shared pieces (nav, footer, hero orbit, …) | `src/components/*.astro` |
 | Styles (tokens at the top) | `src/styles/global.css` |
-| Menu, count-up, icon tilt, reveals | `src/scripts/main.ts` |
-| Hero physics (falling icons and tiles) | `src/scripts/pit.ts` |
+| Menu, hero parallax, icon tilt, reveals | `src/scripts/main.ts` |
 | Logo, favicons, share image | `public/brand/`, `public/` |
 
 ## Common edits
 
-**Refresh app icons and links from the App Store**
+**Add the photos** — put the files in `public/photos/`, then in `src/config.ts`:
+
+- founders' portraits (about 4:5): `photo: '/photos/adrien.jpg'` on each founder;
+- the wide studio picture on "Who we are" (about 16:9): `photos.studio: '/photos/studio.jpg'`.
+
+Until a path is set, the page shows a branded panel in its place.
+
+**Change a number or a line of copy** — edit `src/content/en.ts`, then mirror it in `src/content/fr.ts`.
+
+**Refresh app icons and App Store links**
 
 ```bash
 npm run sync:apps
 ```
 
-This rewrites `src/data/app-store.json` and `public/apps/`. Commit the result.
-
 **Add an app**
 
 1. Add its App Store id to `APPS` in `scripts/sync-app-store.mjs` and run `npm run sync:apps`.
-2. Add an entry (name + colour) to `src/data/apps.ts`.
-3. Add its one-line description under `apps.items` in both `src/content/en.ts` and `src/content/fr.ts`.
+2. Add an entry to `src/data/apps.ts` (name, colour, Google Play link if there is one, position around the logo).
+3. Add its copy under `apps.items` in both content files.
 
-**Add founder photos or LinkedIn links** — put the images in `public/team/` and fill `photo` / `linkedin` in `src/config.ts`. Without a photo the card shows the founder's initial.
+**Add a Google Play link** — set `play` on the app in `src/data/apps.ts`; an empty value hides the button.
 
-**Add social links** — fill `site.socials` in `src/config.ts`; empty ones stay hidden.
+**Add social or LinkedIn links** — fill `site.socials` and the founders' `linkedin` in `src/config.ts`; empty ones stay hidden.
 
 ## Brand
 
 - Navy `#00113D` · violet `#8B45FF` · cyan `#21AFFF` · blue `#004DFF` · amber `#FFBB45` · coral `#FF5050`
-- Type: Plus Jakarta Sans.
+- Type: Plus Jakarta Sans, with Geist Mono for small labels.
 - `public/brand/logo.svg` and `logo-white.svg` are vector traces of the supplied JPG logo. If you have the original vector file, replace them and update the path in `src/data/logo.ts`.
 
 ## Deploy
@@ -63,6 +76,5 @@ Any static host works. On Vercel, Netlify or Cloudflare Pages: import the reposi
 
 ## Accessibility notes
 
-- With `prefers-reduced-motion`, the hero objects sit in a static row and nothing animates.
-- Works without JavaScript: the content is server-rendered.
-- On touch screens the hero objects react to taps only, so swiping over them still scrolls the page.
+- With `prefers-reduced-motion`, nothing animates.
+- Works without JavaScript: every page is server-rendered.

@@ -1,0 +1,92 @@
+---
+import Base from '../../layouts/Base.astro';
+import Orbit from '../Orbit.astro';
+import Founders from '../Founders.astro';
+import CtaBand from '../CtaBand.astro';
+import StoreButtons from '../StoreButtons.astro';
+import { apps, storeData } from '../../data/apps';
+import { href, type Locale } from '../../config';
+import { t } from '../../content';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const c = t(locale);
+const h = c.home;
+---
+
+<Base locale={locale} page="home" title={c.meta.home.title} description={c.meta.home.description}>
+  <section class="hero" id="top" data-hero>
+    <div class="hero__grid wrap">
+      <div class="hero__copy">
+        <p class="label">{h.eyebrow}</p>
+        <h1 class="hero__title">
+          <span>{h.title[0]}</span>
+          <em>{h.title[1]}</em>
+        </h1>
+        <p class="hero__intro">{h.intro}</p>
+        <div class="hero__cta">
+          <a class="btn" href={href(locale, 'apps')}>{h.primary}</a>
+          <a class="btn btn--ghost" href={href(locale, 'work')}>{h.secondary}</a>
+        </div>
+      </div>
+      <Orbit locale={locale} />
+    </div>
+
+    <div class="wrap">
+      <dl class="stats">
+        {h.stats.map((s) => (
+          <div class="stat">
+            <dt>{s.value}</dt>
+            <dd>{s.label}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="apps">
+    <div class="wrap">
+      <header class="section__head" data-reveal>
+        <div>
+          <p class="label">{h.apps.label}</p>
+          <h2 class="h2">{h.apps.title}</h2>
+        </div>
+        <a class="textlink" href={href(locale, 'apps')}>
+          {h.apps.cta}
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+        </a>
+      </header>
+
+      <ul class="appgrid">
+        {apps.map((app) => (
+          <li class="appcard" data-reveal data-tilt style={`--glow: ${app.color}`}>
+            <a class="appcard__main" href={`${href(locale, 'apps')}#${app.slug}`}>
+              <span class="appcard__icon">
+                <img src={storeData(app.slug, locale).icon} alt="" width="512" height="512" loading="lazy" decoding="async" />
+              </span>
+              <h3 class="appcard__name">{app.name}</h3>
+              <p class="appcard__line">{c.apps.items[app.slug].line}</p>
+            </a>
+            <StoreButtons slug={app.slug} name={app.name} locale={locale} c={c} compact />
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--who">
+    <div class="wrap who">
+      <div class="who__copy" data-reveal>
+        <p class="label">{h.who.label}</p>
+        <h2 class="h2">{h.who.title}</h2>
+        <p class="lede">{h.who.text}</p>
+        <a class="btn btn--ghost" href={href(locale, 'about')}>{h.who.cta}</a>
+      </div>
+      <Founders role={c.about.founders.role} />
+    </div>
+  </section>
+
+  <CtaBand locale={locale} c={c} />
+</Base>

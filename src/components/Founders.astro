@@ -1,0 +1,37 @@
+---
+import Mark from './Mark.astro';
+import { founders } from '../config';
+
+interface Props {
+  role: string;
+}
+const { role } = Astro.props;
+---
+
+<ul class="founders">
+  {founders.map((f) => (
+    <li class="founder" data-reveal style={`--c: var(--${f.color})`}>
+      <div class="founder__photo">
+        {f.photo ? (
+          <img src={f.photo} alt={f.name} loading="lazy" decoding="async" />
+        ) : (
+          <Fragment>
+            <Mark class="founder__watermark" pad={0} />
+            <span class="founder__initial" aria-hidden="true">{f.initial}</span>
+          </Fragment>
+        )}
+      </div>
+      <div class="founder__meta">
+        <div>
+          <h3>{f.name}</h3>
+          <p>{role} · {f.school}</p>
+        </div>
+        {f.linkedin && (
+          <a href={f.linkedin} target="_blank" rel="noopener" aria-label={`${f.name} — LinkedIn`}>
+            <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg>
+          </a>
+        )}
+      </div>
+    </li>
+  ))}
+</ul>
