@@ -7,20 +7,14 @@ const c = t('en');
 const f = t('fr');
 ---
 
-<Base locale="en" title={`404 — ${c.meta.title}`} description={c.notFound.text} noindex>
+<Base locale="en" title="404 — Vik Studios" description={c.notFound.text} noindex>
   <main class="lost" id="main">
     <Mark class="lost__mark" />
-    <p class="label"><b>404</b>Not found</p>
-    <h1 class="h2">
-      <span class="is-bold">{c.notFound.title}</span>
-    </h1>
+    <h1 class="h2">{c.notFound.title}</h1>
     <p class="lede">{c.notFound.text}</p>
     <div class="lost__links">
-      <a class="btn btn--light" href="/">
-        <span>{c.notFound.back}</span>
-        <svg class="ico" aria-hidden="true"><use href="#i-chevron"></use></svg>
-      </a>
-      <a class="btn btn--ghost" href="/fr/" lang="fr"><span>{f.notFound.back}</span></a>
+      <a class="btn btn--light" href="/">{c.notFound.back}</a>
+      <a class="btn btn--ghost" href="/fr/" lang="fr">{f.notFound.back}</a>
     </div>
   </main>
 </Base>

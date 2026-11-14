@@ -2,7 +2,7 @@
 
 Marketing site for [Vik Studios](https://vikstudios.com), the AI-native mobile app studio behind Sophia, Micabo and UnSwipe.
 
-Static site built with [Astro](https://astro.build), animated with [GSAP](https://gsap.com) and [Lenis](https://lenis.darkroom.engineering), plus a small hand-written WebGL shader for the hero. English at `/`, French at `/fr/`.
+Static site built with [Astro](https://astro.build). No animation library: the motion is a single hero entrance and a soft fade as sections scroll in, in plain CSS. English at `/`, French at `/fr/`.
 
 ## Run it
 
@@ -26,8 +26,7 @@ Requires Node 20+.
 | Live App Store facts (ratings, links, screenshots) | `src/data/app-store.json` — generated |
 | Page sections | `src/components/*.astro` |
 | Styles (tokens at the top) | `src/styles/global.css` |
-| Animations | `src/scripts/main.ts` |
-| Hero shader | `src/scripts/tiles.ts` |
+| Menu, scroll fade, copy button | `src/scripts/main.ts` |
 | Logo, favicons, share image | `public/brand/`, `public/` |
 
 ## Common edits
@@ -53,15 +52,15 @@ This rewrites `src/data/app-store.json` and `public/apps/`. Commit the result.
 ## Brand
 
 - Navy `#00113D` · violet `#8B45FF` · cyan `#21AFFF` · blue `#004DFF` · amber `#FFBB45` · coral `#FF5050`
-- Type: Plus Jakarta Sans (bold + light pairing, like the logo) and Geist Mono for labels.
+- Type: Plus Jakarta Sans.
+- The large chevron (hero "V", contact banner) is `src/components/Chevron.astro`.
 - `public/brand/logo.svg` and `logo-white.svg` are vector traces of the supplied JPG logo. If you have the original vector file, replace them and update the path in `src/data/logo.ts`.
 
 ## Deploy
 
 Any static host works. On Vercel, Netlify or Cloudflare Pages: import the repository, keep the detected Astro preset (build `npm run build`, output `dist`). Set the production domain in `astro.config.mjs` (`site`) and `src/config.ts` (`site.url`) if it is not `vikstudios.com`.
 
-## Accessibility and performance notes
+## Accessibility notes
 
-- Honours `prefers-reduced-motion`: no smooth scroll, no loader, static hero.
-- Works without JavaScript (content is server-rendered; animations are progressive).
-- The shader pauses when the hero is off screen or the tab is hidden.
+- Honours `prefers-reduced-motion` (no entrance or scroll fades).
+- Works without JavaScript: the content is server-rendered.

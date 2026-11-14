@@ -9,104 +9,67 @@ interface Props {
 }
 const { locale, c } = Astro.props;
 const fmt = (n: number) => n.toLocaleString(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const rotate = <T,>(list: T[], by: number) => [...list.slice(by), ...list.slice(0, by)];
-const pad = (n: number) => String(n).padStart(2, '0');
 ---
 
-<section class="apps" id="apps">
-  <header class="apps__head wrap">
-    <p class="label"><b>02</b>{c.apps.label}</p>
-    <h2 class="h2" data-lines>
-      <span class="is-bold">{c.apps.title[0]}</span>
-      <span class="is-light">{c.apps.title[1]}</span>
-    </h2>
-    <p class="lede" data-fade>{c.apps.intro}</p>
-  </header>
+<section class="section apps" id="apps">
+  <div class="wrap">
+    <header class="section__head" data-reveal>
+      <p class="label">{c.apps.label}</p>
+      <h2 class="h2">{c.apps.title}</h2>
+      <p class="lede">{c.apps.intro}</p>
+    </header>
 
-  <div class="apps__stack" data-apps>
-    {apps.map((app, i) => {
-      const store = storeData(app.slug, locale);
-      const copy = c.apps.items[app.slug];
-      const shots = store.screenshots;
-      const columns = [shots, rotate(shots, Math.ceil(shots.length / 2))];
-      return (
-        <article
-          class="app"
-          id={app.slug}
-          data-app
-          style={`--app-bg:${app.theme.bg};--app-bg2:${app.theme.bg2};--app-ink:${app.theme.ink};--app-accent:${app.theme.accent};--app-on-accent:${app.theme.onAccent};--i:${i}`}
-        >
-          <div class="app__card" data-app-card>
-            <div class="app__glow" aria-hidden="true" />
+    <div class="apps__list">
+      {apps.map((app) => {
+        const store = storeData(app.slug, locale);
+        const copy = c.apps.items[app.slug];
+        return (
+          <article
+            class="app"
+            id={app.slug}
+            data-reveal
+            style={`--app-bg:${app.theme.bg};--app-bg2:${app.theme.bg2};--app-accent:${app.theme.accent};--app-on-accent:${app.theme.onAccent}`}
+          >
             <div class="app__info">
-              <div class="app__top mono">
-                <span>
-                  {pad(i + 1)} <i>/ {pad(apps.length)}</i>
-                </span>
-                <span class="chip">{copy.category}</span>
-              </div>
-
               <div class="app__id">
-                <img class="app__icon" src={store.icon} alt="" width="96" height="96" loading="lazy" decoding="async" />
-                <h3 class="app__name">{app.name}</h3>
+                <img class="app__icon" src={store.icon} alt="" width="72" height="72" loading="lazy" decoding="async" />
+                <div>
+                  <h3 class="app__name">{app.name}</h3>
+                  <p class="app__meta">
+                    <span>{copy.category}</span>
+                    <span>
+                      <svg class="ico" aria-hidden="true"><use href="#i-star" /></svg>
+                      {fmt(headlineRating(app.slug))} {c.apps.ratingLabel}
+                    </span>
+                    <span>{store.languages} {c.apps.languages}</span>
+                  </p>
+                </div>
               </div>
 
               <p class="app__tagline">{copy.tagline}</p>
               <p class="app__desc">{copy.description}</p>
 
               <ul class="app__features">
-                {copy.features.map((f) => (
-                  <li>
-                    <svg class="ico" aria-hidden="true"><use href="#i-chevron" /></svg>
-                    {f}
-                  </li>
-                ))}
+                {copy.features.map((f) => <li>{f}</li>)}
               </ul>
 
-              <dl class="app__stats">
-                <div>
-                  <dt>
-                    {fmt(headlineRating(app.slug))}
-                    <svg class="ico" aria-hidden="true"><use href="#i-star" /></svg>
-                  </dt>
-                  <dd>{c.apps.ratingLabel}</dd>
-                </div>
-                <div>
-                  <dt>{copy.extra.value}</dt>
-                  <dd>{copy.extra.label}</dd>
-                </div>
-                <div>
-                  <dt>{store.languages}</dt>
-                  <dd>{c.apps.languages}</dd>
-                </div>
-              </dl>
-
-              <a class="store" href={store.url} target="_blank" rel="noopener" data-magnetic aria-label={`${c.apps.download}${c.apps.store} — ${app.name}`}>
+              <a class="store" href={store.url} target="_blank" rel="noopener" aria-label={`${c.apps.download}${c.apps.store} — ${app.name}`}>
                 <svg class="store__apple" aria-hidden="true"><use href="#i-apple" /></svg>
                 <span>
                   <small>{c.apps.download}</small>
                   <b>{c.apps.store}</b>
                 </span>
-                <svg class="ico store__arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
               </a>
             </div>
 
             <div class="app__shots" role="img" aria-label={`${app.name} — ${c.apps.screenshots}`}>
-              <div class="shots" data-shots>
-                {columns.map((col, ci) => (
-                  <div class:list={['shots__col', { 'is-reverse': ci === 1 }]}>
-                    <div class="shots__track">
-                      {[...col, ...col].map((shot) => (
-                        <img src={shot.src} alt="" width={shot.width} height={shot.height} loading="lazy" decoding="async" />
-                      ))}
-                    </div>
-                  </div>
-                ))}
-              </div>
+              {store.screenshots.slice(0, 3).map((shot) => (
+                <img src={shot.src} alt="" width={shot.width} height={shot.height} loading="lazy" decoding="async" />
+              ))}
             </div>
-          </div>
-        </article>
-      );
-    })}
+          </article>
+        );
+      })}
+    </div>
   </div>
 </section>

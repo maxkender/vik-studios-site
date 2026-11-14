@@ -28,6 +28,7 @@ export const founders = [
     /** Optional: drop a portrait in /public/team and set e.g. '/team/adrien.jpg'. */
     photo: '',
     linkedin: '',
+    /** Colours of the placeholder shown until a photo is set. */
     tiles: ['violet', 'cyan', 'blue'],
   },
   {

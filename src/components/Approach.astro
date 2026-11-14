@@ -1,0 +1,28 @@
+---
+import type { Content } from '../content/en';
+
+interface Props {
+  c: Content;
+}
+const { c } = Astro.props;
+const colors = ['violet', 'blue', 'coral'];
+---
+
+<section class="section approach" id="approach">
+  <div class="wrap">
+    <header class="section__head" data-reveal>
+      <p class="label">{c.approach.label}</p>
+      <h2 class="h2">{c.approach.title}</h2>
+    </header>
+
+    <ol class="steps">
+      {c.approach.steps.map((step, i) => (
+        <li class="step" data-reveal style={`--c: var(--${colors[i]})`}>
+          <span class="step__n" aria-hidden="true"><b>{i + 1}</b></span>
+          <h3 class="step__title">{step.title}</h3>
+          <p class="step__text">{step.text}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

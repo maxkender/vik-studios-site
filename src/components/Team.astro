@@ -6,54 +6,34 @@ interface Props {
   c: Content;
 }
 const { c } = Astro.props;
-const cells = Array.from({ length: 9 }, (_, i) => i);
 ---
 
-<section class="team" id="team">
-  <div class="wrap">
-    <header class="team__head">
-      <p class="label"><b>04</b>{c.team.label}</p>
-      <h2 class="h2" data-lines>
-        <span class="is-bold">{c.team.title[0]}</span>
-        <span class="is-light">{c.team.title[1]}</span>
-      </h2>
-      <p class="lede" data-fade>{c.team.text}</p>
+<section class="section team" id="team">
+  <div class="wrap team__grid">
+    <header data-reveal>
+      <p class="label">{c.team.label}</p>
+      <h2 class="h2">{c.team.title}</h2>
+      <p class="lede">{c.team.text}</p>
     </header>
 
-    <div class="founders" data-stagger>
-      {founders.map((f, fi) => (
-        <article class="founder" data-tilt>
-          <div class="founder__art" aria-hidden="true">
-            {f.photo ? (
-              <img src={f.photo} alt="" loading="lazy" decoding="async" />
-            ) : (
-              <Fragment>
-                <div class="founder__grid" data-founder-grid>
-                  {cells.map((i) => (
-                    <i style={`--c: var(--${f.tiles[(i + fi) % f.tiles.length]})`} />
-                  ))}
-                </div>
-                <span class="founder__initial">{f.initial}</span>
-              </Fragment>
-            )}
+    <ul class="founders">
+      {founders.map((f) => (
+        <li class="founder" data-reveal>
+          <div class="founder__art" style={`--c: var(--${f.tiles[0]}); --c2: var(--${f.tiles[2]})`}>
+            {f.photo ? <img src={f.photo} alt="" loading="lazy" decoding="async" /> : <span aria-hidden="true">{f.initial}</span>}
           </div>
           <div class="founder__meta">
-            <div>
-              <h3>{f.name}</h3>
-              <p>{c.team.role}</p>
-            </div>
-            <div class="founder__tags">
-              <span class="chip">{f.school}</span>
-              {f.linkedin && (
-                <a class="chip chip--link" href={f.linkedin} target="_blank" rel="noopener">
-                  LinkedIn
-                  <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg>
-                </a>
-              )}
-            </div>
+            <h3>{f.name}</h3>
+            <p>{c.team.role} · {f.school}</p>
+            {f.linkedin && (
+              <a href={f.linkedin} target="_blank" rel="noopener">
+                LinkedIn
+                <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+            )}
           </div>
-        </article>
+        </li>
       ))}
-    </div>
+    </ul>
   </div>
 </section>
