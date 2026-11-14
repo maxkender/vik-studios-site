@@ -17,8 +17,8 @@ const angle = direction === 'down' ? 135 : 45;
 
 <svg class:list={['chevron', className]} viewBox={viewBox} fill="none" aria-hidden="true">
   <g transform={`rotate(${angle}) translate(-15 -15)`}>
-    <rect class="t t-cyan" x="9.95" y="0" width="10.1" height="10" fill="#21AFFF"></rect>
-    <rect class="t t-amber" x="20" y="9.95" width="10" height="10.1" fill="#FFBB45"></rect>
+    <rect class="t t-cyan" x="9.99" y="0" width="10.02" height="10" fill="#21AFFF"></rect>
+    <rect class="t t-amber" x="20" y="9.99" width="10" height="10.02" fill="#FFBB45"></rect>
     <path class="t t-violet" d={`M${r} 0H10V10H0V${r}A${r} ${r} 0 0 1 ${r} 0Z`} fill="#8B45FF"></path>
     <path class="t t-blue" d={`M20 0H${30 - r}A${r} ${r} 0 0 1 30 ${r}V10H20Z`} fill="#004DFF"></path>
     <path class="t t-coral" d={`M20 20H30V${30 - r}A${r} ${r} 0 0 1 ${30 - r} 30H20Z`} fill="#FF5050"></path>
