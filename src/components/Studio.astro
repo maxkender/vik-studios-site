@@ -1,0 +1,38 @@
+---
+import type { Content } from '../content/en';
+
+interface Props {
+  c: Content;
+}
+const { c } = Astro.props;
+
+/** "*like this*" marks highlighted words; everything is split per word for the scroll reveal. */
+const words: { text: string; hi: boolean }[] = [];
+c.studio.text.split('*').forEach((chunk, i) => {
+  chunk
+    .split(/\s+/)
+    .filter(Boolean)
+    .forEach((text) => words.push({ text, hi: i % 2 === 1 }));
+});
+const colors = ['violet', 'cyan', 'amber', 'coral'];
+---
+
+<section class="studio wrap" id="studio">
+  <p class="label"><b>01</b>{c.studio.label}</p>
+
+  <p class="studio__text" data-words aria-label={c.studio.text.replaceAll('*', '')}>
+    {words.map((w) => (
+      <Fragment><span class:list={['w', { 'is-hi': w.hi }]} aria-hidden="true">{w.text}</span>{' '}</Fragment>
+    ))}
+  </p>
+
+  <ul class="stats" data-stagger>
+    {c.studio.stats.map((s, i) => (
+      <li class="stat" style={`--c: var(--${colors[i % colors.length]})`}>
+        <i class="stat__tile" aria-hidden="true"></i>
+        <strong class="stat__value" data-count>{s.value}</strong>
+        <span class="stat__label">{s.label}</span>
+      </li>
+    ))}
+  </ul>
+</section>

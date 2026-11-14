@@ -1,0 +1,90 @@
+---
+import '@fontsource-variable/plus-jakarta-sans/wght.css';
+import '@fontsource-variable/geist-mono/wght.css';
+import '../styles/global.css';
+import Sprite from '../components/Sprite.astro';
+import { site, localePath, type Locale } from '../config';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  /** Path of this page without locale prefix, e.g. '' for home. */
+  noindex?: boolean;
+}
+const { locale, title, description, noindex = false } = Astro.props;
+const canonical = new URL(localePath[locale], site.url).href;
+const ogImage = new URL('/og.png', site.url).href;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: site.name,
+  legalName: site.legalName,
+  url: site.url,
+  logo: new URL('/icon-512.png', site.url).href,
+  slogan: 'Fast-Forward Innovation.',
+  email: site.email,
+  sameAs: [site.appStoreDeveloper[locale], ...Object.values(site.socials).filter(Boolean)],
+};
+---
+
+<!doctype html>
+<html lang={locale} class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={new URL(localePath.en, site.url).href} />
+    <link rel="alternate" hreflang="fr" href={new URL(localePath.fr, site.url).href} />
+    <link rel="alternate" hreflang="x-default" href={new URL(localePath.en, site.url).href} />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#00113D" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={locale === 'fr' ? 'fr_FR' : 'en_US'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+    <script is:inline>
+      (function () {
+        var d = document.documentElement;
+        d.classList.remove('no-js');
+        d.classList.add('js');
+        // First visit only: send French browsers to /fr/. An explicit choice always wins.
+        try {
+          var chosen = localStorage.getItem('vik-locale');
+          if (!chosen && location.pathname === '/' && /^fr\b/i.test(navigator.language || '')) {
+            localStorage.setItem('vik-locale', 'fr');
+            location.replace('/fr/' + location.hash);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <Sprite />
+    <slot />
+    <script>
+      import '../scripts/main';
+    </script>
+  </body>
+</html>

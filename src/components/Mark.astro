@@ -1,0 +1,33 @@
+---
+/**
+ * The Vik chevron: five tiles + one dot on a 3×3 grid rotated 45°.
+ * Every tile carries a class (.t-violet, .t-cyan, …) so it can be animated on its own.
+ */
+import { MARK_RADIUS as r, MARK_HALF } from '../data/logo';
+
+interface Props {
+  class?: string;
+  pad?: number;
+  title?: string;
+}
+const { class: className, pad = 0.6, title } = Astro.props;
+const s = MARK_HALF + pad;
+---
+
+<svg
+  class:list={['mark', className]}
+  viewBox={`${-s} ${-s} ${2 * s} ${2 * s}`}
+  fill="none"
+  role={title ? 'img' : undefined}
+  aria-label={title}
+  aria-hidden={title ? undefined : 'true'}
+>
+  <g transform="rotate(45) translate(-15 -15)">
+    <rect class="t t-cyan" x="9.95" y="0" width="10.1" height="10" fill="#21AFFF"></rect>
+    <rect class="t t-amber" x="20" y="9.95" width="10" height="10.1" fill="#FFBB45"></rect>
+    <path class="t t-violet" d={`M${r} 0H10V10H0V${r}A${r} ${r} 0 0 1 ${r} 0Z`} fill="#8B45FF"></path>
+    <path class="t t-blue" d={`M20 0H${30 - r}A${r} ${r} 0 0 1 30 ${r}V10H20Z`} fill="#004DFF"></path>
+    <path class="t t-coral" d={`M20 20H30V${30 - r}A${r} ${r} 0 0 1 ${30 - r} 30H20Z`} fill="#FF5050"></path>
+    <path class="t t-dot" d={`M0 20H10V30H${r}A${r} ${r} 0 0 1 0 ${30 - r}Z`} fill="#8B45FF"></path>
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+---
+import Logo from './Logo.astro';
+import { apps, storeData } from '../data/apps';
+import { site, localePath, type Locale } from '../config';
+import type { Content } from '../content/en';
+
+interface Props {
+  locale: Locale;
+  c: Content;
+}
+const { locale, c } = Astro.props;
+const other: Locale = locale === 'en' ? 'fr' : 'en';
+const socials = Object.entries(site.socials).filter(([, url]) => url);
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <p class="footer__tagline">
+        <span class="is-bold">Fast-Forward</span> <span class="is-light">Innovation.</span>
+      </p>
+
+      <div class="footer__cols">
+        <div>
+          <h4 class="mono">{c.footer.appsTitle}</h4>
+          <ul>
+            {apps.map((app) => (
+              <li>
+                <a href={storeData(app.slug, locale).url} target="_blank" rel="noopener">
+                  {app.name}
+                  <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h4 class="mono">{c.footer.sitemap}</h4>
+          <ul>
+            <li><a href="#studio">{c.nav.studio}</a></li>
+            <li><a href="#apps">{c.nav.apps}</a></li>
+            <li><a href="#method">{c.nav.method}</a></li>
+            <li><a href="#team">{c.nav.team}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="mono">{c.nav.contact}</h4>
+          <ul>
+            <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+            <li>
+              <a href={site.appStoreDeveloper[locale]} target="_blank" rel="noopener">
+                {c.footer.developer}
+                <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+            </li>
+            {socials.map(([name, url]) => (
+              <li>
+                <a href={url} target="_blank" rel="noopener" style="text-transform: capitalize">
+                  {name}
+                  <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <a class="footer__logo" href="#top" aria-label={c.footer.top} data-footer-logo>
+      <Logo />
+    </a>
+
+    <div class="footer__bottom mono">
+      <span>© {year} {site.legalName}. {c.footer.rights}</span>
+      <span class="footer__made">{c.footer.made}</span>
+      <a class="lang" href={localePath[other]} hreflang={other} lang={other} aria-label={c.nav.switchLabel} data-locale={other}>
+        <span class:list={{ 'is-on': locale === 'en' }}>EN</span>
+        <i aria-hidden="true"></i>
+        <span class:list={{ 'is-on': locale === 'fr' }}>FR</span>
+      </a>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,40 @@
+---
+/** Shared SVG symbols, inlined once per page. */
+import { LOGO_VIEWBOX, LOGO_WORD_PATH, LOGO_MARK_TRANSFORM, MARK_RADIUS as r } from '../data/logo';
+---
+
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="vik-logo" viewBox={LOGO_VIEWBOX}>
+    <path fill="currentColor" d={LOGO_WORD_PATH}></path>
+    <g transform={LOGO_MARK_TRANSFORM}>
+      <rect x="9.95" y="0" width="10.1" height="10" fill="#21AFFF"></rect>
+      <rect x="20" y="9.95" width="10" height="10.1" fill="#FFBB45"></rect>
+      <path d={`M${r} 0H10V10H0V${r}A${r} ${r} 0 0 1 ${r} 0Z`} fill="#8B45FF"></path>
+      <path d={`M20 0H${30 - r}A${r} ${r} 0 0 1 30 ${r}V10H20Z`} fill="#004DFF"></path>
+      <path d={`M20 20H30V${30 - r}A${r} ${r} 0 0 1 ${30 - r} 30H20Z`} fill="#FF5050"></path>
+      <path d={`M0 20H10V30H${r}A${r} ${r} 0 0 1 0 ${30 - r}Z`} fill="#8B45FF"></path>
+    </g>
+  </symbol>
+  <symbol id="vik-mark" viewBox="-21.8 -21.8 43.6 43.6">
+    <g transform="rotate(45) translate(-15 -15)">
+      <rect x="9.95" y="0" width="10.1" height="10" fill="#21AFFF"></rect>
+      <rect x="20" y="9.95" width="10" height="10.1" fill="#FFBB45"></rect>
+      <path d={`M${r} 0H10V10H0V${r}A${r} ${r} 0 0 1 ${r} 0Z`} fill="#8B45FF"></path>
+      <path d={`M20 0H${30 - r}A${r} ${r} 0 0 1 30 ${r}V10H20Z`} fill="#004DFF"></path>
+      <path d={`M20 20H30V${30 - r}A${r} ${r} 0 0 1 ${30 - r} 30H20Z`} fill="#FF5050"></path>
+      <path d={`M0 20H10V30H${r}A${r} ${r} 0 0 1 0 ${30 - r}Z`} fill="#8B45FF"></path>
+    </g>
+  </symbol>
+  <symbol id="i-chevron" viewBox="0 0 16 16">
+    <path d="M5 2.5 10.5 8 5 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 16 16">
+    <path d="M3 13 13 3M5.5 3H13v7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol id="i-star" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M8 1.2l2.06 4.3 4.72.6-3.46 3.27.88 4.68L8 11.76l-4.2 2.29.88-4.68L1.22 6.1l4.72-.6z"></path>
+  </symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M16.37 12.63c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.34-1.81-1.42-.14-2.77.84-3.5.84-.72 0-1.83-.82-3.01-.8-1.55.02-2.98.9-3.77 2.29-1.61 2.79-.41 6.92 1.16 9.19.76 1.11 1.68 2.36 2.87 2.31 1.15-.05 1.59-.75 2.98-.75 1.39 0 1.78.75 3 .72 1.24-.02 2.03-1.13 2.79-2.24.88-1.29 1.24-2.53 1.26-2.6-.03-.01-2.42-.93-2.44-3.69zM14.08 5.87c.63-.77 1.06-1.84.94-2.9-.91.04-2.01.61-2.66 1.37-.59.68-1.1 1.76-.96 2.8 1.02.08 2.05-.52 2.68-1.27z"></path>
+  </symbol>
+</svg>

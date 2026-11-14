@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import Loader from './Loader.astro';
+import Nav from './Nav.astro';
+import Hero from './Hero.astro';
+import Marquee from './Marquee.astro';
+import Studio from './Studio.astro';
+import Apps from './Apps.astro';
+import Method from './Method.astro';
+import Team from './Team.astro';
+import Contact from './Contact.astro';
+import Footer from './Footer.astro';
+import { t } from '../content';
+import type { Locale } from '../config';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const c = t(locale);
+---
+
+<Base locale={locale} title={c.meta.title} description={c.meta.description}>
+  <Loader />
+  <div class="progress" aria-hidden="true" data-progress></div>
+  <div class="cursor" aria-hidden="true" data-cursor><i></i></div>
+  <Nav locale={locale} c={c} />
+  <main id="main">
+    <Hero locale={locale} c={c} />
+    <Marquee items={c.marquee} />
+    <Studio c={c} />
+    <Apps locale={locale} c={c} />
+    <Method c={c} />
+    <Team c={c} />
+    <Contact c={c} />
+  </main>
+  <Footer locale={locale} c={c} />
+</Base>

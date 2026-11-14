@@ -1,0 +1,20 @@
+---
+/** Full lockup. The wordmark uses currentColor, so it follows the text colour. */
+import { LOGO_VIEWBOX } from '../data/logo';
+
+interface Props {
+  class?: string;
+  title?: string;
+}
+const { class: className, title } = Astro.props;
+---
+
+<svg
+  class:list={['logo', className]}
+  viewBox={LOGO_VIEWBOX}
+  role={title ? 'img' : undefined}
+  aria-label={title}
+  aria-hidden={title ? undefined : 'true'}
+>
+  <use href="#vik-logo"></use>
+</svg>

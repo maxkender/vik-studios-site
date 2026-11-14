@@ -1,0 +1,73 @@
+---
+import Logo from './Logo.astro';
+import { localePath, type Locale } from '../config';
+import type { Content } from '../content/en';
+
+interface Props {
+  locale: Locale;
+  c: Content;
+}
+const { locale, c } = Astro.props;
+const other: Locale = locale === 'en' ? 'fr' : 'en';
+const links = [
+  { href: '#studio', label: c.nav.studio },
+  { href: '#apps', label: c.nav.apps },
+  { href: '#method', label: c.nav.method },
+  { href: '#team', label: c.nav.team },
+  { href: '#contact', label: c.nav.contact },
+];
+---
+
+<a class="skip" href="#main">{c.nav.skip}</a>
+
+<header class="nav" data-nav>
+  <div class="nav__bar">
+    <a class="nav__logo" href={localePath[locale]} aria-label="Vik Studios">
+      <Logo />
+    </a>
+
+    <nav class="nav__links" aria-label={c.nav.menu}>
+      {links.slice(0, 4).map((l) => (
+        <a href={l.href} data-nav-link>
+          {l.label}
+        </a>
+      ))}
+    </nav>
+
+    <div class="nav__right">
+      <a class="lang" href={localePath[other]} hreflang={other} lang={other} aria-label={c.nav.switchLabel} data-locale={other}>
+        <span class:list={{ 'is-on': locale === 'en' }}>EN</span>
+        <i aria-hidden="true"></i>
+        <span class:list={{ 'is-on': locale === 'fr' }}>FR</span>
+      </a>
+      <a class="btn btn--light btn--sm nav__cta" href="#contact" data-magnetic>
+        <span>{c.nav.cta}</span>
+        <svg class="ico" aria-hidden="true"><use href="#i-chevron"></use></svg>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-burger>
+        <span class="sr-only" data-open={c.nav.menu} data-close={c.nav.close}>{c.nav.menu}</span>
+        <i aria-hidden="true"></i>
+        <i aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" data-menu inert>
+  <nav class="menu__links" aria-label={c.nav.menu}>
+    {links.map((l, i) => (
+      <a href={l.href} data-menu-link>
+        <small>0{i + 1}</small>
+        <span>{l.label}</span>
+      </a>
+    ))}
+  </nav>
+  <div class="menu__foot">
+    <a class="lang lang--lg" href={localePath[other]} hreflang={other} lang={other} aria-label={c.nav.switchLabel} data-locale={other}>
+      <span class:list={{ 'is-on': locale === 'en' }}>EN</span>
+      <i aria-hidden="true"></i>
+      <span class:list={{ 'is-on': locale === 'fr' }}>FR</span>
+    </a>
+    <span class="mono">{c.hero.place}</span>
+  </div>
+</div>

@@ -1,0 +1,59 @@
+---
+import { founders } from '../config';
+import type { Content } from '../content/en';
+
+interface Props {
+  c: Content;
+}
+const { c } = Astro.props;
+const cells = Array.from({ length: 9 }, (_, i) => i);
+---
+
+<section class="team" id="team">
+  <div class="wrap">
+    <header class="team__head">
+      <p class="label"><b>04</b>{c.team.label}</p>
+      <h2 class="h2" data-lines>
+        <span class="is-bold">{c.team.title[0]}</span>
+        <span class="is-light">{c.team.title[1]}</span>
+      </h2>
+      <p class="lede" data-fade>{c.team.text}</p>
+    </header>
+
+    <div class="founders" data-stagger>
+      {founders.map((f, fi) => (
+        <article class="founder" data-tilt>
+          <div class="founder__art" aria-hidden="true">
+            {f.photo ? (
+              <img src={f.photo} alt="" loading="lazy" decoding="async" />
+            ) : (
+              <Fragment>
+                <div class="founder__grid" data-founder-grid>
+                  {cells.map((i) => (
+                    <i style={`--c: var(--${f.tiles[(i + fi) % f.tiles.length]})`} />
+                  ))}
+                </div>
+                <span class="founder__initial">{f.initial}</span>
+              </Fragment>
+            )}
+          </div>
+          <div class="founder__meta">
+            <div>
+              <h3>{f.name}</h3>
+              <p>{c.team.role}</p>
+            </div>
+            <div class="founder__tags">
+              <span class="chip">{f.school}</span>
+              {f.linkedin && (
+                <a class="chip chip--link" href={f.linkedin} target="_blank" rel="noopener">
+                  LinkedIn
+                  <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg>
+                </a>
+              )}
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

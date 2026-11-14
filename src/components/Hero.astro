@@ -1,0 +1,62 @@
+---
+import { apps, storeData } from '../data/apps';
+import type { Locale } from '../config';
+import type { Content } from '../content/en';
+
+interface Props {
+  locale: Locale;
+  c: Content;
+}
+const { locale, c } = Astro.props;
+---
+
+<section class="hero" id="top" data-hero>
+  <canvas class="hero__gl" data-gl aria-hidden="true"></canvas>
+  <div class="hero__veil" aria-hidden="true"></div>
+
+  <div class="hero__inner wrap">
+    <p class="eyebrow" data-hero-fade>
+      <i class="pulse" aria-hidden="true"></i>
+      {c.hero.eyebrow}
+    </p>
+
+    <h1 class="hero__title" aria-label={c.hero.title.join(' ')}>
+      <span class="hero__line" aria-hidden="true"><span class="hero__word is-bold" data-hero-line>{c.hero.title[0]}</span></span>
+      <span class="hero__line" aria-hidden="true"><span class="hero__word is-light" data-hero-line>{c.hero.title[1]}</span></span>
+    </h1>
+
+    <div class="hero__foot">
+      <p class="hero__sub" data-hero-fade>{c.hero.sub}</p>
+      <div class="hero__cta" data-hero-fade>
+        <a class="btn btn--light" href="#apps" data-magnetic>
+          <span>{c.hero.primary}</span>
+          <svg class="ico" aria-hidden="true"><use href="#i-chevron"></use></svg>
+        </a>
+        <a class="btn btn--ghost" href="#contact" data-magnetic>
+          <span>{c.hero.secondary}</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__bar wrap" data-hero-fade>
+    <div class="dock">
+      <span class="dock__label mono">{c.hero.dock}</span>
+      <ul class="dock__apps">
+        {apps.map((app) => (
+          <li>
+            <a href={`#${app.slug}`} class="dock__app">
+              <img src={storeData(app.slug, locale).iconSmall} alt="" width="40" height="40" decoding="async" />
+              <span>{app.name}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <span class="hero__place mono">{c.hero.place}</span>
+    <a class="scrollcue mono" href="#studio">
+      {c.hero.scroll}
+      <i aria-hidden="true"></i>
+    </a>
+  </div>
+</section>

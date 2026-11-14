@@ -1,0 +1,13 @@
+{
+  "name": "Vik Studios",
+  "short_name": "Vik Studios",
+  "description": "AI-native mobile app studio. Fast-Forward Innovation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#00113D",
+  "theme_color": "#00113D",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
