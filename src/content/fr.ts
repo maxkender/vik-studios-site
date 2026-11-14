@@ -37,17 +37,23 @@ const fr: Content = {
     primary: 'Voir nos apps',
     secondary: 'Travailler avec nous',
     stats: [
-      { value: '500k+', label: 'téléchargements' },
       { value: '40+', label: 'pays' },
       { value: '26', label: 'langues' },
       { value: '4,7★', label: 'pour Sophia' },
       { value: '0 €', label: 'levés' },
     ],
+    figures: {
+      label: 'En chiffres',
+      items: [
+        { value: '1 000 000', label: 'téléchargements', note: 'sur nos trois apps' },
+        { value: '1 000 000 $', label: 'd’ARR', note: 'revenu annuel récurrent, toutes apps confondues' },
+      ],
+    },
+    marquee: ['Nous créons les apps que vous aimez', 'Conçu à Paris', 'Utilisé dans plus de 40 pays', 'Autofinancé et rentable'],
     apps: {
       label: 'Nos apps',
       title: 'Trois apps, faites maison.',
       cta: 'Voir toutes les apps',
-      open: 'Découvrir',
     },
     who: {
       label: 'Qui sommes-nous',
@@ -138,7 +144,7 @@ const fr: Content = {
         { date: 'Avril 2026', text: 'Sophia arrive sur l’App Store.' },
         { date: 'Septembre 2026', text: 'Lancement de Micabo.' },
         { date: 'Octobre 2026', text: 'Lancement d’UnSwipe.' },
-        { date: 'Aujourd’hui', text: 'Plus de 500 000 téléchargements, dans plus de 40 pays.' },
+        { date: 'Aujourd’hui', text: '1 000 000 de téléchargements, dans plus de 40 pays.' },
       ],
     },
     founders: {

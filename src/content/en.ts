@@ -35,17 +35,23 @@ const en = {
     primary: 'See our apps',
     secondary: 'Work with us',
     stats: [
-      { value: '500k+', label: 'downloads' },
       { value: '40+', label: 'countries' },
       { value: '26', label: 'languages' },
       { value: '4.7★', label: 'for Sophia' },
       { value: '€0', label: 'raised' },
     ],
+    figures: {
+      label: 'In numbers',
+      items: [
+        { value: '1,000,000', label: 'downloads', note: 'across our three apps' },
+        { value: '$1,000,000', label: 'ARR', note: 'annual recurring revenue, all apps combined' },
+      ],
+    },
+    marquee: ['We build the apps you love', 'Designed in Paris', 'Used in 40+ countries', 'Bootstrapped and profitable'],
     apps: {
       label: 'Our apps',
       title: 'Three apps, made in-house.',
       cta: 'See all apps',
-      open: 'Discover',
     },
     who: {
       label: 'Who we are',
@@ -136,7 +142,7 @@ const en = {
         { date: 'April 2026', text: 'Sophia launches on the App Store.' },
         { date: 'September 2026', text: 'Micabo launches.' },
         { date: 'October 2026', text: 'UnSwipe launches.' },
-        { date: 'Today', text: '500k+ downloads, in 40+ countries.' },
+        { date: 'Today', text: '1,000,000 downloads, in 40+ countries.' },
       ],
     },
     founders: {

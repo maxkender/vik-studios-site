@@ -12,11 +12,11 @@ const { locale, c } = Astro.props;
 
 <section class="section">
   <div class="wrap">
-    <div class="band" data-reveal>
+    <div class="band" data-band>
       <div class="band__mark" aria-hidden="true"><Mark pad={0} /></div>
       <h2 class="h2">{c.home.cta.title}</h2>
       <p class="lede">{c.home.cta.text}</p>
-      <a class="btn" href={href(locale, 'work')}>{c.home.cta.button}</a>
+      <a class="btn" href={href(locale, 'work')} data-magnetic>{c.home.cta.button}</a>
     </div>
   </div>
 </section>

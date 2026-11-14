@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Mark from '../Mark.astro';
 import Orbit from '../Orbit.astro';
+import Odometer from '../Odometer.astro';
 import Founders from '../Founders.astro';
 import CtaBand from '../CtaBand.astro';
 import StoreButtons from '../StoreButtons.astro';
@@ -14,28 +16,36 @@ interface Props {
 const { locale } = Astro.props;
 const c = t(locale);
 const h = c.home;
+const pad = (n: number) => String(n).padStart(2, '0');
+const words = h.who.title.split(/\s+/);
 ---
 
 <Base locale={locale} page="home" title={c.meta.home.title} description={c.meta.home.description}>
+  {/* Intro: the mark assembles, then the curtain wipes away. */}
+  <div class="loader" data-loader aria-hidden="true">
+    <Mark pad={0} />
+  </div>
+  <div class="progress" data-progress aria-hidden="true"></div>
+
   <section class="hero" id="top" data-hero>
     <div class="hero__grid wrap">
-      <div class="hero__copy">
-        <p class="label">{h.eyebrow}</p>
-        <h1 class="hero__title">
-          <span>{h.title[0]}</span>
-          <em>{h.title[1]}</em>
+      <div class="hero__copy" data-hero-copy>
+        <p class="label" data-hero-fade>{h.eyebrow}</p>
+        <h1 class="hero__title" aria-label={h.title.join(' ')}>
+          <span data-hero-lines aria-hidden="true">{h.title[0]}</span>
+          <span class="hero__mask" aria-hidden="true"><em data-hero-em>{h.title[1]}</em></span>
         </h1>
-        <p class="hero__intro">{h.intro}</p>
-        <div class="hero__cta">
-          <a class="btn" href={href(locale, 'apps')}>{h.primary}</a>
-          <a class="btn btn--ghost" href={href(locale, 'work')}>{h.secondary}</a>
+        <p class="hero__intro" data-hero-fade>{h.intro}</p>
+        <div class="hero__cta" data-hero-fade>
+          <a class="btn" href={href(locale, 'apps')} data-magnetic>{h.primary}</a>
+          <a class="btn btn--ghost" href={href(locale, 'work')} data-magnetic>{h.secondary}</a>
         </div>
       </div>
       <Orbit locale={locale} />
     </div>
 
     <div class="wrap">
-      <dl class="stats">
+      <dl class="stats" data-hero-fade>
         {h.stats.map((s) => (
           <div class="stat">
             <dt>{s.value}</dt>
@@ -46,43 +56,82 @@ const h = c.home;
     </div>
   </section>
 
-  <section class="section" id="apps">
+  <section class="figures" id="numbers">
     <div class="wrap">
-      <header class="section__head" data-reveal>
-        <div>
-          <p class="label">{h.apps.label}</p>
-          <h2 class="h2">{h.apps.title}</h2>
+      <p class="label" data-reveal>{h.figures.label}</p>
+      {h.figures.items.map((f, i) => (
+        <div class="figure" data-figure style={`--c: var(--${i === 0 ? 'cyan' : 'amber'})`}>
+          <i class="figure__rule" aria-hidden="true" />
+          <p class="figure__value"><Odometer value={f.value} /></p>
+          <p class="figure__label">
+            <strong>{f.label}</strong>
+            <span>{f.note}</span>
+          </p>
         </div>
-        <a class="textlink" href={href(locale, 'apps')}>
-          {h.apps.cta}
-          <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
-        </a>
-      </header>
+      ))}
+    </div>
+  </section>
 
-      <ul class="appgrid">
-        {apps.map((app) => (
-          <li class="appcard" data-reveal data-tilt style={`--glow: ${app.color}`}>
-            <a class="appcard__main" href={`${href(locale, 'apps')}#${app.slug}`}>
-              <span class="appcard__icon">
-                <img src={storeData(app.slug, locale).icon} alt="" width="512" height="512" loading="lazy" decoding="async" />
+  <div class="marquee" data-marquee aria-hidden="true">
+    {[0, 1].map((r) => (
+      <div class:list={['marquee__row', { 'is-outline': r === 1 }]} data-marquee-row data-dir={r === 0 ? -1 : 1}>
+        {[0, 1].map(() => (
+          <div class="marquee__track">
+            {(r === 0 ? h.marquee : [...h.marquee].reverse()).map((item) => (
+              <span class="marquee__item">
+                {item}
+                <Mark pad={0.6} />
               </span>
-              <h3 class="appcard__name">{app.name}</h3>
-              <p class="appcard__line">{c.apps.items[app.slug].line}</p>
-            </a>
-            <StoreButtons slug={app.slug} name={app.name} locale={locale} c={c} compact />
-          </li>
+            ))}
+          </div>
         ))}
-      </ul>
+      </div>
+    ))}
+  </div>
+
+  <section class="deck" id="apps">
+    <header class="deck__head wrap">
+      <div data-reveal>
+        <p class="label">{h.apps.label}</p>
+        <h2 class="h2">{h.apps.title}</h2>
+      </div>
+      <a class="textlink" href={href(locale, 'apps')} data-reveal>
+        {h.apps.cta}
+        <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>
+      </a>
+    </header>
+
+    <div class="deck__stack" data-deck>
+      {apps.map((app, i) => {
+        const copy = c.apps.items[app.slug];
+        return (
+          <article class="slab" data-slab style={`--glow: ${app.color}`}>
+            <div class="slab__card" data-slab-card>
+              <div class="slab__copy">
+                <p class="slab__index">{pad(i + 1)} <i>/ {pad(apps.length)}</i> · {copy.category}</p>
+                <h3 class="slab__name" data-slab-name>{app.name}</h3>
+                <p class="slab__tagline">{copy.tagline}</p>
+                <StoreButtons slug={app.slug} name={app.name} locale={locale} c={c} />
+              </div>
+              <a class="slab__icon" href={`${href(locale, 'apps')}#${app.slug}`} aria-label={app.name} data-slab-icon>
+                <img src={storeData(app.slug, locale).icon} alt="" width="512" height="512" loading="lazy" decoding="async" />
+              </a>
+            </div>
+          </article>
+        );
+      })}
     </div>
   </section>
 
   <section class="section section--who">
     <div class="wrap who">
-      <div class="who__copy" data-reveal>
-        <p class="label">{h.who.label}</p>
-        <h2 class="h2">{h.who.title}</h2>
-        <p class="lede">{h.who.text}</p>
-        <a class="btn btn--ghost" href={href(locale, 'about')}>{h.who.cta}</a>
+      <div class="who__copy">
+        <p class="label" data-reveal>{h.who.label}</p>
+        <h2 class="h2 who__statement" data-words aria-label={h.who.title}>
+          {words.map((w) => <Fragment><span class="w" aria-hidden="true">{w}</span>{' '}</Fragment>)}
+        </h2>
+        <p class="lede" data-reveal>{h.who.text}</p>
+        <a class="btn btn--ghost" href={href(locale, 'about')} data-reveal data-magnetic>{h.who.cta}</a>
       </div>
       <Founders role={c.about.founders.role} />
     </div>

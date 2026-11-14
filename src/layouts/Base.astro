@@ -73,7 +73,13 @@ const jsonLd = {
 
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     <script is:inline>
-      document.documentElement.classList.replace('no-js', 'js');
+      (function (d) {
+        d.classList.replace('no-js', 'js');
+        // If the main script never arrives, show everything anyway.
+        setTimeout(function () {
+          if (!d.classList.contains('is-ready')) d.classList.add('is-ready', 'is-bailed');
+        }, 6000);
+      })(document.documentElement);
     </script>
   </head>
   <body>

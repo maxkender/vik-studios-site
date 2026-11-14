@@ -2,7 +2,7 @@
 
 Website for [Vik Studios](https://vikstudios.com), the app studio behind Sophia, Micabo and UnSwipe.
 
-Static site built with [Astro](https://astro.build), no runtime dependencies. English is the base language at `/`; French mirrors every page under `/fr/`.
+Static site built with [Astro](https://astro.build). Animation uses [GSAP](https://gsap.com) and [Lenis](https://lenis.darkroom.engineering) (smooth scroll). English is the base language at `/`; French mirrors every page under `/fr/`.
 
 | Page | English | French |
 | --- | --- | --- |
@@ -34,7 +34,7 @@ Requires Node 20+.
 | One file per page | `src/components/views/*.astro` |
 | Shared pieces (nav, footer, hero orbit, …) | `src/components/*.astro` |
 | Styles (tokens at the top) | `src/styles/global.css` |
-| Menu, hero parallax, icon tilt, reveals | `src/scripts/main.ts` |
+| All animation (intro, hero, rolling numbers, marquee, app deck) | `src/scripts/main.ts` |
 | Logo, favicons, share image | `public/brand/`, `public/` |
 
 ## Common edits
@@ -76,5 +76,5 @@ Any static host works. On Vercel, Netlify or Cloudflare Pages: import the reposi
 
 ## Accessibility notes
 
-- With `prefers-reduced-motion`, nothing animates.
+- With `prefers-reduced-motion`, the intro, smooth scroll and scroll animations are all switched off.
 - Works without JavaScript: every page is server-rendered.

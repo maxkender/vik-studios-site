@@ -1,0 +1,26 @@
+---
+/**
+ * A number whose digits roll into place. Each digit is a vertical strip of 0-9;
+ * the right figure shows without JavaScript, and the script rolls it from zero.
+ */
+interface Props {
+  value: string;
+}
+const { value } = Astro.props;
+const chars = [...value];
+const strip = [...'01234567890123456789'];
+---
+
+<span class="odo" data-odo role="img" aria-label={value}>
+  {chars.map((ch) =>
+    /\d/.test(ch) ? (
+      <span class="odo__col" aria-hidden="true">
+        <span class="odo__strip" data-digit={ch} style={`--d: ${10 + Number(ch)}`}>
+          {strip.map((n) => <i>{n}</i>)}
+        </span>
+      </span>
+    ) : (
+      <span class:list={['odo__sep', { 'odo__sep--symbol': /[^\s.,  ]/.test(ch) }]} aria-hidden="true">{ch}</span>
+    ),
+  )}
+</span>

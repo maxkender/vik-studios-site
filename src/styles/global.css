@@ -605,14 +605,24 @@ button {
   display: block;
   text-wrap: balance;
 }
+.hero__mask {
+  overflow: hidden;
+  /* room for descenders inside the mask */
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+}
+.ln-mask {
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
 .hero__title em {
   font-style: normal;
+  background-size: 220% 100%;
   background: var(--brand-gradient);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
   color: var(--cyan);
-  padding-bottom: 0.1em;
 }
 .hero__intro {
   max-width: 34rem;
@@ -653,15 +663,19 @@ button {
   border-style: dashed;
   border-color: rgba(255, 255, 255, 0.2);
 }
+.orbit__track {
+  position: absolute;
+  inset: 0;
+}
 .orbit__ring--outer {
   inset: 4%;
   background: radial-gradient(closest-side, transparent 78%, rgba(255, 255, 255, 0.035));
 }
 .orbit__dot {
   position: absolute;
-  width: 2.2%;
+  width: 13px;
   aspect-ratio: 1;
-  margin: -1.1% 0 0 -1.1%;
+  margin: -6.5px 0 0 -6.5px;
   border-radius: 22%;
   background: var(--c);
   rotate: 45deg;
@@ -720,7 +734,7 @@ button {
 /* Stats: one quiet line under the hero */
 .stats {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   border-top: 1px solid var(--line);
 }
 .stat {
@@ -762,8 +776,7 @@ button {
     border-left: 0;
     border-bottom: 1px solid var(--line);
   }
-  .stat:last-child {
-    grid-column: 1 / -1;
+  .stat:nth-last-child(-n + 2) {
     border-bottom: 0;
   }
   .orbit__name {
@@ -1298,65 +1311,362 @@ button {
   margin-top: 8px;
 }
 
-/* 7. Motion --------------------------------------------------------------- */
+/* 7. Home: intro, numbers, marquee, app deck ------------------------------ */
+
+/* Intro curtain (home only) */
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  place-items: center;
+  background: var(--bg);
+}
+.js .loader {
+  display: grid;
+}
+.loader.is-done,
+.is-bailed .loader {
+  display: none;
+}
+.loader .mark {
+  width: min(34vw, 170px);
+  height: auto;
+  overflow: visible;
+}
+.progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 60;
+  height: 3px;
+  background: linear-gradient(90deg, var(--violet), var(--cyan), var(--blue), var(--amber), var(--coral));
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+
+/* The two big figures, digits rolling into place */
+.figures {
+  padding-block: clamp(64px, 9vw, 130px) clamp(24px, 4vw, 56px);
+}
+.figure {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 8px 32px;
+  padding-block: clamp(16px, 2.4vw, 34px);
+}
+.figure:first-of-type {
+  margin-top: clamp(18px, 2.6vw, 36px);
+}
+.figure__rule {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: linear-gradient(90deg, var(--c), var(--line) 30%);
+  transform-origin: 0 50%;
+}
+.figure__value {
+  font-size: clamp(3rem, 13.2vw, 13.2rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+}
+.odo {
+  display: inline-flex;
+  align-items: flex-end;
+  line-height: 1;
+}
+.odo__col {
+  display: inline-block;
+  height: 1em;
+  overflow: hidden;
+}
+.odo__strip {
+  display: block;
+  transform: translateY(calc(var(--d) * -1em));
+  will-change: transform;
+}
+.odo__strip i {
+  display: block;
+  height: 1em;
+  line-height: 1;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+.odo__sep {
+  display: inline-block;
+  line-height: 1;
+}
+.odo__sep--symbol {
+  color: var(--c);
+}
+.figure__label {
+  display: grid;
+  justify-items: end;
+  padding-bottom: clamp(2px, 1.2vw, 20px);
+  text-align: right;
+}
+.figure__label strong {
+  font-size: clamp(1.3rem, 2.8vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: var(--c);
+}
+.figure__label span {
+  max-width: 16rem;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+@media (max-width: 900px) {
+  .figure {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .figure__label {
+    justify-items: start;
+    text-align: left;
+  }
+}
+
+/* Marquee */
+.marquee {
+  display: grid;
+  gap: 4px;
+  padding-block: clamp(40px, 7vw, 96px);
+  overflow: hidden;
+}
+.marquee__row {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+.marquee__track {
+  display: flex;
+  flex: none;
+}
+.marquee__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding-right: 0.4em;
+  font-size: clamp(2.4rem, 7.6vw, 7.4rem);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+}
+.marquee__item .mark {
+  width: 0.62em;
+  height: 0.62em;
+}
+.marquee__row.is-outline .marquee__item {
+  font-weight: 300;
+  color: var(--bg);
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.45);
+  paint-order: stroke fill;
+}
+.marquee__row.is-outline .mark {
+  opacity: 0.5;
+}
+
+/* App deck: one large card per app; on desktop they stack as you scroll */
+.deck {
+  padding-top: clamp(40px, 6vw, 90px);
+}
+.deck__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px 32px;
+  margin-bottom: clamp(24px, 3.4vw, 48px);
+}
+.slab {
+  padding: 8px clamp(8px, 1.2vw, 18px);
+}
+.slab__card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 28px;
+  padding: clamp(28px, 7vw, 56px);
+  border-radius: clamp(26px, 3.4vw, 48px);
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(70% 90% at 82% 50%, color-mix(in srgb, var(--glow) 38%, transparent), transparent 70%),
+    linear-gradient(160deg, #0b1740, #02081c);
+  overflow: hidden;
+  isolation: isolate;
+  transform-origin: 50% 0;
+}
+.slab__card::after {
+  /* dims the card while the next one slides over it */
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: var(--bg);
+  opacity: var(--dim, 0);
+  pointer-events: none;
+}
+.slab__copy {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: clamp(10px, 1.8vh, 20px);
+  min-width: 0;
+}
+.slab__index {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.slab__index i {
+  font-style: normal;
+  opacity: 0.6;
+}
+.slab__name {
+  font-size: clamp(3.4rem, 15vw, 6rem);
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.055em;
+}
+.slab__tagline {
+  max-width: 19em;
+  font-size: clamp(1.15rem, 2vw, 1.9rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: rgba(255, 255, 255, 0.88);
+  text-wrap: balance;
+}
+.slab__icon {
+  display: block;
+  width: min(56vw, 230px);
+  perspective: 1000px;
+}
+.slab__icon img {
+  width: 100%;
+  height: auto;
+  border-radius: 22.5%;
+  box-shadow:
+    0 50px 100px -30px var(--glow),
+    0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+@media (min-width: 901px) and (min-height: 620px) {
+  .slab {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100svh;
+  }
+  .slab__card {
+    height: 100%;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    align-items: center;
+    padding: clamp(96px, 13vh, 130px) clamp(32px, 5.4vw, 104px) clamp(32px, 6vh, 72px);
+  }
+  .slab__name {
+    font-size: min(11.5vw, 22vh);
+  }
+  .slab__icon {
+    justify-self: center;
+    width: min(100%, 46vh, 440px);
+  }
+}
+
+/* Who we are: the statement lights up word by word */
+.who__statement .w {
+  display: inline-block;
+}
+
+/* 8. Motion --------------------------------------------------------------- */
 @media (prefers-reduced-motion: no-preference) {
-  /* Hero: the copy rises, the mark assembles tile by tile, the apps pop into orbit */
-  .hero__copy > *,
+  /* Inner pages: the header copy rises in */
   .pagehead .wrap > * {
     animation: rise 0.9s var(--ease) both;
   }
-  .hero__copy > :nth-child(2),
   .pagehead .wrap > :nth-child(2) {
     animation-delay: 0.08s;
   }
-  .hero__copy > :nth-child(3),
   .pagehead .wrap > :nth-child(3) {
     animation-delay: 0.18s;
   }
-  .hero__copy > :nth-child(4) {
-    animation-delay: 0.26s;
+
+  /* Hero visual. Everything waits for .is-ready (set once the intro curtain opens). */
+  .js:not(.is-ready) .orbit__mark .t,
+  .js:not(.is-ready) .orbit__app img,
+  .js:not(.is-ready) .orbit__name,
+  .js:not(.is-ready) .orbit__ring,
+  .js:not(.is-ready) .orbit__glow,
+  .js:not(.is-ready) .orbit__dot {
+    opacity: 0;
   }
-  .stats {
-    animation: rise 0.9s var(--ease) 0.5s both;
-  }
-  .orbit__ring,
-  .orbit__glow,
-  .orbit__dot {
+  .is-ready .orbit__ring,
+  .is-ready .orbit__glow,
+  .is-ready .orbit__dot {
     animation: fade 1.4s ease 0.2s both;
   }
-  .orbit__mark .t {
+  .is-ready .orbit__mark .t {
     transform-box: fill-box;
     transform-origin: center;
-    animation: tile 0.8s cubic-bezier(0.2, 1.3, 0.3, 1) both;
-  }
-  .orbit__mark .t-dot {
-    animation-delay: 0.25s;
+    animation:
+      tile 0.8s cubic-bezier(0.2, 1.3, 0.3, 1) calc(0.2s + var(--n, 0) * 0.1s) both,
+      glint 5s ease-in-out calc(2.4s + var(--n, 0) * 0.16s) infinite;
   }
   .orbit__mark .t-violet {
-    animation-delay: 0.37s;
+    --n: 1;
   }
   .orbit__mark .t-cyan {
-    animation-delay: 0.47s;
+    --n: 2;
   }
   .orbit__mark .t-blue {
-    animation-delay: 0.57s;
+    --n: 3;
   }
   .orbit__mark .t-amber {
-    animation-delay: 0.67s;
+    --n: 4;
   }
   .orbit__mark .t-coral {
-    animation-delay: 0.77s;
+    --n: 5;
   }
-  .orbit__app img {
+  .is-ready .orbit__app img {
     animation:
-      pop 0.7s cubic-bezier(0.2, 1.4, 0.3, 1) calc(1s + var(--i) * 0.14s) both,
-      bob 7s ease-in-out calc(1.9s + var(--i) * 0.9s) infinite alternate;
+      pop 0.7s cubic-bezier(0.2, 1.4, 0.3, 1) calc(0.9s + var(--i) * 0.14s) both,
+      bob 5s ease-in-out calc(1.8s + var(--i) * 0.9s) infinite alternate;
   }
-  .orbit__name {
-    animation: fade 0.8s ease calc(1.5s + var(--i) * 0.14s) both;
+  .is-ready .orbit__name {
+    animation: fade 0.8s ease calc(1.4s + var(--i) * 0.14s) both;
+  }
+  /* The apps revolve around the mark; each one counter-rotates to stay upright. */
+  .orbit__track {
+    animation: turn 70s linear infinite;
+  }
+  .orbit__app {
+    animation: turn 70s linear infinite reverse;
+  }
+  .orbit__ring--inner {
+    animation: turn 110s linear infinite reverse;
+  }
+  .orbit:hover .orbit__track,
+  .orbit:hover .orbit__app {
+    animation-play-state: paused;
   }
   .orbit [data-depth] {
     transition: translate 0.5s var(--ease);
+  }
+  .hero__title em {
+    animation: sheen 7s ease-in-out infinite alternate;
+  }
+  .slab__icon img {
+    animation: bob 5s ease-in-out infinite alternate;
   }
 
   /* Sections fade up as they enter the screen */
@@ -1390,6 +1700,16 @@ button {
     transform: scale(0.2);
   }
 }
+@keyframes glint {
+  0%,
+  16%,
+  100% {
+    filter: none;
+  }
+  8% {
+    filter: brightness(1.5);
+  }
+}
 @keyframes pop {
   from {
     opacity: 0;
@@ -1398,11 +1718,24 @@ button {
 }
 @keyframes bob {
   to {
-    transform: translateY(-9px);
+    transform: translateY(-10px);
+  }
+}
+@keyframes turn {
+  to {
+    rotate: 360deg;
+  }
+}
+@keyframes sheen {
+  to {
+    background-position: 100% 0;
   }
 }
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .loader {
+    display: none !important;
   }
 }
