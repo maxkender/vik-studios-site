@@ -4,256 +4,37 @@
     "sophia": {
       "id": 6760919622,
       "icon": "/apps/sophia/icon-512.webp",
-      "iconSmall": "/apps/sophia/icon-192.webp",
-      "languages": 29,
-      "releaseDate": "2026-04-07",
-      "version": "1.11",
-      "genre": "Education",
       "en": {
         "name": "Sophia : General Knowledge",
-        "url": "https://apps.apple.com/us/app/sophia-general-knowledge/id6760919622",
-        "rating": 4.7,
-        "ratingCount": 216,
-        "screenshots": [
-          {
-            "src": "/apps/sophia/en-01.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/en-02.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/en-03.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/en-04.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/en-05.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/en-06.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/en-07.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/en-08.webp",
-            "width": 720,
-            "height": 1561
-          }
-        ]
+        "url": "https://apps.apple.com/us/app/sophia-general-knowledge/id6760919622"
       },
       "fr": {
         "name": "Sophia : Culture Générale",
-        "url": "https://apps.apple.com/fr/app/sophia-culture-g%C3%A9n%C3%A9rale/id6760919622",
-        "rating": 4.7,
-        "ratingCount": 631,
-        "screenshots": [
-          {
-            "src": "/apps/sophia/fr-01.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/fr-02.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/fr-03.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/fr-04.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/fr-05.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/fr-06.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/fr-07.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/sophia/fr-08.webp",
-            "width": 720,
-            "height": 1561
-          }
-        ]
+        "url": "https://apps.apple.com/fr/app/sophia-culture-g%C3%A9n%C3%A9rale/id6760919622"
       }
     },
     "micabo": {
       "id": 6806651497,
       "icon": "/apps/micabo/icon-512.webp",
-      "iconSmall": "/apps/micabo/icon-192.webp",
-      "languages": 24,
-      "releaseDate": "2026-09-14",
-      "version": "1.11",
-      "genre": "Education",
       "en": {
         "name": "Micabo - Study with AI",
-        "url": "https://apps.apple.com/us/app/micabo-study-with-ai/id6806651497",
-        "rating": 5,
-        "ratingCount": 7,
-        "screenshots": [
-          {
-            "src": "/apps/micabo/en-01.webp",
-            "width": 720,
-            "height": 1564
-          },
-          {
-            "src": "/apps/micabo/en-02.webp",
-            "width": 720,
-            "height": 1564
-          },
-          {
-            "src": "/apps/micabo/en-03.webp",
-            "width": 720,
-            "height": 1564
-          },
-          {
-            "src": "/apps/micabo/en-04.webp",
-            "width": 720,
-            "height": 1564
-          },
-          {
-            "src": "/apps/micabo/en-05.webp",
-            "width": 720,
-            "height": 1564
-          }
-        ]
+        "url": "https://apps.apple.com/us/app/micabo-study-with-ai/id6806651497"
       },
       "fr": {
         "name": "Micabo - Révise avec l'IA",
-        "url": "https://apps.apple.com/fr/app/micabo-r%C3%A9vise-avec-lia/id6806651497",
-        "rating": 4.4,
-        "ratingCount": 24,
-        "screenshots": [
-          {
-            "src": "/apps/micabo/fr-01.webp",
-            "width": 720,
-            "height": 1564
-          },
-          {
-            "src": "/apps/micabo/fr-02.webp",
-            "width": 720,
-            "height": 1564
-          },
-          {
-            "src": "/apps/micabo/fr-03.webp",
-            "width": 720,
-            "height": 1564
-          },
-          {
-            "src": "/apps/micabo/fr-04.webp",
-            "width": 720,
-            "height": 1564
-          },
-          {
-            "src": "/apps/micabo/fr-05.webp",
-            "width": 720,
-            "height": 1564
-          }
-        ]
+        "url": "https://apps.apple.com/fr/app/micabo-r%C3%A9vise-avec-lia/id6806651497"
       }
     },
     "unswipe": {
       "id": 6814633088,
       "icon": "/apps/unswipe/icon-512.webp",
-      "iconSmall": "/apps/unswipe/icon-192.webp",
-      "languages": 25,
-      "releaseDate": "2026-10-07",
-      "version": "1.1.5",
-      "genre": "Productivity",
       "en": {
         "name": "UnSwipe: Beat Social Addiction",
-        "url": "https://apps.apple.com/us/app/unswipe-beat-social-addiction/id6814633088",
-        "rating": 4,
-        "ratingCount": 2,
-        "screenshots": [
-          {
-            "src": "/apps/unswipe/en-01.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/unswipe/en-02.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/unswipe/en-03.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/unswipe/en-04.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/unswipe/en-05.webp",
-            "width": 720,
-            "height": 1561
-          }
-        ]
+        "url": "https://apps.apple.com/us/app/unswipe-beat-social-addiction/id6814633088"
       },
       "fr": {
         "name": "UnSwipe: Réseau Anti Addiction",
-        "url": "https://apps.apple.com/fr/app/unswipe-r%C3%A9seau-anti-addiction/id6814633088",
-        "rating": 4.6,
-        "ratingCount": 15,
-        "screenshots": [
-          {
-            "src": "/apps/unswipe/fr-01.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/unswipe/fr-02.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/unswipe/fr-03.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/unswipe/fr-04.webp",
-            "width": 720,
-            "height": 1561
-          },
-          {
-            "src": "/apps/unswipe/fr-05.webp",
-            "width": 720,
-            "height": 1561
-          }
-        ]
+        "url": "https://apps.apple.com/fr/app/unswipe-r%C3%A9seau-anti-addiction/id6814633088"
       }
     }
   }

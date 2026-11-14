@@ -1,24 +1,52 @@
 ---
-import Chevron from './Chevron.astro';
+import Mark from './Mark.astro';
+import { apps, storeData } from '../data/apps';
+import type { Locale } from '../config';
 import type { Content } from '../content/en';
 
 interface Props {
+  locale: Locale;
   c: Content;
 }
-const { c } = Astro.props;
+const { locale, c } = Astro.props;
+
+/** Loose brand tiles that fall with the icons: colour + relative size. */
+const tiles = [
+  ['violet', 1.25], ['cyan', 0.8], ['blue', 1.05], ['amber', 1.3], ['coral', 0.9],
+  ['cyan', 1.15], ['violet', 0.7], ['coral', 1.2], ['blue', 0.75], ['amber', 0.85],
+] as const;
 ---
 
 <section class="hero" id="top">
   <div class="hero__inner wrap">
     <p class="eyebrow">{c.hero.eyebrow}</p>
-    <h1 class="hero__title">{c.hero.title}</h1>
+    <h1 class="hero__title">
+      <span>{c.hero.title[0]}</span>
+      <span>{c.hero.title[1]}</span>
+    </h1>
     <p class="hero__sub">{c.hero.sub}</p>
     <div class="hero__cta">
       <a class="btn btn--light" href="#apps">{c.hero.primary}</a>
       <a class="btn btn--ghost" href="#contact">{c.hero.secondary}</a>
     </div>
+    <p class="hero__hint" aria-hidden="true">
+      <span class="for-fine">{c.hero.hintDrag}</span>
+      <span class="for-coarse">{c.hero.hintTap}</span>
+    </p>
   </div>
-  <div class="hero__v" aria-hidden="true">
-    <Chevron direction="down" radius={1} />
+
+  {/* Everything in here is a physical object: it falls, piles up and can be thrown. */}
+  <div class="pit" data-pit aria-hidden="true">
+    {tiles.slice(0, 4).map(([color, size]) => <i class="pit__item pit__tile" data-body style={`--c: var(--${color}); --k: ${size}`} />)}
+    {c.hero.pills.map((pill, i) => (
+      <span class:list={['pit__item', 'pit__pill', `pit__pill--${i}`]} data-body>
+        <b>{pill.value}</b>
+        {pill.label}
+      </span>
+    ))}
+    {tiles.slice(4, 7).map(([color, size]) => <i class="pit__item pit__tile" data-body style={`--c: var(--${color}); --k: ${size}`} />)}
+    <span class="pit__item pit__tile pit__logo" data-body style="--k: 1.1"><Mark pad={5} /></span>
+    {apps.map((app) => <img class="pit__item pit__icon" data-body src={storeData(app.slug, locale).icon} alt="" width="512" height="512" draggable="false" />)}
+    {tiles.slice(7).map(([color, size]) => <i class="pit__item pit__tile" data-body style={`--c: var(--${color}); --k: ${size}`} />)}
   </div>
 </section>

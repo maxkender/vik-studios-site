@@ -67,14 +67,6 @@ const jsonLd = {
         var d = document.documentElement;
         d.classList.remove('no-js');
         d.classList.add('js');
-        // First visit only: send French browsers to /fr/. An explicit choice always wins.
-        try {
-          var chosen = localStorage.getItem('vik-locale');
-          if (!chosen && location.pathname === '/' && /^fr\b/i.test(navigator.language || '')) {
-            localStorage.setItem('vik-locale', 'fr');
-            location.replace('/fr/' + location.hash);
-          }
-        } catch (e) {}
       })();
     </script>
   </head>

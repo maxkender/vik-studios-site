@@ -1,4 +1,5 @@
 ---
+import { founders } from '../config';
 import type { Content } from '../content/en';
 
 interface Props {
@@ -7,25 +8,30 @@ interface Props {
 const { c } = Astro.props;
 ---
 
-<section class="section studio" id="studio">
-  <div class="wrap">
-    <div class="studio__grid">
-      <div data-reveal>
-        <p class="label">{c.studio.label}</p>
-        <h2 class="h2">{c.studio.title}</h2>
-      </div>
-      <div class="studio__text" data-reveal>
-        {c.studio.text.map((p) => <p>{p}</p>)}
-      </div>
+<section class="studio" id="studio">
+  <div class="wrap studio__grid">
+    <div>
+      <p class="label">{c.studio.label}</p>
+      <h2 class="display">{c.studio.title}</h2>
     </div>
-
-    <dl class="stats" data-reveal>
-      {c.studio.stats.map((s) => (
-        <div class="stat">
-          <dt>{s.value}</dt>
-          <dd>{s.label}</dd>
-        </div>
-      ))}
-    </dl>
+    <div class="studio__body">
+      <p class="studio__text">{c.studio.text}</p>
+      <ul class="founders">
+        {founders.map((f) => (
+          <li class="founder" style={`--c: var(--${f.tiles[0]})`}>
+            {f.photo ? <img src={f.photo} alt="" loading="lazy" decoding="async" /> : <span class="founder__initial" aria-hidden="true">{f.initial}</span>}
+            <div>
+              <strong>{f.name}</strong>
+              <span>{c.studio.role} · {f.school}</span>
+            </div>
+            {f.linkedin && (
+              <a href={f.linkedin} target="_blank" rel="noopener" aria-label={`${f.name} — LinkedIn`}>
+                <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+            )}
+          </li>
+        ))}
+      </ul>
+    </div>
   </div>
 </section>

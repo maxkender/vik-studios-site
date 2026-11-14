@@ -5,8 +5,7 @@ export const site = {
   name: 'Vik Studios',
   legalName: 'Vik Studios SAS',
   url: 'https://vikstudios.com',
-  /** TODO: confirm the address you want people to write to. */
-  email: 'hello@vikstudios.com',
+  email: 'maximilien@vikstudios.com',
   appStoreDeveloper: {
     en: 'https://apps.apple.com/us/developer/vik-studios-sas/id1896332407',
     fr: 'https://apps.apple.com/fr/developer/vik-studios-sas/id1896332407',
