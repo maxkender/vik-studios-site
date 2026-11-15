@@ -25,18 +25,20 @@ const links: { key: PageKey; label: string }[] = [
       <Logo />
     </a>
 
-    <nav class="nav__links" aria-label={c.nav.menu}>
-      {links.slice(0, 2).map((l) => (
-        <a href={href(locale, l.key)} aria-current={page === l.key ? 'page' : undefined}>{l.label}</a>
-      ))}
-    </nav>
-
     <div class="nav__right">
       <a class="lang" href={href(other, page)} hreflang={other} lang={other} aria-label={c.nav.switchLabel}>
         <span class:list={{ 'is-on': locale === 'en' }}>EN</span>
         <span class:list={{ 'is-on': locale === 'fr' }}>FR</span>
       </a>
-      <a class="btn btn--sm nav__cta" href={href(locale, 'work')}>{c.nav.work}</a>
+      <nav class="nav__pill" aria-label={c.nav.menu}>
+        {links.slice(0, 2).map((l, i) => (
+          <a class="nav__link" href={href(locale, l.key)} aria-current={page === l.key ? 'page' : undefined}>
+            {l.label}
+            <sup aria-hidden="true">0{i + 1}</sup>
+          </a>
+        ))}
+        <a class="nav__cta" href={href(locale, 'work')}>{c.nav.work}</a>
+      </nav>
       <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-burger>
         <span class="sr-only" data-open={c.nav.menu} data-close={c.nav.close}>{c.nav.menu}</span>
         <i aria-hidden="true"></i>

@@ -106,7 +106,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
           <article class="slab" data-slab style={`--glow: ${app.color}`}>
             <div class="slab__card" data-slab-card>
               <div class="slab__copy">
-                <p class="slab__index">{pad(i + 1)} <i>/ {pad(apps.length)}</i> · {copy.category}</p>
+                <p class="slab__index"><span>{pad(i + 1)}</span><em class="tag">{copy.category}</em></p>
                 <h3 class="slab__name" data-slab-name>{app.name}</h3>
                 <p class="slab__tagline">{copy.tagline}</p>
                 <StoreButtons slug={app.slug} name={app.name} locale={locale} c={c} />
