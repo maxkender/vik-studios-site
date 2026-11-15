@@ -12,7 +12,7 @@ export const site = {
   },
   /** Leave a link empty to hide it. */
   socials: {
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/company/vik-studios',
     instagram: '',
     tiktok: '',
     x: '',
