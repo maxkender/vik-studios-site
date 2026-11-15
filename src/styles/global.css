@@ -1455,6 +1455,11 @@ button {
   line-height: 1;
   margin-inline: -0.02em;
 }
+/* thousands separated by a space (French): give the gap a real width */
+.odo__sep--space {
+  width: 0.2em;
+  margin: 0;
+}
 .odo__sep--symbol {
   margin-right: 0.02em;
   color: var(--c);

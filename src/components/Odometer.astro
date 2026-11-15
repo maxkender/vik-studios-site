@@ -23,7 +23,7 @@ const strip = [...'01234567890123456789'];
         </span>
       </span>
     ) : (
-      <span class:list={['odo__sep', { 'odo__sep--symbol': /[^\s.,  ]/.test(ch) }]} aria-hidden="true">{ch}</span>
+      <span class:list={['odo__sep', { 'odo__sep--symbol': /[^\s.,  ]/.test(ch), 'odo__sep--space': /[\s  ]/.test(ch) }]} aria-hidden="true">{ch}</span>
     ),
   )}
 </span>
