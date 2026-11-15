@@ -1,0 +1,21 @@
+---
+/** The two Vík photos. `stack` overlaps the tall one on the wide one (home page). */
+import { site } from '../config';
+
+interface Props {
+  caption: string;
+  stack?: boolean;
+}
+const { caption, stack = false } = Astro.props;
+const { wide, tall } = site.photos;
+---
+
+<div class:list={['photos', { 'photos--stack': stack }]} data-reveal>
+  <figure class="photo photo--wide">
+    <img src={wide.src} alt={wide.alt} width="2000" height="1261" loading="lazy" decoding="async" />
+    <figcaption>{caption}</figcaption>
+  </figure>
+  <figure class="photo photo--tall">
+    <img src={tall.src} alt={tall.alt} width="1398" height="1700" loading="lazy" decoding="async" />
+  </figure>
+</div>

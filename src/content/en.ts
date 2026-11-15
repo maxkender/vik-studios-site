@@ -55,8 +55,8 @@ const en = {
     },
     who: {
       label: 'Who we are',
-      title: 'Bootstrapped, profitable, and just getting started.',
-      text: 'We are Adrien and Maximilien. We started Vik Studios as students at HEC Paris and still run it the same way: a small team, close to the product, answering to the people who use our apps rather than to investors.',
+      title: 'Two best friends who fell in love with a town called Vík.',
+      text: 'We are Maximilien and Adrien, two best friends and HEC Paris students. We fell in love with Vík, a small town on the south coast of Iceland, and gave its name to the studio where we build apps together.',
       cta: 'Our story',
     },
     cta: {
@@ -103,14 +103,15 @@ const en = {
   },
   about: {
     label: 'Who we are',
-    title: 'A small studio from Paris, building for the world.',
+    title: 'Two best friends, one town in Iceland.',
     intro:
       'Vik Studios is a small app studio from Paris. We design, build and grow mobile apps in up to 26 languages, for people in 40+ countries. Bootstrapped, profitable, and just getting started.',
+    photoCaption: 'Vík, Iceland',
     story: {
-      title: 'Two founders, one way of working.',
+      title: 'Why “Vik”?',
       text: [
-        'We are Adrien and Maximilien. We started Vik Studios as students at HEC Paris, with a simple idea: make apps we would actually keep on our own phones.',
-        'We do everything ourselves, from the first sketch to the App Store release, and then we stay with each app: we read the reviews, we watch how people use it, and we ship improvements every week.',
+        'We are Maximilien and Adrien: two best friends, and two students at HEC Paris. On a trip to Iceland we fell in love with Vík, a small town between black sand beaches and the open sea.',
+        'When we started building apps together, the name was obvious. We still work the way we travelled: the two of us, doing everything ourselves, from the first sketch to the App Store release.',
       ],
     },
     principles: {

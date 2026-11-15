@@ -18,12 +18,12 @@ export const site = {
     x: '',
   },
   /**
-   * Photos. Drop the files in /public/photos and set the paths, e.g. '/photos/studio.jpg'.
-   * While a path is empty, the page shows a branded panel instead.
+   * Story photos, shown on the home page and on "Who we are".
+   * Replace the files in /public/photos (or change the paths) to swap them.
    */
   photos: {
-    /** Wide picture on the "Who we are" page (landscape, about 16:9). */
-    studio: '',
+    wide: { src: '/photos/vik-plane.webp', alt: 'Adrien and Maximilien sitting on the plane wreck on the black sand near Vík, Iceland' },
+    tall: { src: '/photos/vik-beach.webp', alt: 'Looking out at the sea stacks from the black sand beach at Vík, Iceland' },
   },
 };
 

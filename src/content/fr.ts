@@ -57,8 +57,8 @@ const fr: Content = {
     },
     who: {
       label: 'Qui sommes-nous',
-      title: 'Autofinancé, rentable, et ce n’est que le début.',
-      text: 'Nous sommes Adrien et Maximilien. Nous avons lancé Vik Studios pendant nos études à HEC Paris et nous le menons toujours de la même façon : une petite équipe, proche du produit, qui répond à celles et ceux qui utilisent nos apps plutôt qu’à des investisseurs.',
+      title: 'Deux meilleurs amis tombés amoureux d’une ville appelée Vík.',
+      text: 'Nous sommes Maximilien et Adrien, deux meilleurs amis et étudiants à HEC Paris. Nous sommes tombés amoureux de Vík, une petite ville de la côte sud de l’Islande, et nous avons donné son nom au studio où nous créons des apps ensemble.',
       cta: 'Notre histoire',
     },
     cta: {
@@ -105,14 +105,15 @@ const fr: Content = {
   },
   about: {
     label: 'Qui sommes-nous',
-    title: 'Un petit studio parisien, qui construit pour le monde entier.',
+    title: 'Deux meilleurs amis, une ville en Islande.',
     intro:
       'Vik Studios est un petit studio d’apps parisien. Nous concevons, développons et faisons grandir des apps mobiles disponibles en 26 langues, utilisées dans plus de 40 pays. Autofinancé, rentable, et ce n’est que le début.',
+    photoCaption: 'Vík, Islande',
     story: {
-      title: 'Deux fondateurs, une même façon de travailler.',
+      title: 'Pourquoi « Vik » ?',
       text: [
-        'Nous sommes Adrien et Maximilien. Nous avons lancé Vik Studios pendant nos études à HEC Paris, avec une idée simple : créer des apps que nous garderions vraiment sur nos propres téléphones.',
-        'Nous faisons tout nous-mêmes, du premier croquis à la mise en ligne sur l’App Store. Ensuite, nous restons aux côtés de chaque app : nous lisons les avis, nous observons les usages et nous publions des améliorations chaque semaine.',
+        'Nous sommes Maximilien et Adrien : deux meilleurs amis, et deux étudiants à HEC Paris. Lors d’un voyage en Islande, nous sommes tombés amoureux de Vík, une petite ville entre plages de sable noir et océan.',
+        'Quand nous avons commencé à créer des apps ensemble, le nom s’est imposé. Nous travaillons encore comme nous avons voyagé : à deux, en faisant tout nous-mêmes, du premier croquis à la mise en ligne sur l’App Store.',
       ],
     },
     principles: {

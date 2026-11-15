@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Mark from '../Mark.astro';
 import Orbit from '../Orbit.astro';
 import Odometer from '../Odometer.astro';
-import Founders from '../Founders.astro';
+import StoryPhotos from '../StoryPhotos.astro';
 import CtaBand from '../CtaBand.astro';
 import StoreButtons from '../StoreButtons.astro';
 import { apps, storeData } from '../../data/apps';
@@ -61,7 +61,7 @@ const words = h.who.title.split(/\s+/);
       <p class="label" data-reveal>{h.figures.label}</p>
       <div class="figures__grid">
         {h.figures.items.map((f, i) => (
-          <div class="figure" data-figure style={`--c: var(--${i === 0 ? 'cyan' : 'amber'})`}>
+          <div class="figure" data-figure style={`--c: var(--${i === 0 ? 'blue' : 'violet'})`}>
             <p class="figure__label">
               <strong>{f.label}</strong>
               <span>{f.note}</span>
@@ -134,7 +134,7 @@ const words = h.who.title.split(/\s+/);
         <p class="lede" data-reveal>{h.who.text}</p>
         <a class="btn btn--ghost" href={href(locale, 'about')} data-reveal data-magnetic>{h.who.cta}</a>
       </div>
-      <Founders role={c.about.founders.role} />
+      <StoryPhotos caption={c.about.photoCaption} stack />
     </div>
   </section>
 

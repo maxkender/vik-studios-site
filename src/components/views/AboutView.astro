@@ -1,10 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PageHead from '../PageHead.astro';
-import Logo from '../Logo.astro';
+import StoryPhotos from '../StoryPhotos.astro';
 import Founders from '../Founders.astro';
 import CtaBand from '../CtaBand.astro';
-import { site, type Locale } from '../../config';
+import type { Locale } from '../../config';
 import { t } from '../../content';
 
 interface Props {
@@ -29,10 +29,7 @@ const cells = [0, 1, 2].flatMap((y) => [0, 1, 2].map((x) => `${x},${y}`));
 
   <section class="section section--tight">
     <div class="wrap">
-      {/* Studio photo when there is one; until then, the logo. */}
-      <div class="plate" data-reveal>
-        {site.photos.studio ? <img src={site.photos.studio} alt="Vik Studios" loading="lazy" decoding="async" /> : <Logo title="Vik Studios" />}
-      </div>
+      <StoryPhotos caption={a.photoCaption} />
 
       <div class="story">
         <h2 class="h2" data-reveal>{a.story.title}</h2>
