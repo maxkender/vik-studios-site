@@ -30,7 +30,6 @@ const fr: Content = {
     skip: 'Aller au contenu',
   },
   home: {
-    eyebrow: 'Studio d’apps · Paris',
     title: ['Nous créons les apps', 'que vous aimez'],
     intro:
       'Vik Studios est un petit studio d’apps parisien. Nous concevons, développons et faisons grandir des apps mobiles disponibles en 26 langues, utilisées dans plus de 40 pays. Autofinancé, rentable, et ce n’est que le début.',

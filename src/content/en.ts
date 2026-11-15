@@ -28,7 +28,6 @@ const en = {
     skip: 'Skip to content',
   },
   home: {
-    eyebrow: 'App studio · Paris',
     title: ['We build the apps', 'you love'],
     intro:
       'Vik Studios is a small app studio from Paris. We design, build and grow mobile apps in up to 26 languages, for people in 40+ countries. Bootstrapped, profitable, and just getting started.',

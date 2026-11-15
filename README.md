@@ -2,7 +2,7 @@
 
 Website for [Vik Studios](https://vikstudios.com), the app studio behind Sophia, Micabo and UnSwipe.
 
-Static site built with [Astro](https://astro.build). Animation uses [GSAP](https://gsap.com) and [Lenis](https://lenis.darkroom.engineering) (smooth scroll). English is the base language at `/`; French mirrors every page under `/fr/`.
+Static site built with [Astro](https://astro.build). Animation uses [GSAP](https://gsap.com). English is the base language at `/`; French mirrors every page under `/fr/`.
 
 | Page | English | French |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ npm run sync:apps
 ## Brand
 
 - Navy `#00113D` · violet `#8B45FF` · cyan `#21AFFF` · blue `#004DFF` · amber `#FFBB45` · coral `#FF5050`
-- Type: Plus Jakarta Sans, with Geist Mono for small labels.
+- Type: Geist, with Geist Mono for small labels.
 - `public/brand/logo.svg` and `logo-white.svg` are vector traces of the supplied JPG logo. If you have the original vector file, replace them and update the path in `src/data/logo.ts`.
 
 ## Deploy
@@ -76,5 +76,5 @@ Any static host works. On Vercel, Netlify or Cloudflare Pages: import the reposi
 
 ## Accessibility notes
 
-- With `prefers-reduced-motion`, the intro, smooth scroll and scroll animations are all switched off.
+- With `prefers-reduced-motion`, the intro and scroll animations are switched off.
 - Works without JavaScript: every page is server-rendered.

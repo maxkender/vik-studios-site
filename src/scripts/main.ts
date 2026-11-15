@@ -7,8 +7,6 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
-import Lenis from 'lenis';
-import 'lenis/dist/lenis.css';
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -19,15 +17,6 @@ const $$ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = doc
 const root = document.documentElement;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-
-/* Smooth scroll ----------------------------------------------------------- */
-let lenis: Lenis | null = null;
-if (!reduce) {
-  lenis = new Lenis({ lerp: 0.11 });
-  lenis.on('scroll', ScrollTrigger.update);
-  gsap.ticker.add((time) => lenis!.raf(time * 1000));
-  gsap.ticker.lagSmoothing(0);
-}
 
 /* Navigation -------------------------------------------------------------- */
 function initNav() {
@@ -43,8 +32,6 @@ function initNav() {
     menu.toggleAttribute('inert', !open);
     nav.classList.toggle('is-open', open);
     root.style.overflow = open ? 'hidden' : '';
-    if (open) lenis?.stop();
-    else lenis?.start();
     const label = $('.sr-only', burger);
     if (label) label.textContent = (open ? label.dataset.close : label.dataset.open) ?? '';
   };
@@ -58,7 +45,7 @@ function initNav() {
   onScroll();
   addEventListener('scroll', onScroll, { passive: true });
 
-  // In-page links (the footer logo goes back to the top) follow the smooth scroll.
+  // In-page links (the footer logo goes back to the top).
   document.addEventListener('click', (e) => {
     const link = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
     const hash = link?.getAttribute('href');
@@ -66,8 +53,7 @@ function initNav() {
     const target = hash === '#top' ? document.body : $(hash);
     if (!target) return;
     e.preventDefault();
-    if (lenis) lenis.scrollTo(hash === '#top' ? 0 : target, { duration: 1.4 });
-    else target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
   });
 
   const progress = $('[data-progress]');
