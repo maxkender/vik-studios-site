@@ -41,10 +41,10 @@ const en = {
     ],
     figures: {
       label: 'In numbers',
-      items: [
-        { value: '1,000,000', label: 'downloads', note: 'across our three apps' },
-        { value: '$1,000,000', label: 'ARR', note: 'annual recurring revenue, all apps combined' },
-      ],
+      value: '1,000,000',
+      unit: 'downloads',
+      note: 'in 6 months',
+      statement: 'One of the fastest-growing app studios, fully bootstrapped.',
     },
     marquee: ['Sophia', 'Micabo', 'UnSwipe', '40+ countries', '26 languages'],
     apps: {

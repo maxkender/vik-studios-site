@@ -43,10 +43,10 @@ const fr: Content = {
     ],
     figures: {
       label: 'En chiffres',
-      items: [
-        { value: '1 000 000', label: 'téléchargements', note: 'sur nos trois apps' },
-        { value: '1 000 000 $', label: 'd’ARR', note: 'revenu annuel récurrent, toutes apps confondues' },
-      ],
+      value: '1 000 000',
+      unit: 'téléchargements',
+      note: 'en 6 mois',
+      statement: 'L’un des studios d’apps à la croissance la plus rapide, entièrement autofinancé.',
     },
     marquee: ['Sophia', 'Micabo', 'UnSwipe', 'Plus de 40 pays', '26 langues'],
     apps: {

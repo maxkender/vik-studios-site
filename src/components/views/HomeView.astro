@@ -57,15 +57,14 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <div class="wrap">
       <p class="label" data-reveal>{h.figures.label}</p>
       <div class="figures__grid">
-        {h.figures.items.map((f, i) => (
-          <div class="figure" data-figure style={`--c: var(--${i === 0 ? 'blue' : 'violet'})`}>
-            <p class="figure__label">
-              <strong>{f.label}</strong>
-              <span>{f.note}</span>
-            </p>
-            <p class="figure__value"><Odometer value={f.value} /></p>
-          </div>
-        ))}
+        <div class="figure" data-figure style="--c: var(--blue)">
+          <p class="figure__label">
+            <strong>{h.figures.unit}</strong>
+            <span>{h.figures.note}</span>
+          </p>
+          <p class="figure__value"><Odometer value={h.figures.value} /></p>
+        </div>
+        <p class="figures__statement" data-reveal>{h.figures.statement}</p>
       </div>
     </div>
   </section>

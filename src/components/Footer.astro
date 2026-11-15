@@ -18,7 +18,18 @@ const year = new Date().getFullYear();
 <footer class="footer">
   <div class="wrap">
     <div class="footer__top">
-      <p class="footer__tagline">{c.footer.tagline}</p>
+      <div class="footer__brand">
+        <p class="footer__tagline">{c.footer.tagline}</p>
+        {socials.length > 0 && (
+          <div class="socials">
+            {socials.map(([name, url]) => (
+              <a href={url} target="_blank" rel="noopener" aria-label={name}>
+                <svg aria-hidden="true"><use href={`#i-${name}`} /></svg>
+              </a>
+            ))}
+          </div>
+        )}
+      </div>
       <div class="footer__cols">
         <ul>
           <li><a href={href(locale, 'apps')}>{c.nav.apps}</a></li>
@@ -34,11 +45,6 @@ const year = new Date().getFullYear();
         </ul>
         <ul>
           <li><a href={site.appStoreDeveloper[locale]} target="_blank" rel="noopener">{c.footer.developer}</a></li>
-          {socials.map(([name, url]) => (
-            <li>
-              <a href={url} target="_blank" rel="noopener" style="text-transform: capitalize">{name}</a>
-            </li>
-          ))}
           <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
         </ul>
       </div>
