@@ -1,0 +1,2124 @@
+{
+ "sophia": {
+  "name": "Sophia",
+  "heading": "Politique de confidentialité",
+  "languages": {
+   "fr": [
+    {
+     "t": "h",
+     "text": "1. Introduction"
+    },
+    {
+     "t": "p",
+     "text": "La présente Politique de Confidentialité décrit comment Sophia (ci-après \"nous\", \"notre\" ou \"l'Application\") collecte, utilise et protège vos informations personnelles. Sophia est disponible sur iOS via l'App Store d'Apple et sur Android via le Google Play Store. Nous nous engageons à protéger votre vie privée et à traiter vos données de manière transparente."
+    },
+    {
+     "t": "h",
+     "text": "2. Données collectées"
+    },
+    {
+     "t": "p",
+     "text": "Sophia est conçue selon le principe de minimisation des données. L'Application stocke les informations suivantes :"
+    },
+    {
+     "t": "li",
+     "text": "Votre progression dans les cours et quiz"
+    },
+    {
+     "t": "li",
+     "text": "Vos préférences (centres d'intérêt, âge)"
+    },
+    {
+     "t": "li",
+     "text": "Votre streak (jours consécutifs d'utilisation)"
+    },
+    {
+     "t": "li",
+     "text": "Vos cours favoris"
+    },
+    {
+     "t": "p",
+     "text": "Ces données peuvent être stockées localement sur votre appareil ou synchronisées de manière sécurisée via Supabase, notre infrastructure backend, lorsque la sauvegarde cloud est activée."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Authentification"
+    },
+    {
+     "t": "p",
+     "text": "Sophia propose une connexion simplifiée via Google et Apple. Lorsque vous utilisez l'une de ces méthodes, un identifiant unique et votre adresse e-mail sont associés à votre compte via Supabase. Ces informations sont exclusivement utilisées pour sécuriser votre accès et synchroniser votre progression entre vos appareils, quel que soit le système d'exploitation (iOS ou Android)."
+    },
+    {
+     "t": "h",
+     "text": "3. Données d'abonnement"
+    },
+    {
+     "t": "p",
+     "text": "Si vous souscrivez à un abonnement premium, la transaction est gérée entièrement par Apple via l'App Store (sur iOS) ou par Google via Google Play Billing (sur Android). Nous n'avons pas accès à vos informations de paiement (numéro de carte, adresse de facturation). Nous recevons uniquement la confirmation de votre statut d'abonnement via RevenueCat, notre partenaire de gestion des abonnements."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "Nous utilisons RevenueCat pour gérer les abonnements in-app sur iOS et Android. RevenueCat peut collecter un identifiant anonyme d'appareil pour vérifier votre statut d'abonnement. Aucune donnée personnelle identifiable n'est partagée. Pour plus d'informations, consultez la politique de confidentialité de RevenueCat sur leur site web."
+    },
+    {
+     "t": "h",
+     "text": "5. Données analytiques"
+    },
+    {
+     "t": "p",
+     "text": "L'Application peut collecter des données analytiques anonymes fournies par Apple (App Analytics) sur iOS et par Google (Google Play Console / statistiques d'utilisation) sur Android, afin d'améliorer l'expérience utilisateur. Ces données sont agrégées et ne permettent pas de vous identifier personnellement. Vous pouvez désactiver le partage d'analytics dans les réglages de votre appareil : sur iPhone (Réglages > Confidentialité et sécurité > Analyses et améliorations) ou sur Android (Paramètres > Google > Utilisation et diagnostics)."
+    },
+    {
+     "t": "h",
+     "text": "6. Stockage des données"
+    },
+    {
+     "t": "p",
+     "text": "Votre progression, vos préférences et vos favoris sont stockés localement sur votre appareil (UserDefaults sur iOS, SharedPreferences/stockage local sur Android). Lorsque la sauvegarde cloud est activée, ces données sont synchronisées de manière sécurisée sur Supabase, notre infrastructure backend, afin de garantir leur conservation et leur portabilité en cas de changement d'appareil ou de plateforme. La désinstallation de l'Application sans sauvegarde cloud activée entraîne la suppression définitive des données locales."
+    },
+    {
+     "t": "h",
+     "text": "7. Partage de données"
+    },
+    {
+     "t": "p",
+     "text": "Nous ne vendons, ne louons et ne partageons aucune donnée personnelle avec des tiers à des fins commerciales ou publicitaires. Les seules données transmises sont celles nécessaires au fonctionnement des abonnements (via Apple, Google et RevenueCat) et à la synchronisation du compte (via Supabase)."
+    },
+    {
+     "t": "h",
+     "text": "8. Droits des utilisateurs"
+    },
+    {
+     "t": "p",
+     "text": "Conformément au Règlement Général sur la Protection des Données (RGPD) et aux lois applicables, vous disposez des droits suivants :"
+    },
+    {
+     "t": "li",
+     "text": "Droit d'accès à vos données"
+    },
+    {
+     "t": "li",
+     "text": "Droit de rectification"
+    },
+    {
+     "t": "li",
+     "text": "Droit à l'effacement (réinitialisation dans les paramètres)"
+    },
+    {
+     "t": "li",
+     "text": "Droit à la portabilité"
+    },
+    {
+     "t": "li",
+     "text": "Droit d'opposition"
+    },
+    {
+     "t": "p",
+     "text": "Pour exercer ces droits, écrivez-nous à maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "9. Protection des mineurs"
+    },
+    {
+     "t": "p",
+     "text": "Sophia est une application éducative accessible à tous les âges. Nous ne collectons sciemment aucune donnée personnelle de mineurs de moins de 16 ans. L'Application ne contient aucun contenu inapproprié."
+    },
+    {
+     "t": "h",
+     "text": "10. Modifications"
+    },
+    {
+     "t": "p",
+     "text": "Nous nous réservons le droit de modifier cette politique à tout moment. Toute modification sera communiquée via une mise à jour de l'Application sur l'App Store et le Google Play Store."
+    },
+    {
+     "t": "h",
+     "text": "11. Demande de suppression des données"
+    },
+    {
+     "t": "p",
+     "text": "Conformément aux exigences de l'App Store et du Google Play Store, vous pouvez demander la suppression de vos données personnelles. Pour exercer ce droit, envoyez simplement un e-mail à maximilien@vikstudios.com. Votre demande sera traitée dans les meilleurs délais."
+    },
+    {
+     "t": "p",
+     "text": "Dernière mise à jour : Août 2026"
+    }
+   ],
+   "en": [
+    {
+     "t": "h",
+     "text": "1. Introduction"
+    },
+    {
+     "t": "p",
+     "text": "This Privacy Policy explains how Sophia (hereinafter \"we\", \"our\" or \"the App\") collects, uses and protects your personal information. Sophia is available on iOS via the Apple App Store and on Android via the Google Play Store. We are committed to protecting your privacy and handling your data transparently."
+    },
+    {
+     "t": "h",
+     "text": "2. Data collected"
+    },
+    {
+     "t": "p",
+     "text": "Sophia is designed around the principle of data minimisation. The App stores the following information:"
+    },
+    {
+     "t": "li",
+     "text": "Your progress in courses and quizzes"
+    },
+    {
+     "t": "li",
+     "text": "Your preferences (interests, age)"
+    },
+    {
+     "t": "li",
+     "text": "Your streak (consecutive days of use)"
+    },
+    {
+     "t": "li",
+     "text": "Your favourite courses"
+    },
+    {
+     "t": "p",
+     "text": "This data may be stored locally on your device or securely synchronised via Supabase, our backend infrastructure, when cloud backup is enabled."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Authentication"
+    },
+    {
+     "t": "p",
+     "text": "Sophia offers simplified sign-in via Google and Apple. When you use either method, a unique identifier and your email address are linked to your account through Supabase. This information is used solely to secure your access and synchronise your progress across your devices, on both iOS and Android."
+    },
+    {
+     "t": "h",
+     "text": "3. Subscription data"
+    },
+    {
+     "t": "p",
+     "text": "If you purchase a premium subscription, the transaction is handled entirely by Apple through the App Store (on iOS) or by Google through Google Play Billing (on Android). We have no access to your payment information (card number, billing address). We only receive confirmation of your subscription status through RevenueCat, our subscription management partner."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "We use RevenueCat to manage in-app subscriptions on iOS and Android. RevenueCat may collect an anonymous device identifier to verify your subscription status. No personally identifiable data is shared. For more information, see RevenueCat's privacy policy on their website."
+    },
+    {
+     "t": "h",
+     "text": "5. Analytics data"
+    },
+    {
+     "t": "p",
+     "text": "The App may collect anonymous analytics provided by Apple (App Analytics) on iOS and by Google (Google Play Console / usage statistics) on Android, in order to improve the user experience. This data is aggregated and cannot identify you personally. You can disable analytics sharing in your device settings: on iPhone (Settings > Privacy & Security > Analytics & Improvements) or on Android (Settings > Google > Usage & diagnostics)."
+    },
+    {
+     "t": "h",
+     "text": "6. Data storage"
+    },
+    {
+     "t": "p",
+     "text": "Your progress, preferences and favourites are stored locally on your device (UserDefaults on iOS, SharedPreferences/local storage on Android). When cloud backup is enabled, this data is securely synchronised to Supabase, our backend infrastructure, so it is preserved and portable if you change device or platform. Uninstalling the App without cloud backup enabled permanently deletes local data."
+    },
+    {
+     "t": "h",
+     "text": "7. Data sharing"
+    },
+    {
+     "t": "p",
+     "text": "We do not sell, rent or share any personal data with third parties for commercial or advertising purposes. The only data transmitted is what is necessary for subscriptions to work (via Apple, Google and RevenueCat) and for account synchronisation (via Supabase)."
+    },
+    {
+     "t": "h",
+     "text": "8. User rights"
+    },
+    {
+     "t": "p",
+     "text": "In accordance with the General Data Protection Regulation (GDPR) and applicable laws, you have the following rights:"
+    },
+    {
+     "t": "li",
+     "text": "Right of access to your data"
+    },
+    {
+     "t": "li",
+     "text": "Right to rectification"
+    },
+    {
+     "t": "li",
+     "text": "Right to erasure (reset in the settings)"
+    },
+    {
+     "t": "li",
+     "text": "Right to data portability"
+    },
+    {
+     "t": "li",
+     "text": "Right to object"
+    },
+    {
+     "t": "p",
+     "text": "To exercise these rights, write to us at maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "9. Protection of minors"
+    },
+    {
+     "t": "p",
+     "text": "Sophia is an educational app suitable for all ages. We do not knowingly collect personal data from minors under 16. The App contains no inappropriate content."
+    },
+    {
+     "t": "h",
+     "text": "10. Changes"
+    },
+    {
+     "t": "p",
+     "text": "We reserve the right to amend this policy at any time. Any change will be communicated through an App update on the App Store and the Google Play Store."
+    },
+    {
+     "t": "h",
+     "text": "11. Data deletion request"
+    },
+    {
+     "t": "p",
+     "text": "In accordance with App Store and Google Play Store requirements, you may request deletion of your personal data. To exercise this right, simply send an email to maximilien@vikstudios.com. Your request will be handled as soon as possible."
+    },
+    {
+     "t": "p",
+     "text": "Last updated: August 2026"
+    }
+   ],
+   "de": [
+    {
+     "t": "h",
+     "text": "1. Einleitung"
+    },
+    {
+     "t": "p",
+     "text": "Diese Datenschutzerklärung beschreibt, wie Sophia (nachfolgend \"wir\", \"unser\" oder \"die App\") Ihre personenbezogenen Daten erhebt, verwendet und schützt. Sophia ist für iOS im Apple App Store und für Android im Google Play Store verfügbar. Wir verpflichten uns, Ihre Privatsphäre zu schützen und Ihre Daten transparent zu verarbeiten."
+    },
+    {
+     "t": "h",
+     "text": "2. Erhobene Daten"
+    },
+    {
+     "t": "p",
+     "text": "Sophia folgt dem Grundsatz der Datenminimierung. Die App speichert folgende Informationen:"
+    },
+    {
+     "t": "li",
+     "text": "Ihren Fortschritt in Kursen und Quiz"
+    },
+    {
+     "t": "li",
+     "text": "Ihre Präferenzen (Interessen, Alter)"
+    },
+    {
+     "t": "li",
+     "text": "Ihre Streak (aufeinanderfolgende Nutzungstage)"
+    },
+    {
+     "t": "li",
+     "text": "Ihre Lieblingskurse"
+    },
+    {
+     "t": "p",
+     "text": "Diese Daten können lokal auf Ihrem Gerät gespeichert oder – bei aktivierter Cloud-Sicherung – sicher über Supabase, unsere Backend-Infrastruktur, synchronisiert werden."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Authentifizierung"
+    },
+    {
+     "t": "p",
+     "text": "Sophia bietet eine vereinfachte Anmeldung über Google und Apple. Bei Nutzung einer dieser Methoden werden eine eindeutige Kennung und Ihre E-Mail-Adresse über Supabase mit Ihrem Konto verknüpft. Diese Informationen dienen ausschließlich der Absicherung Ihres Zugangs und der Synchronisierung Ihres Fortschritts zwischen Ihren Geräten, sowohl unter iOS als auch unter Android."
+    },
+    {
+     "t": "h",
+     "text": "3. Abonnementdaten"
+    },
+    {
+     "t": "p",
+     "text": "Wenn Sie ein Premium-Abonnement abschließen, wird die Transaktion vollständig von Apple über den App Store (unter iOS) oder von Google über Google Play Billing (unter Android) abgewickelt. Wir haben keinen Zugriff auf Ihre Zahlungsdaten (Kartennummer, Rechnungsadresse). Wir erhalten lediglich die Bestätigung Ihres Abonnementstatus über RevenueCat, unseren Partner für Abonnementverwaltung."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "Wir nutzen RevenueCat zur Verwaltung von In-App-Abonnements unter iOS und Android. RevenueCat kann eine anonyme Gerätekennung erfassen, um Ihren Abonnementstatus zu prüfen. Es werden keine personenbezogenen Daten weitergegeben. Weitere Informationen finden Sie in der Datenschutzerklärung von RevenueCat."
+    },
+    {
+     "t": "h",
+     "text": "5. Analysedaten"
+    },
+    {
+     "t": "p",
+     "text": "Die App kann anonyme Analysedaten erheben, die von Apple (App Analytics) unter iOS und von Google (Google Play Console / Nutzungsstatistiken) unter Android bereitgestellt werden, um die Nutzererfahrung zu verbessern. Diese Daten sind aggregiert und lassen keine persönliche Identifizierung zu. Sie können die Weitergabe in den Geräteeinstellungen deaktivieren: auf dem iPhone (Einstellungen > Datenschutz & Sicherheit > Analyse & Verbesserungen) oder auf Android (Einstellungen > Google > Nutzung & Diagnose)."
+    },
+    {
+     "t": "h",
+     "text": "6. Datenspeicherung"
+    },
+    {
+     "t": "p",
+     "text": "Ihr Fortschritt, Ihre Präferenzen und Favoriten werden lokal auf Ihrem Gerät gespeichert (UserDefaults unter iOS, SharedPreferences/lokaler Speicher unter Android). Bei aktivierter Cloud-Sicherung werden diese Daten sicher mit Supabase synchronisiert, damit sie bei einem Geräte- oder Plattformwechsel erhalten bleiben. Eine Deinstallation der App ohne aktivierte Cloud-Sicherung löscht die lokalen Daten endgültig."
+    },
+    {
+     "t": "h",
+     "text": "7. Datenweitergabe"
+    },
+    {
+     "t": "p",
+     "text": "Wir verkaufen, vermieten oder teilen keine personenbezogenen Daten zu kommerziellen oder Werbezwecken. Übermittelt werden ausschließlich die für Abonnements (Apple, Google, RevenueCat) und die Kontosynchronisierung (Supabase) erforderlichen Daten."
+    },
+    {
+     "t": "h",
+     "text": "8. Rechte der Nutzer"
+    },
+    {
+     "t": "p",
+     "text": "Gemäß der Datenschutz-Grundverordnung (DSGVO) und den geltenden Gesetzen haben Sie folgende Rechte:"
+    },
+    {
+     "t": "li",
+     "text": "Recht auf Auskunft"
+    },
+    {
+     "t": "li",
+     "text": "Recht auf Berichtigung"
+    },
+    {
+     "t": "li",
+     "text": "Recht auf Löschung (Zurücksetzen in den Einstellungen)"
+    },
+    {
+     "t": "li",
+     "text": "Recht auf Datenübertragbarkeit"
+    },
+    {
+     "t": "li",
+     "text": "Widerspruchsrecht"
+    },
+    {
+     "t": "p",
+     "text": "Zur Ausübung dieser Rechte schreiben Sie uns an maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "9. Schutz Minderjähriger"
+    },
+    {
+     "t": "p",
+     "text": "Sophia ist eine Bildungs-App für alle Altersgruppen. Wir erheben wissentlich keine personenbezogenen Daten von Minderjährigen unter 16 Jahren. Die App enthält keine ungeeigneten Inhalte."
+    },
+    {
+     "t": "h",
+     "text": "10. Änderungen"
+    },
+    {
+     "t": "p",
+     "text": "Wir behalten uns vor, diese Richtlinie jederzeit zu ändern. Änderungen werden über ein App-Update im App Store und im Google Play Store mitgeteilt."
+    },
+    {
+     "t": "h",
+     "text": "11. Antrag auf Datenlöschung"
+    },
+    {
+     "t": "p",
+     "text": "Gemäß den Anforderungen des App Store und des Google Play Store können Sie die Löschung Ihrer personenbezogenen Daten beantragen. Senden Sie dazu einfach eine E-Mail an maximilien@vikstudios.com. Ihr Antrag wird schnellstmöglich bearbeitet."
+    },
+    {
+     "t": "p",
+     "text": "Letzte Aktualisierung: August 2026"
+    }
+   ],
+   "it": [
+    {
+     "t": "h",
+     "text": "1. Introduzione"
+    },
+    {
+     "t": "p",
+     "text": "La presente Informativa sulla privacy descrive come Sophia (di seguito \"noi\", \"nostro\" o \"l'App\") raccoglie, utilizza e protegge le tue informazioni personali. Sophia è disponibile su iOS tramite l'Apple App Store e su Android tramite il Google Play Store. Ci impegniamo a proteggere la tua privacy e a trattare i tuoi dati in modo trasparente."
+    },
+    {
+     "t": "h",
+     "text": "2. Dati raccolti"
+    },
+    {
+     "t": "p",
+     "text": "Sophia è progettata secondo il principio di minimizzazione dei dati. L'App memorizza le seguenti informazioni:"
+    },
+    {
+     "t": "li",
+     "text": "I tuoi progressi nei corsi e nei quiz"
+    },
+    {
+     "t": "li",
+     "text": "Le tue preferenze (interessi, età)"
+    },
+    {
+     "t": "li",
+     "text": "La tua streak (giorni consecutivi di utilizzo)"
+    },
+    {
+     "t": "li",
+     "text": "I tuoi corsi preferiti"
+    },
+    {
+     "t": "p",
+     "text": "Questi dati possono essere memorizzati localmente sul dispositivo o sincronizzati in modo sicuro tramite Supabase, la nostra infrastruttura backend, quando il backup cloud è attivo."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Autenticazione"
+    },
+    {
+     "t": "p",
+     "text": "Sophia offre l'accesso semplificato tramite Google e Apple. Utilizzando uno di questi metodi, un identificativo univoco e il tuo indirizzo e-mail vengono associati al tuo account tramite Supabase. Queste informazioni sono usate esclusivamente per proteggere il tuo accesso e sincronizzare i progressi tra i tuoi dispositivi, sia su iOS che su Android."
+    },
+    {
+     "t": "h",
+     "text": "3. Dati di abbonamento"
+    },
+    {
+     "t": "p",
+     "text": "Se sottoscrivi un abbonamento premium, la transazione è gestita interamente da Apple tramite l'App Store (su iOS) o da Google tramite Google Play Billing (su Android). Non abbiamo accesso ai tuoi dati di pagamento (numero di carta, indirizzo di fatturazione). Riceviamo solo la conferma dello stato del tuo abbonamento tramite RevenueCat, il nostro partner per la gestione degli abbonamenti."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "Utilizziamo RevenueCat per gestire gli abbonamenti in-app su iOS e Android. RevenueCat può raccogliere un identificativo anonimo del dispositivo per verificare lo stato dell'abbonamento. Nessun dato personale identificabile viene condiviso. Per maggiori informazioni consulta l'informativa privacy di RevenueCat sul loro sito."
+    },
+    {
+     "t": "h",
+     "text": "5. Dati analitici"
+    },
+    {
+     "t": "p",
+     "text": "L'App può raccogliere dati analitici anonimi forniti da Apple (App Analytics) su iOS e da Google (Google Play Console / statistiche di utilizzo) su Android, per migliorare l'esperienza utente. Questi dati sono aggregati e non permettono di identificarti. Puoi disattivare la condivisione nelle impostazioni del dispositivo: su iPhone (Impostazioni > Privacy e sicurezza > Analisi e miglioramenti) o su Android (Impostazioni > Google > Utilizzo e diagnostica)."
+    },
+    {
+     "t": "h",
+     "text": "6. Conservazione dei dati"
+    },
+    {
+     "t": "p",
+     "text": "I tuoi progressi, preferenze e preferiti sono memorizzati localmente sul dispositivo (UserDefaults su iOS, SharedPreferences/archiviazione locale su Android). Con il backup cloud attivo, i dati sono sincronizzati in modo sicuro su Supabase, garantendone la conservazione e la portabilità in caso di cambio di dispositivo o piattaforma. La disinstallazione dell'App senza backup cloud comporta l'eliminazione definitiva dei dati locali."
+    },
+    {
+     "t": "h",
+     "text": "7. Condivisione dei dati"
+    },
+    {
+     "t": "p",
+     "text": "Non vendiamo, affittiamo né condividiamo dati personali con terzi per scopi commerciali o pubblicitari. Gli unici dati trasmessi sono quelli necessari al funzionamento degli abbonamenti (Apple, Google e RevenueCat) e alla sincronizzazione dell'account (Supabase)."
+    },
+    {
+     "t": "h",
+     "text": "8. Diritti degli utenti"
+    },
+    {
+     "t": "p",
+     "text": "Ai sensi del Regolamento Generale sulla Protezione dei Dati (GDPR) e delle leggi applicabili, hai i seguenti diritti:"
+    },
+    {
+     "t": "li",
+     "text": "Diritto di accesso ai tuoi dati"
+    },
+    {
+     "t": "li",
+     "text": "Diritto di rettifica"
+    },
+    {
+     "t": "li",
+     "text": "Diritto alla cancellazione (reset nelle impostazioni)"
+    },
+    {
+     "t": "li",
+     "text": "Diritto alla portabilità"
+    },
+    {
+     "t": "li",
+     "text": "Diritto di opposizione"
+    },
+    {
+     "t": "p",
+     "text": "Per esercitare questi diritti scrivici a maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "9. Tutela dei minori"
+    },
+    {
+     "t": "p",
+     "text": "Sophia è un'app educativa adatta a tutte le età. Non raccogliamo consapevolmente dati personali di minori di 16 anni. L'App non contiene contenuti inappropriati."
+    },
+    {
+     "t": "h",
+     "text": "10. Modifiche"
+    },
+    {
+     "t": "p",
+     "text": "Ci riserviamo il diritto di modificare questa informativa in qualsiasi momento. Ogni modifica sarà comunicata tramite un aggiornamento dell'App su App Store e Google Play Store."
+    },
+    {
+     "t": "h",
+     "text": "11. Richiesta di cancellazione dei dati"
+    },
+    {
+     "t": "p",
+     "text": "In conformità ai requisiti dell'App Store e del Google Play Store, puoi richiedere la cancellazione dei tuoi dati personali. Per farlo, invia semplicemente un'e-mail a maximilien@vikstudios.com. La richiesta sarà gestita nel più breve tempo possibile."
+    },
+    {
+     "t": "p",
+     "text": "Ultimo aggiornamento: agosto 2026"
+    }
+   ],
+   "es": [
+    {
+     "t": "h",
+     "text": "1. Introducción"
+    },
+    {
+     "t": "p",
+     "text": "Esta Política de Privacidad describe cómo Sophia (en adelante \"nosotros\", \"nuestro\" o \"la App\") recopila, utiliza y protege tu información personal. Sophia está disponible en iOS a través de la App Store de Apple y en Android a través de Google Play Store. Nos comprometemos a proteger tu privacidad y tratar tus datos de forma transparente."
+    },
+    {
+     "t": "h",
+     "text": "2. Datos recopilados"
+    },
+    {
+     "t": "p",
+     "text": "Sophia se ha diseñado según el principio de minimización de datos. La App almacena la siguiente información:"
+    },
+    {
+     "t": "li",
+     "text": "Tu progreso en cursos y cuestionarios"
+    },
+    {
+     "t": "li",
+     "text": "Tus preferencias (intereses, edad)"
+    },
+    {
+     "t": "li",
+     "text": "Tu racha (días consecutivos de uso)"
+    },
+    {
+     "t": "li",
+     "text": "Tus cursos favoritos"
+    },
+    {
+     "t": "p",
+     "text": "Estos datos pueden almacenarse localmente en tu dispositivo o sincronizarse de forma segura mediante Supabase, nuestra infraestructura backend, cuando la copia de seguridad en la nube está activada."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Autenticación"
+    },
+    {
+     "t": "p",
+     "text": "Sophia ofrece inicio de sesión simplificado con Google y Apple. Al usar uno de estos métodos, un identificador único y tu dirección de correo se asocian a tu cuenta mediante Supabase. Esta información se utiliza exclusivamente para asegurar tu acceso y sincronizar tu progreso entre dispositivos, tanto en iOS como en Android."
+    },
+    {
+     "t": "h",
+     "text": "3. Datos de suscripción"
+    },
+    {
+     "t": "p",
+     "text": "Si contratas una suscripción premium, la transacción la gestiona íntegramente Apple a través de la App Store (en iOS) o Google a través de Google Play Billing (en Android). No tenemos acceso a tus datos de pago (número de tarjeta, dirección de facturación). Solo recibimos la confirmación del estado de tu suscripción mediante RevenueCat, nuestro socio de gestión de suscripciones."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "Utilizamos RevenueCat para gestionar las suscripciones in-app en iOS y Android. RevenueCat puede recopilar un identificador anónimo de dispositivo para verificar el estado de tu suscripción. No se comparte ningún dato personal identificable. Para más información, consulta la política de privacidad de RevenueCat en su sitio web."
+    },
+    {
+     "t": "h",
+     "text": "5. Datos analíticos"
+    },
+    {
+     "t": "p",
+     "text": "La App puede recopilar datos analíticos anónimos proporcionados por Apple (App Analytics) en iOS y por Google (Google Play Console / estadísticas de uso) en Android, para mejorar la experiencia de usuario. Estos datos son agregados y no permiten identificarte. Puedes desactivar el envío en los ajustes del dispositivo: en iPhone (Ajustes > Privacidad y seguridad > Análisis y mejoras) o en Android (Ajustes > Google > Uso y diagnóstico)."
+    },
+    {
+     "t": "h",
+     "text": "6. Almacenamiento de datos"
+    },
+    {
+     "t": "p",
+     "text": "Tu progreso, preferencias y favoritos se almacenan localmente en tu dispositivo (UserDefaults en iOS, SharedPreferences/almacenamiento local en Android). Con la copia en la nube activada, estos datos se sincronizan de forma segura en Supabase, garantizando su conservación y portabilidad si cambias de dispositivo o plataforma. Desinstalar la App sin copia en la nube elimina definitivamente los datos locales."
+    },
+    {
+     "t": "h",
+     "text": "7. Compartición de datos"
+    },
+    {
+     "t": "p",
+     "text": "No vendemos, alquilamos ni compartimos datos personales con terceros con fines comerciales o publicitarios. Los únicos datos transmitidos son los necesarios para el funcionamiento de las suscripciones (Apple, Google y RevenueCat) y la sincronización de la cuenta (Supabase)."
+    },
+    {
+     "t": "h",
+     "text": "8. Derechos de los usuarios"
+    },
+    {
+     "t": "p",
+     "text": "Conforme al Reglamento General de Protección de Datos (RGPD) y las leyes aplicables, dispones de los siguientes derechos:"
+    },
+    {
+     "t": "li",
+     "text": "Derecho de acceso a tus datos"
+    },
+    {
+     "t": "li",
+     "text": "Derecho de rectificación"
+    },
+    {
+     "t": "li",
+     "text": "Derecho de supresión (restablecer en los ajustes)"
+    },
+    {
+     "t": "li",
+     "text": "Derecho a la portabilidad"
+    },
+    {
+     "t": "li",
+     "text": "Derecho de oposición"
+    },
+    {
+     "t": "p",
+     "text": "Para ejercerlos, escríbenos a maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "9. Protección de menores"
+    },
+    {
+     "t": "p",
+     "text": "Sophia es una aplicación educativa apta para todas las edades. No recopilamos conscientemente datos personales de menores de 16 años. La App no contiene contenido inapropiado."
+    },
+    {
+     "t": "h",
+     "text": "10. Modificaciones"
+    },
+    {
+     "t": "p",
+     "text": "Nos reservamos el derecho de modificar esta política en cualquier momento. Cualquier cambio se comunicará mediante una actualización de la App en la App Store y en Google Play Store."
+    },
+    {
+     "t": "h",
+     "text": "11. Solicitud de eliminación de datos"
+    },
+    {
+     "t": "p",
+     "text": "Conforme a los requisitos de la App Store y de Google Play Store, puedes solicitar la eliminación de tus datos personales. Para ello, envía un correo a maximilien@vikstudios.com. Tu solicitud se tramitará lo antes posible."
+    },
+    {
+     "t": "p",
+     "text": "Última actualización: agosto de 2026"
+    }
+   ],
+   "pl": [
+    {
+     "t": "h",
+     "text": "1. Wprowadzenie"
+    },
+    {
+     "t": "p",
+     "text": "Niniejsza Polityka prywatności opisuje, w jaki sposób Sophia (dalej \"my\", \"nasz\" lub \"Aplikacja\") zbiera, wykorzystuje i chroni Twoje dane osobowe. Sophia jest dostępna na iOS w Apple App Store oraz na Androida w Google Play Store. Zobowiązujemy się chronić Twoją prywatność i przetwarzać dane w sposób przejrzysty."
+    },
+    {
+     "t": "h",
+     "text": "2. Zbierane dane"
+    },
+    {
+     "t": "p",
+     "text": "Sophia została zaprojektowana zgodnie z zasadą minimalizacji danych. Aplikacja przechowuje następujące informacje:"
+    },
+    {
+     "t": "li",
+     "text": "Twoje postępy w kursach i quizach"
+    },
+    {
+     "t": "li",
+     "text": "Twoje preferencje (zainteresowania, wiek)"
+    },
+    {
+     "t": "li",
+     "text": "Twoją serię (kolejne dni korzystania)"
+    },
+    {
+     "t": "li",
+     "text": "Twoje ulubione kursy"
+    },
+    {
+     "t": "p",
+     "text": "Dane te mogą być przechowywane lokalnie na urządzeniu lub bezpiecznie synchronizowane przez Supabase, naszą infrastrukturę backendową, gdy kopia w chmurze jest włączona."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Uwierzytelnianie"
+    },
+    {
+     "t": "p",
+     "text": "Sophia oferuje uproszczone logowanie przez Google i Apple. Przy korzystaniu z jednej z tych metod unikalny identyfikator oraz Twój adres e-mail są powiązane z kontem za pośrednictwem Supabase. Informacje te służą wyłącznie zabezpieczeniu dostępu i synchronizacji postępów między urządzeniami, zarówno na iOS, jak i na Androidzie."
+    },
+    {
+     "t": "h",
+     "text": "3. Dane subskrypcji"
+    },
+    {
+     "t": "p",
+     "text": "Jeśli wykupisz subskrypcję premium, transakcję obsługuje w całości Apple przez App Store (na iOS) lub Google przez Google Play Billing (na Androidzie). Nie mamy dostępu do Twoich danych płatniczych (numer karty, adres rozliczeniowy). Otrzymujemy jedynie potwierdzenie statusu subskrypcji od RevenueCat, naszego partnera do zarządzania subskrypcjami."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "Korzystamy z RevenueCat do zarządzania subskrypcjami w aplikacji na iOS i Androidzie. RevenueCat może zbierać anonimowy identyfikator urządzenia w celu weryfikacji statusu subskrypcji. Nie są udostępniane żadne dane umożliwiające identyfikację. Więcej informacji znajdziesz w polityce prywatności RevenueCat."
+    },
+    {
+     "t": "h",
+     "text": "5. Dane analityczne"
+    },
+    {
+     "t": "p",
+     "text": "Aplikacja może zbierać anonimowe dane analityczne dostarczane przez Apple (App Analytics) na iOS i Google (Google Play Console / statystyki użycia) na Androidzie, aby ulepszać doświadczenie użytkownika. Dane są zagregowane i nie pozwalają na identyfikację. Udostępnianie możesz wyłączyć w ustawieniach urządzenia: na iPhonie (Ustawienia > Prywatność i ochrona > Analizy i ulepszenia) lub na Androidzie (Ustawienia > Google > Użytkowanie i diagnostyka)."
+    },
+    {
+     "t": "h",
+     "text": "6. Przechowywanie danych"
+    },
+    {
+     "t": "p",
+     "text": "Twoje postępy, preferencje i ulubione są przechowywane lokalnie na urządzeniu (UserDefaults na iOS, SharedPreferences/pamięć lokalna na Androidzie). Przy włączonej kopii w chmurze dane są bezpiecznie synchronizowane z Supabase, co zapewnia ich zachowanie i przenoszenie przy zmianie urządzenia lub platformy. Odinstalowanie Aplikacji bez kopii w chmurze trwale usuwa dane lokalne."
+    },
+    {
+     "t": "h",
+     "text": "7. Udostępnianie danych"
+    },
+    {
+     "t": "p",
+     "text": "Nie sprzedajemy, nie wynajmujemy ani nie udostępniamy danych osobowych stronom trzecim w celach komercyjnych czy reklamowych. Przekazywane są wyłącznie dane niezbędne do działania subskrypcji (Apple, Google, RevenueCat) i synchronizacji konta (Supabase)."
+    },
+    {
+     "t": "h",
+     "text": "8. Prawa użytkowników"
+    },
+    {
+     "t": "p",
+     "text": "Zgodnie z RODO i obowiązującym prawem przysługują Ci następujące prawa:"
+    },
+    {
+     "t": "li",
+     "text": "Prawo dostępu do danych"
+    },
+    {
+     "t": "li",
+     "text": "Prawo do sprostowania"
+    },
+    {
+     "t": "li",
+     "text": "Prawo do usunięcia (reset w ustawieniach)"
+    },
+    {
+     "t": "li",
+     "text": "Prawo do przenoszenia danych"
+    },
+    {
+     "t": "li",
+     "text": "Prawo sprzeciwu"
+    },
+    {
+     "t": "p",
+     "text": "Aby skorzystać z tych praw, napisz na maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "9. Ochrona małoletnich"
+    },
+    {
+     "t": "p",
+     "text": "Sophia to aplikacja edukacyjna odpowiednia dla wszystkich grup wiekowych. Świadomie nie zbieramy danych osobowych osób poniżej 16 roku życia. Aplikacja nie zawiera nieodpowiednich treści."
+    },
+    {
+     "t": "h",
+     "text": "10. Zmiany"
+    },
+    {
+     "t": "p",
+     "text": "Zastrzegamy sobie prawo do zmiany niniejszej polityki w dowolnym momencie. O zmianach poinformujemy poprzez aktualizację Aplikacji w App Store i Google Play Store."
+    },
+    {
+     "t": "h",
+     "text": "11. Wniosek o usunięcie danych"
+    },
+    {
+     "t": "p",
+     "text": "Zgodnie z wymogami App Store i Google Play Store możesz zażądać usunięcia swoich danych osobowych. Wystarczy wysłać e-mail na maximilien@vikstudios.com. Wniosek zostanie rozpatrzony w najkrótszym możliwym terminie."
+    },
+    {
+     "t": "p",
+     "text": "Ostatnia aktualizacja: sierpień 2026"
+    }
+   ],
+   "pt": [
+    {
+     "t": "h",
+     "text": "1. Introdução"
+    },
+    {
+     "t": "p",
+     "text": "Esta Política de Privacidade descreve como a Sophia (doravante \"nós\", \"nosso\" ou \"a Aplicação\") recolhe, utiliza e protege as suas informações pessoais. A Sophia está disponível em iOS através da App Store da Apple e em Android através da Google Play Store. Comprometemo-nos a proteger a sua privacidade e a tratar os seus dados de forma transparente."
+    },
+    {
+     "t": "h",
+     "text": "2. Dados recolhidos"
+    },
+    {
+     "t": "p",
+     "text": "A Sophia foi concebida segundo o princípio da minimização de dados. A Aplicação armazena as seguintes informações:"
+    },
+    {
+     "t": "li",
+     "text": "O seu progresso nos cursos e questionários"
+    },
+    {
+     "t": "li",
+     "text": "As suas preferências (interesses, idade)"
+    },
+    {
+     "t": "li",
+     "text": "A sua sequência (dias consecutivos de utilização)"
+    },
+    {
+     "t": "li",
+     "text": "Os seus cursos favoritos"
+    },
+    {
+     "t": "p",
+     "text": "Estes dados podem ser armazenados localmente no seu dispositivo ou sincronizados de forma segura através da Supabase, a nossa infraestrutura backend, quando a cópia de segurança na nuvem está ativada."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Autenticação"
+    },
+    {
+     "t": "p",
+     "text": "A Sophia oferece início de sessão simplificado através da Google e da Apple. Ao utilizar um destes métodos, um identificador único e o seu endereço de e-mail são associados à sua conta através da Supabase. Estas informações são utilizadas exclusivamente para proteger o seu acesso e sincronizar o seu progresso entre dispositivos, tanto em iOS como em Android."
+    },
+    {
+     "t": "h",
+     "text": "3. Dados de subscrição"
+    },
+    {
+     "t": "p",
+     "text": "Se subscrever um plano premium, a transação é gerida integralmente pela Apple através da App Store (em iOS) ou pela Google através do Google Play Billing (em Android). Não temos acesso aos seus dados de pagamento (número de cartão, morada de faturação). Recebemos apenas a confirmação do estado da sua subscrição através da RevenueCat, o nosso parceiro de gestão de subscrições."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "Utilizamos a RevenueCat para gerir subscrições in-app em iOS e Android. A RevenueCat pode recolher um identificador anónimo do dispositivo para verificar o estado da subscrição. Nenhum dado pessoal identificável é partilhado. Para mais informações, consulte a política de privacidade da RevenueCat no respetivo site."
+    },
+    {
+     "t": "h",
+     "text": "5. Dados analíticos"
+    },
+    {
+     "t": "p",
+     "text": "A Aplicação pode recolher dados analíticos anónimos fornecidos pela Apple (App Analytics) em iOS e pela Google (Google Play Console / estatísticas de utilização) em Android, para melhorar a experiência do utilizador. Estes dados são agregados e não permitem identificá-lo. Pode desativar a partilha nas definições do dispositivo: no iPhone (Definições > Privacidade e segurança > Análise e melhorias) ou no Android (Definições > Google > Utilização e diagnóstico)."
+    },
+    {
+     "t": "h",
+     "text": "6. Armazenamento de dados"
+    },
+    {
+     "t": "p",
+     "text": "O seu progresso, preferências e favoritos são armazenados localmente no dispositivo (UserDefaults em iOS, SharedPreferences/armazenamento local em Android). Com a cópia na nuvem ativada, estes dados são sincronizados em segurança na Supabase, garantindo a sua conservação e portabilidade em caso de mudança de dispositivo ou plataforma. Desinstalar a Aplicação sem cópia na nuvem elimina definitivamente os dados locais."
+    },
+    {
+     "t": "h",
+     "text": "7. Partilha de dados"
+    },
+    {
+     "t": "p",
+     "text": "Não vendemos, alugamos nem partilhamos dados pessoais com terceiros para fins comerciais ou publicitários. Os únicos dados transmitidos são os necessários ao funcionamento das subscrições (Apple, Google e RevenueCat) e à sincronização da conta (Supabase)."
+    },
+    {
+     "t": "h",
+     "text": "8. Direitos dos utilizadores"
+    },
+    {
+     "t": "p",
+     "text": "Nos termos do Regulamento Geral sobre a Proteção de Dados (RGPD) e da legislação aplicável, dispõe dos seguintes direitos:"
+    },
+    {
+     "t": "li",
+     "text": "Direito de acesso aos seus dados"
+    },
+    {
+     "t": "li",
+     "text": "Direito de retificação"
+    },
+    {
+     "t": "li",
+     "text": "Direito ao apagamento (reposição nas definições)"
+    },
+    {
+     "t": "li",
+     "text": "Direito à portabilidade"
+    },
+    {
+     "t": "li",
+     "text": "Direito de oposição"
+    },
+    {
+     "t": "p",
+     "text": "Para exercer estes direitos, escreva-nos para maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "9. Proteção de menores"
+    },
+    {
+     "t": "p",
+     "text": "A Sophia é uma aplicação educativa adequada a todas as idades. Não recolhemos conscientemente dados pessoais de menores de 16 anos. A Aplicação não contém conteúdos inadequados."
+    },
+    {
+     "t": "h",
+     "text": "10. Alterações"
+    },
+    {
+     "t": "p",
+     "text": "Reservamo-nos o direito de alterar esta política a qualquer momento. Qualquer alteração será comunicada através de uma atualização da Aplicação na App Store e na Google Play Store."
+    },
+    {
+     "t": "h",
+     "text": "11. Pedido de eliminação de dados"
+    },
+    {
+     "t": "p",
+     "text": "Em conformidade com os requisitos da App Store e da Google Play Store, pode solicitar a eliminação dos seus dados pessoais. Para tal, basta enviar um e-mail para maximilien@vikstudios.com. O seu pedido será tratado com a maior brevidade."
+    },
+    {
+     "t": "p",
+     "text": "Última atualização: agosto de 2026"
+    }
+   ],
+   "nl": [
+    {
+     "t": "h",
+     "text": "1. Inleiding"
+    },
+    {
+     "t": "p",
+     "text": "Dit Privacybeleid beschrijft hoe Sophia (hierna \"wij\", \"ons\" of \"de App\") uw persoonsgegevens verzamelt, gebruikt en beschermt. Sophia is beschikbaar op iOS via de Apple App Store en op Android via de Google Play Store. Wij zetten ons in om uw privacy te beschermen en uw gegevens transparant te verwerken."
+    },
+    {
+     "t": "h",
+     "text": "2. Verzamelde gegevens"
+    },
+    {
+     "t": "p",
+     "text": "Sophia is ontworpen volgens het beginsel van gegevensminimalisatie. De App bewaart de volgende informatie:"
+    },
+    {
+     "t": "li",
+     "text": "Uw voortgang in cursussen en quizzen"
+    },
+    {
+     "t": "li",
+     "text": "Uw voorkeuren (interesses, leeftijd)"
+    },
+    {
+     "t": "li",
+     "text": "Uw streak (opeenvolgende gebruiksdagen)"
+    },
+    {
+     "t": "li",
+     "text": "Uw favoriete cursussen"
+    },
+    {
+     "t": "p",
+     "text": "Deze gegevens kunnen lokaal op uw apparaat worden opgeslagen of veilig worden gesynchroniseerd via Supabase, onze backend-infrastructuur, wanneer cloudback-up is ingeschakeld."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Authenticatie"
+    },
+    {
+     "t": "p",
+     "text": "Sophia biedt vereenvoudigd inloggen via Google en Apple. Bij gebruik van een van deze methoden worden een unieke identificatiecode en uw e-mailadres via Supabase aan uw account gekoppeld. Deze informatie wordt uitsluitend gebruikt om uw toegang te beveiligen en uw voortgang tussen apparaten te synchroniseren, zowel op iOS als Android."
+    },
+    {
+     "t": "h",
+     "text": "3. Abonnementsgegevens"
+    },
+    {
+     "t": "p",
+     "text": "Als u een premium-abonnement afsluit, wordt de transactie volledig afgehandeld door Apple via de App Store (op iOS) of door Google via Google Play Billing (op Android). Wij hebben geen toegang tot uw betaalgegevens (kaartnummer, factuuradres). Wij ontvangen enkel de bevestiging van uw abonnementsstatus via RevenueCat, onze partner voor abonnementsbeheer."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "Wij gebruiken RevenueCat om in-app-abonnementen op iOS en Android te beheren. RevenueCat kan een anonieme apparaat-ID verzamelen om uw abonnementsstatus te controleren. Er worden geen identificeerbare persoonsgegevens gedeeld. Zie voor meer informatie het privacybeleid van RevenueCat op hun website."
+    },
+    {
+     "t": "h",
+     "text": "5. Analysegegevens"
+    },
+    {
+     "t": "p",
+     "text": "De App kan anonieme analysegegevens verzamelen die door Apple (App Analytics) op iOS en door Google (Google Play Console / gebruiksstatistieken) op Android worden geleverd, om de gebruikerservaring te verbeteren. Deze gegevens zijn geaggregeerd en maken u niet persoonlijk identificeerbaar. U kunt het delen uitschakelen in uw apparaatinstellingen: op iPhone (Instellingen > Privacy en beveiliging > Analyse en verbeteringen) of op Android (Instellingen > Google > Gebruik en diagnostiek)."
+    },
+    {
+     "t": "h",
+     "text": "6. Gegevensopslag"
+    },
+    {
+     "t": "p",
+     "text": "Uw voortgang, voorkeuren en favorieten worden lokaal op uw apparaat opgeslagen (UserDefaults op iOS, SharedPreferences/lokale opslag op Android). Bij ingeschakelde cloudback-up worden deze gegevens veilig gesynchroniseerd met Supabase, zodat ze behouden en overdraagbaar blijven bij wisseling van apparaat of platform. Het verwijderen van de App zonder cloudback-up wist de lokale gegevens definitief."
+    },
+    {
+     "t": "h",
+     "text": "7. Gegevensdeling"
+    },
+    {
+     "t": "p",
+     "text": "Wij verkopen, verhuren of delen geen persoonsgegevens met derden voor commerciële of reclamedoeleinden. De enige verzonden gegevens zijn die welke nodig zijn voor abonnementen (Apple, Google en RevenueCat) en accountsynchronisatie (Supabase)."
+    },
+    {
+     "t": "h",
+     "text": "8. Rechten van gebruikers"
+    },
+    {
+     "t": "p",
+     "text": "Conform de Algemene Verordening Gegevensbescherming (AVG) en toepasselijke wetgeving heeft u de volgende rechten:"
+    },
+    {
+     "t": "li",
+     "text": "Recht op inzage"
+    },
+    {
+     "t": "li",
+     "text": "Recht op rectificatie"
+    },
+    {
+     "t": "li",
+     "text": "Recht op wissing (reset in de instellingen)"
+    },
+    {
+     "t": "li",
+     "text": "Recht op overdraagbaarheid"
+    },
+    {
+     "t": "li",
+     "text": "Recht van bezwaar"
+    },
+    {
+     "t": "p",
+     "text": "Om deze rechten uit te oefenen, schrijf naar maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "9. Bescherming van minderjarigen"
+    },
+    {
+     "t": "p",
+     "text": "Sophia is een educatieve app voor alle leeftijden. Wij verzamelen niet bewust persoonsgegevens van minderjarigen jonger dan 16 jaar. De App bevat geen ongepaste inhoud."
+    },
+    {
+     "t": "h",
+     "text": "10. Wijzigingen"
+    },
+    {
+     "t": "p",
+     "text": "Wij behouden ons het recht voor dit beleid op elk moment te wijzigen. Wijzigingen worden meegedeeld via een App-update in de App Store en de Google Play Store."
+    },
+    {
+     "t": "h",
+     "text": "11. Verzoek tot verwijdering van gegevens"
+    },
+    {
+     "t": "p",
+     "text": "Conform de vereisten van de App Store en de Google Play Store kunt u verwijdering van uw persoonsgegevens vragen. Stuur hiervoor een e-mail naar maximilien@vikstudios.com. Uw verzoek wordt zo snel mogelijk behandeld."
+    },
+    {
+     "t": "p",
+     "text": "Laatst bijgewerkt: augustus 2026"
+    }
+   ],
+   "bg": [
+    {
+     "t": "h",
+     "text": "1. Въведение"
+    },
+    {
+     "t": "p",
+     "text": "Настоящата Политика за поверителност описва как Sophia (наричана по-долу \"ние\", \"наш\" или \"Приложението\") събира, използва и защитава вашата лична информация. Sophia е достъпна за iOS чрез Apple App Store и за Android чрез Google Play Store. Ангажираме се да защитаваме вашата поверителност и да обработваме данните ви прозрачно."
+    },
+    {
+     "t": "h",
+     "text": "2. Събирани данни"
+    },
+    {
+     "t": "p",
+     "text": "Sophia е проектирана според принципа за минимизиране на данните. Приложението съхранява следната информация:"
+    },
+    {
+     "t": "li",
+     "text": "Вашия напредък в курсовете и тестовете"
+    },
+    {
+     "t": "li",
+     "text": "Вашите предпочитания (интереси, възраст)"
+    },
+    {
+     "t": "li",
+     "text": "Вашата серия (последователни дни на използване)"
+    },
+    {
+     "t": "li",
+     "text": "Вашите любими курсове"
+    },
+    {
+     "t": "p",
+     "text": "Тези данни могат да се съхраняват локално на устройството ви или да се синхронизират сигурно чрез Supabase, нашата бекенд инфраструктура, когато е активирано облачно резервно копие."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Удостоверяване"
+    },
+    {
+     "t": "p",
+     "text": "Sophia предлага опростено влизане чрез Google и Apple. При използване на един от тези методи уникален идентификатор и вашият имейл адрес се свързват с профила ви чрез Supabase. Тази информация се използва единствено за защита на достъпа ви и синхронизиране на напредъка между устройства, както на iOS, така и на Android."
+    },
+    {
+     "t": "h",
+     "text": "3. Данни за абонамент"
+    },
+    {
+     "t": "p",
+     "text": "Ако закупите премиум абонамент, транзакцията се обработва изцяло от Apple чрез App Store (на iOS) или от Google чрез Google Play Billing (на Android). Нямаме достъп до вашите платежни данни (номер на карта, адрес за фактуриране). Получаваме само потвърждение за статуса на абонамента чрез RevenueCat, наш партньор за управление на абонаменти."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "Използваме RevenueCat за управление на абонаментите в приложението на iOS и Android. RevenueCat може да събира анонимен идентификатор на устройството, за да провери статуса на абонамента. Не се споделят лични данни за идентификация. За повече информация вижте политиката за поверителност на RevenueCat."
+    },
+    {
+     "t": "h",
+     "text": "5. Аналитични данни"
+    },
+    {
+     "t": "p",
+     "text": "Приложението може да събира анонимни аналитични данни, предоставени от Apple (App Analytics) на iOS и от Google (Google Play Console / статистика за използване) на Android, за да подобри потребителското изживяване. Данните са обобщени и не позволяват идентифициране. Можете да изключите споделянето в настройките на устройството: на iPhone (Настройки > Поверителност и сигурност > Анализи и подобрения) или на Android (Настройки > Google > Използване и диагностика)."
+    },
+    {
+     "t": "h",
+     "text": "6. Съхранение на данни"
+    },
+    {
+     "t": "p",
+     "text": "Вашият напредък, предпочитания и любими се съхраняват локално на устройството (UserDefaults на iOS, SharedPreferences/локално хранилище на Android). При активирано облачно копие тези данни се синхронизират сигурно със Supabase, което гарантира запазването и преносимостта им при смяна на устройство или платформа. Деинсталирането на Приложението без облачно копие изтрива локалните данни окончателно."
+    },
+    {
+     "t": "h",
+     "text": "7. Споделяне на данни"
+    },
+    {
+     "t": "p",
+     "text": "Не продаваме, не отдаваме под наем и не споделяме лични данни с трети страни за търговски или рекламни цели. Предават се само данните, необходими за работата на абонаментите (Apple, Google и RevenueCat) и синхронизацията на профила (Supabase)."
+    },
+    {
+     "t": "h",
+     "text": "8. Права на потребителите"
+    },
+    {
+     "t": "p",
+     "text": "Съгласно Общия регламент относно защитата на данните (GDPR) и приложимото законодателство имате следните права:"
+    },
+    {
+     "t": "li",
+     "text": "Право на достъп до данните"
+    },
+    {
+     "t": "li",
+     "text": "Право на коригиране"
+    },
+    {
+     "t": "li",
+     "text": "Право на изтриване (нулиране в настройките)"
+    },
+    {
+     "t": "li",
+     "text": "Право на преносимост"
+    },
+    {
+     "t": "li",
+     "text": "Право на възражение"
+    },
+    {
+     "t": "p",
+     "text": "За да упражните тези права, пишете ни на maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "9. Защита на непълнолетни"
+    },
+    {
+     "t": "p",
+     "text": "Sophia е образователно приложение, подходящо за всички възрасти. Не събираме съзнателно лични данни на лица под 16 години. Приложението не съдържа неподходящо съдържание."
+    },
+    {
+     "t": "h",
+     "text": "10. Промени"
+    },
+    {
+     "t": "p",
+     "text": "Запазваме си правото да променяме тази политика по всяко време. Всяка промяна ще бъде съобщена чрез актуализация на Приложението в App Store и Google Play Store."
+    },
+    {
+     "t": "h",
+     "text": "11. Заявка за изтриване на данни"
+    },
+    {
+     "t": "p",
+     "text": "В съответствие с изискванията на App Store и Google Play Store можете да поискате изтриване на личните си данни. За целта изпратете имейл на maximilien@vikstudios.com. Заявката ви ще бъде обработена възможно най-бързо."
+    },
+    {
+     "t": "p",
+     "text": "Последна актуализация: август 2026 г."
+    }
+   ],
+   "tr": [
+    {
+     "t": "h",
+     "text": "1. Giriş"
+    },
+    {
+     "t": "p",
+     "text": "Bu Gizlilik Politikası, Sophia'nın (bundan sonra \"biz\", \"bizim\" veya \"Uygulama\") kişisel bilgilerinizi nasıl topladığını, kullandığını ve koruduğunu açıklar. Sophia, iOS'ta Apple App Store ve Android'de Google Play Store üzerinden sunulmaktadır. Gizliliğinizi korumayı ve verilerinizi şeffaf biçimde işlemeyi taahhüt ediyoruz."
+    },
+    {
+     "t": "h",
+     "text": "2. Toplanan veriler"
+    },
+    {
+     "t": "p",
+     "text": "Sophia, veri minimizasyonu ilkesine göre tasarlanmıştır. Uygulama şu bilgileri saklar:"
+    },
+    {
+     "t": "li",
+     "text": "Derslerdeki ve testlerdeki ilerlemeniz"
+    },
+    {
+     "t": "li",
+     "text": "Tercihleriniz (ilgi alanları, yaş)"
+    },
+    {
+     "t": "li",
+     "text": "Seriniz (ardışık kullanım günleri)"
+    },
+    {
+     "t": "li",
+     "text": "Favori dersleriniz"
+    },
+    {
+     "t": "p",
+     "text": "Bu veriler cihazınızda yerel olarak saklanabilir veya bulut yedeklemesi etkinleştirildiğinde arka uç altyapımız olan Supabase üzerinden güvenli şekilde senkronize edilebilir."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Kimlik doğrulama"
+    },
+    {
+     "t": "p",
+     "text": "Sophia, Google ve Apple ile basitleştirilmiş giriş sunar. Bu yöntemlerden birini kullandığınızda, benzersiz bir kimlik ve e-posta adresiniz Supabase aracılığıyla hesabınıza bağlanır. Bu bilgiler yalnızca erişiminizi güvence altına almak ve hem iOS hem Android cihazlarınız arasında ilerlemenizi senkronize etmek için kullanılır."
+    },
+    {
+     "t": "h",
+     "text": "3. Abonelik verileri"
+    },
+    {
+     "t": "p",
+     "text": "Premium abonelik satın alırsanız, işlem tamamen Apple tarafından App Store üzerinden (iOS'ta) veya Google tarafından Google Play Billing üzerinden (Android'de) yürütülür. Ödeme bilgilerinize (kart numarası, fatura adresi) erişimimiz yoktur. Yalnızca abonelik yönetimi ortağımız RevenueCat aracılığıyla abonelik durumunuzun onayını alırız."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "Uygulama içi abonelikleri iOS ve Android'de yönetmek için RevenueCat kullanıyoruz. RevenueCat, abonelik durumunuzu doğrulamak için anonim bir cihaz tanımlayıcısı toplayabilir. Kimliği belirlenebilir hiçbir kişisel veri paylaşılmaz. Daha fazla bilgi için RevenueCat'in gizlilik politikasına bakın."
+    },
+    {
+     "t": "h",
+     "text": "5. Analitik veriler"
+    },
+    {
+     "t": "p",
+     "text": "Uygulama, kullanıcı deneyimini iyileştirmek amacıyla iOS'ta Apple (App Analytics) ve Android'de Google (Google Play Console / kullanım istatistikleri) tarafından sağlanan anonim analitik verileri toplayabilir. Bu veriler toplu haldedir ve sizi kişisel olarak tanımlamaz. Paylaşımı cihaz ayarlarından kapatabilirsiniz: iPhone'da (Ayarlar > Gizlilik ve Güvenlik > Analiz ve İyileştirmeler) veya Android'de (Ayarlar > Google > Kullanım ve tanılama)."
+    },
+    {
+     "t": "h",
+     "text": "6. Veri saklama"
+    },
+    {
+     "t": "p",
+     "text": "İlerlemeniz, tercihleriniz ve favorileriniz cihazınızda yerel olarak saklanır (iOS'ta UserDefaults, Android'de SharedPreferences/yerel depolama). Bulut yedeklemesi etkinken bu veriler Supabase ile güvenli şekilde senkronize edilir; böylece cihaz veya platform değişikliğinde korunur ve taşınabilir. Bulut yedeklemesi olmadan Uygulamayı kaldırmak yerel verileri kalıcı olarak siler."
+    },
+    {
+     "t": "h",
+     "text": "7. Veri paylaşımı"
+    },
+    {
+     "t": "p",
+     "text": "Kişisel verileri ticari veya reklam amaçlı olarak üçüncü taraflarla satmıyor, kiralamıyor veya paylaşmıyoruz. Yalnızca aboneliklerin çalışması (Apple, Google ve RevenueCat) ve hesap senkronizasyonu (Supabase) için gerekli veriler aktarılır."
+    },
+    {
+     "t": "h",
+     "text": "8. Kullanıcı hakları"
+    },
+    {
+     "t": "p",
+     "text": "Genel Veri Koruma Yönetmeliği (GDPR) ve geçerli yasalar uyarınca şu haklara sahipsiniz:"
+    },
+    {
+     "t": "li",
+     "text": "Verilerinize erişim hakkı"
+    },
+    {
+     "t": "li",
+     "text": "Düzeltme hakkı"
+    },
+    {
+     "t": "li",
+     "text": "Silme hakkı (ayarlardan sıfırlama)"
+    },
+    {
+     "t": "li",
+     "text": "Taşınabilirlik hakkı"
+    },
+    {
+     "t": "li",
+     "text": "İtiraz hakkı"
+    },
+    {
+     "t": "p",
+     "text": "Bu hakları kullanmak için maximilien@vikstudios.com adresine yazın."
+    },
+    {
+     "t": "h",
+     "text": "9. Küçüklerin korunması"
+    },
+    {
+     "t": "p",
+     "text": "Sophia, her yaşa uygun eğitici bir uygulamadır. 16 yaşın altındaki kişilerden bilerek kişisel veri toplamıyoruz. Uygulama uygunsuz içerik barındırmaz."
+    },
+    {
+     "t": "h",
+     "text": "10. Değişiklikler"
+    },
+    {
+     "t": "p",
+     "text": "Bu politikayı istediğimiz zaman değiştirme hakkımız saklıdır. Her değişiklik, App Store ve Google Play Store'daki bir Uygulama güncellemesi ile bildirilecektir."
+    },
+    {
+     "t": "h",
+     "text": "11. Veri silme talebi"
+    },
+    {
+     "t": "p",
+     "text": "App Store ve Google Play Store gerekliliklerine uygun olarak kişisel verilerinizin silinmesini talep edebilirsiniz. Bunun için maximilien@vikstudios.com adresine bir e-posta göndermeniz yeterlidir. Talebiniz en kısa sürede işleme alınacaktır."
+    },
+    {
+     "t": "p",
+     "text": "Son güncelleme: Ağustos 2026"
+    }
+   ],
+   "sv": [
+    {
+     "t": "h",
+     "text": "1. Introduktion"
+    },
+    {
+     "t": "p",
+     "text": "Denna integritetspolicy beskriver hur Sophia (nedan \"vi\", \"vår\" eller \"Appen\") samlar in, använder och skyddar dina personuppgifter. Sophia finns för iOS via Apple App Store och för Android via Google Play Store. Vi åtar oss att skydda din integritet och behandla dina uppgifter transparent."
+    },
+    {
+     "t": "h",
+     "text": "2. Insamlade uppgifter"
+    },
+    {
+     "t": "p",
+     "text": "Sophia är utformad enligt principen om uppgiftsminimering. Appen lagrar följande information:"
+    },
+    {
+     "t": "li",
+     "text": "Dina framsteg i kurser och quiz"
+    },
+    {
+     "t": "li",
+     "text": "Dina preferenser (intressen, ålder)"
+    },
+    {
+     "t": "li",
+     "text": "Din streak (antal dagar i rad du använt appen)"
+    },
+    {
+     "t": "li",
+     "text": "Dina favoritkurser"
+    },
+    {
+     "t": "p",
+     "text": "Dessa uppgifter kan lagras lokalt på din enhet eller synkroniseras säkert via Supabase, vår backendinfrastruktur, när molnsäkerhetskopiering är aktiverad."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Autentisering"
+    },
+    {
+     "t": "p",
+     "text": "Sophia erbjuder förenklad inloggning via Google och Apple. När du använder någon av dessa metoder kopplas en unik identifierare och din e-postadress till ditt konto via Supabase. Informationen används enbart för att säkra din åtkomst och synkronisera dina framsteg mellan enheter, både på iOS och Android."
+    },
+    {
+     "t": "h",
+     "text": "3. Prenumerationsuppgifter"
+    },
+    {
+     "t": "p",
+     "text": "Om du tecknar en premiumprenumeration hanteras transaktionen helt av Apple via App Store (på iOS) eller av Google via Google Play Billing (på Android). Vi har ingen åtkomst till dina betaluppgifter (kortnummer, faktureringsadress). Vi får endast bekräftelse på din prenumerationsstatus via RevenueCat, vår partner för prenumerationshantering."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "Vi använder RevenueCat för att hantera prenumerationer i appen på iOS och Android. RevenueCat kan samla in en anonym enhetsidentifierare för att verifiera din prenumerationsstatus. Inga identifierbara personuppgifter delas. Mer information finns i RevenueCats integritetspolicy."
+    },
+    {
+     "t": "h",
+     "text": "5. Analysdata"
+    },
+    {
+     "t": "p",
+     "text": "Appen kan samla in anonym analysdata som tillhandahålls av Apple (App Analytics) på iOS och av Google (Google Play Console / användningsstatistik) på Android, för att förbättra användarupplevelsen. Uppgifterna är aggregerade och kan inte identifiera dig personligen. Du kan stänga av delningen i enhetens inställningar: på iPhone (Inställningar > Integritet och säkerhet > Analys och förbättringar) eller på Android (Inställningar > Google > Användning och diagnostik)."
+    },
+    {
+     "t": "h",
+     "text": "6. Datalagring"
+    },
+    {
+     "t": "p",
+     "text": "Dina framsteg, preferenser och favoriter lagras lokalt på din enhet (UserDefaults på iOS, SharedPreferences/lokal lagring på Android). När molnsäkerhetskopiering är aktiverad synkroniseras uppgifterna säkert till Supabase, så att de bevaras och kan flyttas vid byte av enhet eller plattform. Om du avinstallerar Appen utan molnsäkerhetskopiering raderas lokala data permanent."
+    },
+    {
+     "t": "h",
+     "text": "7. Delning av uppgifter"
+    },
+    {
+     "t": "p",
+     "text": "Vi säljer, hyr ut eller delar inga personuppgifter med tredje part för kommersiella ändamål eller reklamändamål. De enda uppgifter som överförs är de som krävs för prenumerationer (Apple, Google och RevenueCat) och kontosynkronisering (Supabase)."
+    },
+    {
+     "t": "h",
+     "text": "8. Användarnas rättigheter"
+    },
+    {
+     "t": "p",
+     "text": "Enligt dataskyddsförordningen (GDPR) och tillämplig lag har du följande rättigheter:"
+    },
+    {
+     "t": "li",
+     "text": "Rätt till tillgång till dina uppgifter"
+    },
+    {
+     "t": "li",
+     "text": "Rätt till rättelse"
+    },
+    {
+     "t": "li",
+     "text": "Rätt till radering (återställ i inställningarna)"
+    },
+    {
+     "t": "li",
+     "text": "Rätt till dataportabilitet"
+    },
+    {
+     "t": "li",
+     "text": "Rätt att invända"
+    },
+    {
+     "t": "p",
+     "text": "För att utöva dessa rättigheter, skriv till maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "9. Skydd av minderåriga"
+    },
+    {
+     "t": "p",
+     "text": "Sophia är en utbildningsapp lämplig för alla åldrar. Vi samlar inte medvetet in personuppgifter från personer under 16 år. Appen innehåller inget olämpligt innehåll."
+    },
+    {
+     "t": "h",
+     "text": "10. Ändringar"
+    },
+    {
+     "t": "p",
+     "text": "Vi förbehåller oss rätten att ändra denna policy när som helst. Ändringar meddelas via en appuppdatering i App Store och Google Play Store."
+    },
+    {
+     "t": "h",
+     "text": "11. Begäran om radering av uppgifter"
+    },
+    {
+     "t": "p",
+     "text": "I enlighet med kraven från App Store och Google Play Store kan du begära radering av dina personuppgifter. Skicka helt enkelt ett e-postmeddelande till maximilien@vikstudios.com. Din begäran behandlas så snart som möjligt."
+    },
+    {
+     "t": "p",
+     "text": "Senast uppdaterad: augusti 2026"
+    }
+   ],
+   "el": [
+    {
+     "t": "h",
+     "text": "1. Εισαγωγή"
+    },
+    {
+     "t": "p",
+     "text": "Η παρούσα Πολιτική Απορρήτου περιγράφει πώς η Sophia (εφεξής \"εμείς\", \"μας\" ή \"η Εφαρμογή\") συλλέγει, χρησιμοποιεί και προστατεύει τα προσωπικά σας δεδομένα. Η Sophia διατίθεται σε iOS μέσω του Apple App Store και σε Android μέσω του Google Play Store. Δεσμευόμαστε να προστατεύουμε το απόρρητό σας και να επεξεργαζόμαστε τα δεδομένα σας με διαφάνεια."
+    },
+    {
+     "t": "h",
+     "text": "2. Συλλεγόμενα δεδομένα"
+    },
+    {
+     "t": "p",
+     "text": "Η Sophia σχεδιάστηκε με βάση την αρχή της ελαχιστοποίησης δεδομένων. Η Εφαρμογή αποθηκεύει τις εξής πληροφορίες:"
+    },
+    {
+     "t": "li",
+     "text": "Την πρόοδό σας στα μαθήματα και τα κουίζ"
+    },
+    {
+     "t": "li",
+     "text": "Τις προτιμήσεις σας (ενδιαφέροντα, ηλικία)"
+    },
+    {
+     "t": "li",
+     "text": "Το σερί σας (συνεχόμενες ημέρες χρήσης)"
+    },
+    {
+     "t": "li",
+     "text": "Τα αγαπημένα σας μαθήματα"
+    },
+    {
+     "t": "p",
+     "text": "Τα δεδομένα αυτά μπορούν να αποθηκεύονται τοπικά στη συσκευή σας ή να συγχρονίζονται με ασφάλεια μέσω του Supabase, της υποδομής backend μας, όταν είναι ενεργοποιημένο το αντίγραφο ασφαλείας στο cloud."
+    },
+    {
+     "t": "h",
+     "text": "2.1. Ταυτοποίηση"
+    },
+    {
+     "t": "p",
+     "text": "Η Sophia προσφέρει απλοποιημένη σύνδεση μέσω Google και Apple. Όταν χρησιμοποιείτε μία από αυτές τις μεθόδους, ένα μοναδικό αναγνωριστικό και η διεύθυνση email σας συνδέονται με τον λογαριασμό σας μέσω Supabase. Οι πληροφορίες αυτές χρησιμοποιούνται αποκλειστικά για την ασφάλεια της πρόσβασής σας και τον συγχρονισμό της προόδου σας μεταξύ συσκευών, τόσο σε iOS όσο και σε Android."
+    },
+    {
+     "t": "h",
+     "text": "3. Δεδομένα συνδρομής"
+    },
+    {
+     "t": "p",
+     "text": "Εάν αποκτήσετε premium συνδρομή, η συναλλαγή διεκπεραιώνεται εξ ολοκλήρου από την Apple μέσω του App Store (σε iOS) ή από την Google μέσω του Google Play Billing (σε Android). Δεν έχουμε πρόσβαση στα στοιχεία πληρωμής σας (αριθμός κάρτας, διεύθυνση χρέωσης). Λαμβάνουμε μόνο την επιβεβαίωση της κατάστασης συνδρομής μέσω του RevenueCat, του συνεργάτη μας για τη διαχείριση συνδρομών."
+    },
+    {
+     "t": "h",
+     "text": "4. RevenueCat"
+    },
+    {
+     "t": "p",
+     "text": "Χρησιμοποιούμε το RevenueCat για τη διαχείριση των συνδρομών εντός εφαρμογής σε iOS και Android. Το RevenueCat ενδέχεται να συλλέγει ανώνυμο αναγνωριστικό συσκευής για την επαλήθευση της συνδρομής σας. Δεν κοινοποιούνται δεδομένα που επιτρέπουν την ταυτοποίησή σας. Για περισσότερες πληροφορίες, δείτε την πολιτική απορρήτου του RevenueCat."
+    },
+    {
+     "t": "h",
+     "text": "5. Αναλυτικά δεδομένα"
+    },
+    {
+     "t": "p",
+     "text": "Η Εφαρμογή ενδέχεται να συλλέγει ανώνυμα αναλυτικά δεδομένα που παρέχονται από την Apple (App Analytics) σε iOS και από την Google (Google Play Console / στατιστικά χρήσης) σε Android, με σκοπό τη βελτίωση της εμπειρίας χρήστη. Τα δεδομένα είναι συγκεντρωτικά και δεν επιτρέπουν την ταυτοποίησή σας. Μπορείτε να απενεργοποιήσετε την κοινοποίηση στις ρυθμίσεις της συσκευής: σε iPhone (Ρυθμίσεις > Απόρρητο και ασφάλεια > Αναλύσεις και βελτιώσεις) ή σε Android (Ρυθμίσεις > Google > Χρήση και διαγνωστικά)."
+    },
+    {
+     "t": "h",
+     "text": "6. Αποθήκευση δεδομένων"
+    },
+    {
+     "t": "p",
+     "text": "Η πρόοδος, οι προτιμήσεις και τα αγαπημένα σας αποθηκεύονται τοπικά στη συσκευή (UserDefaults σε iOS, SharedPreferences/τοπική αποθήκευση σε Android). Με ενεργοποιημένο το cloud backup, τα δεδομένα συγχρονίζονται με ασφάλεια στο Supabase, ώστε να διατηρούνται και να μεταφέρονται σε περίπτωση αλλαγής συσκευής ή πλατφόρμας. Η απεγκατάσταση της Εφαρμογής χωρίς cloud backup διαγράφει οριστικά τα τοπικά δεδομένα."
+    },
+    {
+     "t": "h",
+     "text": "7. Κοινοποίηση δεδομένων"
+    },
+    {
+     "t": "p",
+     "text": "Δεν πωλούμε, δεν ενοικιάζουμε και δεν κοινοποιούμε προσωπικά δεδομένα σε τρίτους για εμπορικούς ή διαφημιστικούς σκοπούς. Τα μόνα δεδομένα που διαβιβάζονται είναι όσα απαιτούνται για τη λειτουργία των συνδρομών (Apple, Google και RevenueCat) και τον συγχρονισμό του λογαριασμού (Supabase)."
+    },
+    {
+     "t": "h",
+     "text": "8. Δικαιώματα χρηστών"
+    },
+    {
+     "t": "p",
+     "text": "Σύμφωνα με τον Γενικό Κανονισμό Προστασίας Δεδομένων (GDPR) και την ισχύουσα νομοθεσία, έχετε τα εξής δικαιώματα:"
+    },
+    {
+     "t": "li",
+     "text": "Δικαίωμα πρόσβασης στα δεδομένα σας"
+    },
+    {
+     "t": "li",
+     "text": "Δικαίωμα διόρθωσης"
+    },
+    {
+     "t": "li",
+     "text": "Δικαίωμα διαγραφής (επαναφορά από τις ρυθμίσεις)"
+    },
+    {
+     "t": "li",
+     "text": "Δικαίωμα φορητότητας"
+    },
+    {
+     "t": "li",
+     "text": "Δικαίωμα εναντίωσης"
+    },
+    {
+     "t": "p",
+     "text": "Για να ασκήσετε αυτά τα δικαιώματα, γράψτε μας στο maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "9. Προστασία ανηλίκων"
+    },
+    {
+     "t": "p",
+     "text": "Η Sophia είναι εκπαιδευτική εφαρμογή κατάλληλη για όλες τις ηλικίες. Δεν συλλέγουμε εν γνώσει μας προσωπικά δεδομένα ανηλίκων κάτω των 16 ετών. Η Εφαρμογή δεν περιέχει ακατάλληλο περιεχόμενο."
+    },
+    {
+     "t": "h",
+     "text": "10. Τροποποιήσεις"
+    },
+    {
+     "t": "p",
+     "text": "Διατηρούμε το δικαίωμα να τροποποιήσουμε την παρούσα πολιτική οποτεδήποτε. Κάθε αλλαγή θα ανακοινώνεται μέσω ενημέρωσης της Εφαρμογής στο App Store και στο Google Play Store."
+    },
+    {
+     "t": "h",
+     "text": "11. Αίτημα διαγραφής δεδομένων"
+    },
+    {
+     "t": "p",
+     "text": "Σύμφωνα με τις απαιτήσεις του App Store και του Google Play Store, μπορείτε να ζητήσετε τη διαγραφή των προσωπικών σας δεδομένων. Αρκεί να στείλετε email στο maximilien@vikstudios.com. Το αίτημά σας θα διεκπεραιωθεί το συντομότερο δυνατό."
+    },
+    {
+     "t": "p",
+     "text": "Τελευταία ενημέρωση: Αύγουστος 2026"
+    }
+   ]
+  }
+ },
+ "micabo": {
+  "name": "Micabo",
+  "heading": "Politique de confidentialité",
+  "languages": {
+   "fr": [
+    {
+     "t": "h",
+     "text": "1. Introduction"
+    },
+    {
+     "t": "p",
+     "text": "La présente Politique de Confidentialité décrit comment Micabo (ci-après \"nous\", \"notre\", \"l'Application\" ou \"le Service\") collecte, utilise et protège vos informations personnelles. Elle s'applique à l'application mobile Micabo (disponible sur l'App Store d'Apple et sur le Google Play Store) ainsi qu'au site web Micabo."
+    },
+    {
+     "t": "h",
+     "text": "2. Données collectées"
+    },
+    {
+     "t": "p",
+     "text": "Micabo est conçu selon le principe de minimisation des données. Nous pouvons collecter :"
+    },
+    {
+     "t": "li",
+     "text": "Les informations de compte : adresse e-mail, identifiant unique, nom d'affichage"
+    },
+    {
+     "t": "li",
+     "text": "Vos préférences et paramètres d'utilisation"
+    },
+    {
+     "t": "li",
+     "text": "Votre activité et votre progression au sein de l'Application"
+    },
+    {
+     "t": "li",
+     "text": "Des données techniques anonymes (type d'appareil, version du système, langue)"
+    },
+    {
+     "t": "h",
+     "text": "3. Authentification"
+    },
+    {
+     "t": "p",
+     "text": "Micabo propose une connexion par e-mail ainsi qu'une connexion simplifiée via Google et Apple. Lorsque vous utilisez l'une de ces méthodes, un identifiant unique et votre adresse e-mail sont associés à votre compte. Ces informations servent exclusivement à sécuriser votre accès et à synchroniser vos données entre vos appareils (iOS, Android et web)."
+    },
+    {
+     "t": "h",
+     "text": "4. Stockage et hébergement"
+    },
+    {
+     "t": "p",
+     "text": "Vos données peuvent être stockées localement sur votre appareil et/ou synchronisées de manière sécurisée via Supabase, notre infrastructure backend hébergée dans l'Union européenne. Les échanges sont chiffrés (HTTPS/TLS) et l'accès est restreint par des règles de sécurité au niveau de la base de données."
+    },
+    {
+     "t": "h",
+     "text": "5. Site web Micabo"
+    },
+    {
+     "t": "p",
+     "text": "Le site web Micabo utilise uniquement les cookies strictement nécessaires à son fonctionnement (session, préférences). Aucun cookie publicitaire ou de traçage tiers n'est déposé sans votre consentement. Les journaux serveurs (adresse IP, date de la requête) peuvent être conservés temporairement à des fins de sécurité."
+    },
+    {
+     "t": "h",
+     "text": "6. Achats et abonnements"
+    },
+    {
+     "t": "p",
+     "text": "Si vous souscrivez à un abonnement ou effectuez un achat, la transaction est gérée entièrement par Apple via l'App Store (iOS) ou par Google via Google Play Billing (Android). Nous n'avons jamais accès à vos informations de paiement (numéro de carte, adresse de facturation) ; nous recevons uniquement la confirmation de votre statut d'abonnement."
+    },
+    {
+     "t": "h",
+     "text": "7. Données analytiques"
+    },
+    {
+     "t": "p",
+     "text": "L'Application et le site peuvent collecter des données analytiques anonymes et agrégées (Apple App Analytics, Google Play Console) afin d'améliorer l'expérience utilisateur. Ces données ne permettent pas de vous identifier personnellement. Vous pouvez désactiver le partage d'analyses dans les réglages de votre appareil : iPhone (Réglages > Confidentialité et sécurité > Analyses et améliorations) ou Android (Paramètres > Google > Utilisation et diagnostics)."
+    },
+    {
+     "t": "h",
+     "text": "8. Partage des données"
+    },
+    {
+     "t": "p",
+     "text": "Nous ne vendons ni ne louons vos données personnelles. Elles peuvent être partagées uniquement avec nos prestataires techniques (hébergement, authentification, distribution des applications) dans la stricte mesure nécessaire au fonctionnement du Service, ou si la loi l'exige."
+    },
+    {
+     "t": "h",
+     "text": "9. Vos droits (RGPD)"
+    },
+    {
+     "t": "p",
+     "text": "Conformément au Règlement Général sur la Protection des Données, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données. Pour exercer ces droits, écrivez-nous à maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "10. Demande de suppression des données"
+    },
+    {
+     "t": "p",
+     "text": "Vous pouvez à tout moment demander la suppression de votre compte et de l'ensemble des données associées. Pour cela, envoyez un e-mail à maximilien@vikstudios.com depuis l'adresse liée à votre compte, avec pour objet \"Suppression de données\". Votre demande sera traitée sous 30 jours maximum."
+    },
+    {
+     "t": "h",
+     "text": "11. Sécurité"
+    },
+    {
+     "t": "p",
+     "text": "Nous mettons en œuvre des mesures techniques et organisationnelles appropriées (chiffrement en transit, contrôle d'accès, authentification sécurisée) pour protéger vos données contre tout accès, altération ou destruction non autorisés."
+    },
+    {
+     "t": "h",
+     "text": "12. Enfants"
+    },
+    {
+     "t": "p",
+     "text": "Micabo n'est pas destiné aux enfants de moins de 13 ans. Nous ne collectons pas sciemment de données personnelles concernant des enfants de moins de 13 ans. Si vous pensez que tel est le cas, contactez-nous pour suppression immédiate."
+    },
+    {
+     "t": "h",
+     "text": "13. Modifications"
+    },
+    {
+     "t": "p",
+     "text": "Cette Politique de Confidentialité peut être mise à jour. En cas de changement significatif, vous en serez informé au sein de l'Application ou du site web."
+    },
+    {
+     "t": "h",
+     "text": "14. Contact"
+    },
+    {
+     "t": "p",
+     "text": "Pour toute question relative à cette politique : maximilien@vikstudios.com"
+    }
+   ]
+  }
+ },
+ "unswipe": {
+  "name": "UnSwipe",
+  "heading": "Privacy Policy",
+  "languages": {
+   "en": [
+    {
+     "t": "h",
+     "text": "1. Introduction"
+    },
+    {
+     "t": "p",
+     "text": "This Privacy Policy describes how UnSwipe (hereinafter \"we\", \"our\", \"the Application\" or \"the Service\") collects, uses and protects your personal information. It applies to the UnSwipe mobile application available on Apple's App Store."
+    },
+    {
+     "t": "h",
+     "text": "2. Data collected"
+    },
+    {
+     "t": "p",
+     "text": "UnSwipe is designed according to a data minimization principle. We may collect:"
+    },
+    {
+     "t": "li",
+     "text": "Account information: email address, unique identifier, display name"
+    },
+    {
+     "t": "li",
+     "text": "Your preferences and in-app settings (e.g. which apps you chose to block, your schedules)"
+    },
+    {
+     "t": "li",
+     "text": "Your activity and progress within the Application"
+    },
+    {
+     "t": "li",
+     "text": "Anonymous technical data (device type, system version, language)"
+    },
+    {
+     "t": "h",
+     "text": "3. Blocked apps and screen time data"
+    },
+    {
+     "t": "p",
+     "text": "UnSwipe uses Apple's Screen Time technologies (Family Controls, Device Activity) to detect when you open Instagram, TikTok, X or YouTube and to enforce the blocks you configure. This information is processed on your device and is never transmitted to our servers. We do not access, record or store the content you view, your browsing history, your messages, or any content from the blocked applications."
+    },
+    {
+     "t": "h",
+     "text": "4. Authentication"
+    },
+    {
+     "t": "p",
+     "text": "UnSwipe may offer sign-in via email as well as simplified sign-in via Google and Apple. When you use one of these methods, a unique identifier and your email address are associated with your account. These are used solely to secure your access and to sync your settings and progress across your devices."
+    },
+    {
+     "t": "h",
+     "text": "5. Storage and hosting"
+    },
+    {
+     "t": "p",
+     "text": "Your data may be stored locally on your device and/or securely synced through our backend infrastructure hosted in the European Union. All exchanges are encrypted (HTTPS/TLS) and access is restricted by database-level security rules."
+    },
+    {
+     "t": "h",
+     "text": "6. Purchases and subscriptions"
+    },
+    {
+     "t": "p",
+     "text": "If you subscribe or make a purchase, the transaction is handled entirely by Apple via the App Store. We never have access to your payment information (card number, billing address); we only receive confirmation of your subscription status."
+    },
+    {
+     "t": "h",
+     "text": "7. Analytics data"
+    },
+    {
+     "t": "p",
+     "text": "The Application may collect anonymous and aggregated analytics data (Apple App Analytics) in order to improve the user experience. This data does not allow us to identify you personally. You can disable analytics sharing in your device settings: iPhone (Settings > Privacy & Security > Analytics & Improvements)."
+    },
+    {
+     "t": "h",
+     "text": "8. Data sharing"
+    },
+    {
+     "t": "p",
+     "text": "We do not sell or rent your personal data. It may be shared only with our technical providers (hosting, authentication, app distribution) to the strict extent necessary to operate the Service, or where required by law."
+    },
+    {
+     "t": "h",
+     "text": "9. Your rights (GDPR)"
+    },
+    {
+     "t": "p",
+     "text": "In accordance with the General Data Protection Regulation, you have the right to access, rectify, erase, restrict, object to and port your data. To exercise these rights, write to us at maximilien@vikstudios.com."
+    },
+    {
+     "t": "h",
+     "text": "10. Data deletion requests"
+    },
+    {
+     "t": "p",
+     "text": "You may at any time request the deletion of your account and all associated data. To do so, send an email to maximilien@vikstudios.com from the address linked to your account, with the subject line \"Data deletion request\". Your request will be processed within 30 days at the latest."
+    },
+    {
+     "t": "h",
+     "text": "11. Security"
+    },
+    {
+     "t": "p",
+     "text": "We implement appropriate technical and organizational measures (encryption in transit, access controls, secure authentication) to protect your data against unauthorized access, alteration or destruction."
+    },
+    {
+     "t": "h",
+     "text": "12. Children"
+    },
+    {
+     "t": "p",
+     "text": "UnSwipe is not intended for children under 13. We do not knowingly collect personal data from children under 13. If you believe this to be the case, contact us for immediate deletion."
+    },
+    {
+     "t": "h",
+     "text": "13. Changes"
+    },
+    {
+     "t": "p",
+     "text": "This Privacy Policy may be updated. In the event of a significant change, you will be informed within the Application."
+    },
+    {
+     "t": "h",
+     "text": "14. Contact"
+    },
+    {
+     "t": "p",
+     "text": "For any question regarding this policy: maximilien@vikstudios.com"
+    }
+   ]
+  }
+ },
+ "artura": {
+  "name": "Artura",
+  "heading": "Politique de confidentialité",
+  "languages": {
+   "fr": [
+    {
+     "t": "h",
+     "text": "1. Données collectées"
+    },
+    {
+     "t": "p",
+     "text": "Artura collecte uniquement les informations strictement nécessaires au fonctionnement du service : prénom saisi à l'onboarding, artistes préférés, œuvres collectées et favoris. Ces données sont stockées localement sur votre appareil."
+    },
+    {
+     "t": "h",
+     "text": "2. Photos et caméra"
+    },
+    {
+     "t": "p",
+     "text": "L'accès à la caméra est utilisé exclusivement pour scanner des œuvres d'art. Les images capturées sont traitées sur l'appareil et, le cas échéant, envoyées de façon temporaire à notre service de reconnaissance pour identifier l'œuvre. Elles ne sont pas conservées sur nos serveurs."
+    },
+    {
+     "t": "h",
+     "text": "3. Localisation"
+    },
+    {
+     "t": "p",
+     "text": "Si vous l'autorisez, votre position approximative est utilisée pour vous indiquer les musées proches d'une œuvre. La localisation n'est jamais enregistrée ni transmise à des tiers."
+    },
+    {
+     "t": "h",
+     "text": "4. Achats et abonnements"
+    },
+    {
+     "t": "p",
+     "text": "Les paiements sont gérés par Apple via l'App Store. Nous utilisons RevenueCat pour vérifier l'état de votre abonnement. Aucun moyen de paiement n'est conservé par Artura."
+    },
+    {
+     "t": "h",
+     "text": "5. Statistiques d'usage"
+    },
+    {
+     "t": "p",
+     "text": "Nous pouvons collecter des statistiques anonymes (nombre d'œuvres scannées, écrans visités) pour améliorer l'application. Ces données ne permettent pas de vous identifier."
+    },
+    {
+     "t": "h",
+     "text": "6. Partage des données"
+    },
+    {
+     "t": "p",
+     "text": "Nous ne vendons ni ne louons vos données. Les seuls prestataires impliqués sont Apple (distribution, paiement), RevenueCat (gestion des abonnements) et notre service d'IA pour la reconnaissance d'œuvres."
+    },
+    {
+     "t": "h",
+     "text": "7. Vos droits"
+    },
+    {
+     "t": "p",
+     "text": "Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression de vos données. Vous pouvez supprimer toutes les données locales en désinstallant l'application ou en réinitialisant votre profil depuis l'écran Profil."
+    },
+    {
+     "t": "h",
+     "text": "8. Sécurité"
+    },
+    {
+     "t": "p",
+     "text": "Les communications avec nos services s'effectuent en HTTPS. Les clés sensibles ne sont jamais embarquées en clair dans le code client."
+    },
+    {
+     "t": "h",
+     "text": "9. Enfants"
+    },
+    {
+     "t": "p",
+     "text": "Artura est destinée à un public général. Nous ne collectons pas sciemment de données personnelles concernant des enfants de moins de 13 ans."
+    },
+    {
+     "t": "h",
+     "text": "10. Contact"
+    },
+    {
+     "t": "p",
+     "text": "Pour toute question relative à vos données personnelles, contactez-nous à maximilien@vikstudios.com."
+    },
+    {
+     "t": "p",
+     "text": "Dernière mise à jour : mai 2026"
+    }
+   ]
+  }
+ }
+}

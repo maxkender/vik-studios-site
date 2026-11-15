@@ -1,6 +1,7 @@
 ---
 import Logo from './Logo.astro';
 import { apps, storeData } from '../data/apps';
+import policies from '../data/privacy.json';
 import { site, href, type Locale, type PageKey } from '../config';
 import type { Content } from '../content/en';
 
@@ -41,6 +42,11 @@ const year = new Date().getFullYear();
             <li>
               <a href={storeData(app.slug, locale).url} target="_blank" rel="noopener">{app.name}</a>
             </li>
+          ))}
+        </ul>
+        <ul>
+          {Object.entries(policies).map(([slug, p]) => (
+            <li><a href={`/${slug}`}>{p.name} — {c.footer.privacy}</a></li>
           ))}
         </ul>
         <ul>

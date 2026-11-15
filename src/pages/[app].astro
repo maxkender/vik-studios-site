@@ -1,0 +1,62 @@
+---
+/**
+ * Privacy policy of each app, at /sophia, /micabo, /unswipe and /artura
+ * (the addresses declared in the app stores). The texts live in src/data/privacy.json.
+ */
+import Base from '../layouts/Base.astro';
+import policies from '../data/privacy.json';
+import { site } from '../config';
+
+export function getStaticPaths() {
+  return Object.keys(policies).map((app) => ({ params: { app } }));
+}
+
+type Block = { t: string; text: string };
+const { app } = Astro.params as { app: keyof typeof policies };
+const policy = policies[app];
+const languages = Object.keys(policy.languages);
+const first = languages.includes('fr') ? 'fr' : languages[0];
+const names = new Intl.DisplayNames(['en'], { type: 'language' });
+const title = `${policy.name} — ${policy.heading}`;
+---
+
+<Base locale="en" title={`${title} — Vik Studios`} description={`${policy.heading} — ${policy.name}, Vik Studios.`}>
+  <article class="legal wrap">
+    <p class="label">{policy.heading}</p>
+    <h1 class="pagehead__title">{policy.name}</h1>
+    <p class="legal__meta">
+      <a href={`mailto:${site.email}`}>{site.email}</a>
+      {languages.length > 1 && (
+        <label>
+          <span class="sr-only">Language</span>
+          <select data-legal-lang>
+            {languages.map((l) => <option value={l} selected={l === first}>{names.of(l)} ({l.toUpperCase()})</option>)}
+          </select>
+        </label>
+      )}
+    </p>
+
+    {languages.map((l) => (
+      <div class="legal__body" lang={l} data-legal={l} hidden={l !== first}>
+        {(policy.languages as Record<string, Block[]>)[l].map((b) =>
+          b.t === 'h' ? <h2>{b.text}</h2> : b.t === 'li' ? <p class="legal__item">{b.text}</p> : <p>{b.text}</p>,
+        )}
+      </div>
+    ))}
+  </article>
+
+  <script>
+    const select = document.querySelector<HTMLSelectElement>('[data-legal-lang]');
+    const show = (lang: string) =>
+      document.querySelectorAll<HTMLElement>('[data-legal]').forEach((el) => (el.hidden = el.dataset.legal !== lang));
+    if (select) {
+      // ?lang=en opens a given language directly
+      const wanted = new URLSearchParams(location.search).get('lang');
+      if (wanted && [...select.options].some((o) => o.value === wanted)) {
+        select.value = wanted;
+        show(wanted);
+      }
+      select.addEventListener('change', () => show(select.value));
+    }
+  </script>
+</Base>

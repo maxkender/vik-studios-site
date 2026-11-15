@@ -177,6 +177,7 @@ const fr: Content = {
     tagline: 'Nous créons les apps que vous aimez',
     rights: 'Tous droits réservés.',
     developer: 'App Store',
+    privacy: 'Confidentialité',
     top: 'Retour en haut',
   },
   notFound: {

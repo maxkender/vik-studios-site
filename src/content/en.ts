@@ -175,6 +175,7 @@ const en = {
     tagline: 'We build the apps you love',
     rights: 'All rights reserved.',
     developer: 'App Store',
+    privacy: 'Privacy',
     top: 'Back to top',
   },
   notFound: {
