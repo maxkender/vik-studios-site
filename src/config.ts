@@ -18,12 +18,13 @@ export const site = {
     x: '',
   },
   /**
-   * Story photos, shown on the home page and on "Who we are".
-   * Replace the files in /public/photos (or change the paths) to swap them.
+   * Photo shown on "Who we are". Replace the file in /public/photos or change the path.
    */
   photos: {
-    wide: { src: '/photos/vik-plane.webp', alt: 'Adrien and Maximilien sitting on the plane wreck on the black sand near Vík, Iceland' },
-    tall: { src: '/photos/vik-beach.webp', alt: 'Looking out at the sea stacks from the black sand beach at Vík, Iceland' },
+    story: {
+      src: '/photos/vik-plane.webp',
+      alt: 'Maximilien and Adrien sitting on the plane wreck on the black sand near Vík, Iceland',
+    },
   },
 };
 

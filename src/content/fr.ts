@@ -49,29 +49,23 @@ const fr: Content = {
         { value: '1 000 000 $', label: 'd’ARR', note: 'revenu annuel récurrent, toutes apps confondues' },
       ],
     },
-    marquee: ['Nous créons les apps que vous aimez', 'Conçu à Paris', 'Utilisé dans plus de 40 pays', 'Autofinancé et rentable'],
+    marquee: ['Sophia', 'Micabo', 'UnSwipe', 'Plus de 40 pays', '26 langues'],
     apps: {
       label: 'Nos apps',
-      title: 'Trois apps, faites maison.',
+      title: 'Nos apps',
       cta: 'Voir toutes les apps',
     },
-    who: {
-      label: 'Qui sommes-nous',
-      title: 'Deux meilleurs amis tombés amoureux d’une ville appelée Vík.',
-      text: 'Nous sommes Maximilien et Adrien, deux meilleurs amis et étudiants à HEC Paris. Nous sommes tombés amoureux de Vík, une petite ville de la côte sud de l’Islande, et nous avons donné son nom au studio où nous créons des apps ensemble.',
-      cta: 'Notre histoire',
-    },
     cta: {
-      title: 'Un projet en tête ?',
-      text: 'Partenariats, presse, ou envie de construire avec nous.',
+      title: 'Nous contacter',
+      text: 'Partenariats, presse et recrutement.',
       button: 'Travailler avec nous',
     },
   },
   apps: {
     label: 'Nos apps',
-    title: 'Des apps auxquelles on revient.',
+    title: 'Nos apps',
     intro:
-      'Chaque app Vik part d’un besoin simple, du quotidien, et elle est conçue, développée et portée par la même petite équipe.',
+      'Trois apps, chacune conçue, développée et exploitée en interne.',
     download: 'Télécharger dans l’',
     store: 'App Store',
     getPlay: 'Disponible sur',
@@ -105,20 +99,20 @@ const fr: Content = {
   },
   about: {
     label: 'Qui sommes-nous',
-    title: 'Deux meilleurs amis, une ville en Islande.',
+    title: 'Maximilien et Adrien',
     intro:
       'Vik Studios est un petit studio d’apps parisien. Nous concevons, développons et faisons grandir des apps mobiles disponibles en 26 langues, utilisées dans plus de 40 pays. Autofinancé, rentable, et ce n’est que le début.',
     photoCaption: 'Vík, Islande',
     story: {
       title: 'Pourquoi « Vik » ?',
       text: [
-        'Nous sommes Maximilien et Adrien : deux meilleurs amis, et deux étudiants à HEC Paris. Lors d’un voyage en Islande, nous sommes tombés amoureux de Vík, une petite ville entre plages de sable noir et océan.',
-        'Quand nous avons commencé à créer des apps ensemble, le nom s’est imposé. Nous travaillons encore comme nous avons voyagé : à deux, en faisant tout nous-mêmes, du premier croquis à la mise en ligne sur l’App Store.',
+        'Vik Studios a été fondé par Maximilien et Adrien, deux amis étudiants à HEC Paris.',
+        'Le nom vient de Vík, une ville de la côte sud de l’Islande. Nous concevons, développons et publions chaque app nous-mêmes.',
       ],
     },
     principles: {
       label: 'Notre façon de faire',
-      title: 'Quatre choses auxquelles nous tenons.',
+      title: 'Notre façon de travailler',
       items: [
         {
           title: 'Petit, par choix',
@@ -140,7 +134,7 @@ const fr: Content = {
     },
     timeline: {
       label: 'Jusqu’ici',
-      title: 'Une année, trois apps.',
+      title: 'Chronologie',
       items: [
         { date: 'Avril 2026', text: 'Sophia arrive sur l’App Store.' },
         { date: 'Septembre 2026', text: 'Lancement de Micabo.' },
@@ -150,15 +144,15 @@ const fr: Content = {
     },
     founders: {
       label: 'Les fondateurs',
-      title: 'L’équipe.',
+      title: 'Les fondateurs',
       role: 'Co-fondateur',
     },
   },
   work: {
     label: 'Travailler avec nous',
-    title: 'Construisons quelque chose ensemble.',
+    title: 'Travailler avec nous',
     intro:
-      'Nous sommes une petite équipe, alors nous faisons simple : dites-nous qui vous êtes et ce que vous avez en tête. Nous lisons tout.',
+      'Pour les partenariats, la presse et le recrutement, écrivez-nous directement.',
     lanes: [
       {
         title: 'Partenariats',
@@ -175,7 +169,7 @@ const fr: Content = {
     ],
     contact: {
       title: 'Écrivez-nous',
-      text: 'Une seule adresse pour tout. C’est Maximilien qui répond.',
+      text: 'Une seule adresse pour toutes les demandes.',
       copy: 'Copier l’adresse',
       copied: 'Copié',
     },

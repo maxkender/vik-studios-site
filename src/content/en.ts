@@ -47,29 +47,23 @@ const en = {
         { value: '$1,000,000', label: 'ARR', note: 'annual recurring revenue, all apps combined' },
       ],
     },
-    marquee: ['We build the apps you love', 'Designed in Paris', 'Used in 40+ countries', 'Bootstrapped and profitable'],
+    marquee: ['Sophia', 'Micabo', 'UnSwipe', '40+ countries', '26 languages'],
     apps: {
       label: 'Our apps',
-      title: 'Three apps, made in-house.',
+      title: 'Our apps',
       cta: 'See all apps',
     },
-    who: {
-      label: 'Who we are',
-      title: 'Two best friends who fell in love with a town called Vík.',
-      text: 'We are Maximilien and Adrien, two best friends and HEC Paris students. We fell in love with Vík, a small town on the south coast of Iceland, and gave its name to the studio where we build apps together.',
-      cta: 'Our story',
-    },
     cta: {
-      title: 'Have something in mind?',
-      text: 'Partnerships, press, or people who want to build with us.',
+      title: 'Get in touch',
+      text: 'Partnerships, press and hiring.',
       button: 'Work with us',
     },
   },
   apps: {
     label: 'Our apps',
-    title: 'Apps people come back to.',
+    title: 'Our apps',
     intro:
-      'Every Vik app starts from a simple, everyday need, and is designed, built and grown by the same small team.',
+      'Three apps, each designed, built and run in-house.',
     download: 'Download on the',
     store: 'App Store',
     getPlay: 'Get it on',
@@ -103,20 +97,20 @@ const en = {
   },
   about: {
     label: 'Who we are',
-    title: 'Two best friends, one town in Iceland.',
+    title: 'Maximilien and Adrien',
     intro:
       'Vik Studios is a small app studio from Paris. We design, build and grow mobile apps in up to 26 languages, for people in 40+ countries. Bootstrapped, profitable, and just getting started.',
     photoCaption: 'Vík, Iceland',
     story: {
       title: 'Why “Vik”?',
       text: [
-        'We are Maximilien and Adrien: two best friends, and two students at HEC Paris. On a trip to Iceland we fell in love with Vík, a small town between black sand beaches and the open sea.',
-        'When we started building apps together, the name was obvious. We still work the way we travelled: the two of us, doing everything ourselves, from the first sketch to the App Store release.',
+        'Vik Studios was founded by Maximilien and Adrien, two friends studying at HEC Paris.',
+        'The name comes from Vík, a town on the south coast of Iceland. We design, build and publish every app ourselves.',
       ],
     },
     principles: {
       label: 'How we work',
-      title: 'Four things we hold on to.',
+      title: 'How we work',
       items: [
         {
           title: 'Small on purpose',
@@ -138,7 +132,7 @@ const en = {
     },
     timeline: {
       label: 'So far',
-      title: 'One year, three apps.',
+      title: 'Timeline',
       items: [
         { date: 'April 2026', text: 'Sophia launches on the App Store.' },
         { date: 'September 2026', text: 'Micabo launches.' },
@@ -148,15 +142,15 @@ const en = {
     },
     founders: {
       label: 'The founders',
-      title: 'Meet the team.',
+      title: 'The founders',
       role: 'Co-founder',
     },
   },
   work: {
     label: 'Work with us',
-    title: 'Let’s build something together.',
+    title: 'Work with us',
     intro:
-      'We are a small team, so we keep it simple: tell us who you are and what you have in mind. We read everything.',
+      'For partnerships, press and hiring, write to us directly.',
     lanes: [
       {
         title: 'Partnerships',
@@ -173,7 +167,7 @@ const en = {
     ],
     contact: {
       title: 'Write to us',
-      text: 'One address for everything. Maximilien answers.',
+      text: 'One address for all enquiries.',
       copy: 'Copy address',
       copied: 'Copied',
     },

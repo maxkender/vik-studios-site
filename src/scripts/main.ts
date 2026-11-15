@@ -19,7 +19,6 @@ const $$ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = doc
 const root = document.documentElement;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-const DECK = '(min-width: 901px) and (min-height: 620px)';
 
 /* Smooth scroll ----------------------------------------------------------- */
 let lenis: Lenis | null = null;
@@ -206,48 +205,16 @@ function initMarquee() {
   });
 }
 
-/* App deck ---------------------------------------------------------------- */
+/* App deck: cards rise in, the icon swings into place ---------------------- */
 function initDeck() {
   const slabs = $$('[data-slab]');
   if (!slabs.length || reduce) return;
-
-  slabs.forEach((slab) => {
-    const icon = $('[data-slab-icon]', slab)!;
-    const name = $('[data-slab-name]', slab)!;
-    const copy = $$('.slab__copy > *', slab).filter((el) => el !== name);
-
-    // The icon swings in as the card arrives…
-    gsap.from(icon, {
-      rotateY: -70,
-      rotateZ: -14,
-      scale: 0.55,
-      xPercent: 30,
-      ease: 'none',
-      scrollTrigger: { trigger: slab, start: 'top 95%', end: 'top 15%', scrub: 0.6 },
-    });
-    // …and the name is set letter by letter.
-    const split = SplitText.create(name, { type: 'chars', mask: 'chars' });
-    const tl = gsap.timeline({ scrollTrigger: { trigger: slab, start: 'top 62%', once: true } });
-    tl.from(split.chars, { yPercent: 110, duration: 0.9, stagger: 0.04, ease: 'expo.out' }).from(
-      copy,
-      { y: 30, opacity: 0, duration: 0.9, stagger: 0.08, ease: 'expo.out' },
-      0.15,
-    );
-  });
-
-  // Desktop: each card sinks back and dims while the next one slides over it.
-  gsap.matchMedia().add(DECK, () => {
-    slabs.forEach((slab, i) => {
-      const next = slabs[i + 1];
-      if (!next) return;
-      gsap.to($('[data-slab-card]', slab), {
-        scale: 0.9,
-        '--dim': 0.7,
-        ease: 'none',
-        scrollTrigger: { trigger: next, start: 'top bottom', end: 'top top', scrub: true },
-      });
-    });
-  });
+  const tl = gsap.timeline({ scrollTrigger: { trigger: '[data-deck]', start: 'top 80%', once: true } });
+  tl.from(slabs, { y: 70, opacity: 0, duration: 1.1, stagger: 0.12, ease: 'expo.out' }).from(
+    $$('[data-slab-icon]'),
+    { rotateY: -70, rotateZ: -14, scale: 0.5, duration: 1.3, stagger: 0.12, ease: 'expo.out' },
+    0.1,
+  );
 }
 
 /* Sections ---------------------------------------------------------------- */
