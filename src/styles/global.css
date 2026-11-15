@@ -1345,48 +1345,102 @@ button {
   pointer-events: none;
 }
 
-/* The two big figures, digits rolling into place */
+/* The two big figures: one glass panel each, digits rolling into place */
 .figures {
   padding-block: clamp(64px, 9vw, 130px) clamp(24px, 4vw, 56px);
+}
+.figures__grid {
+  display: grid;
+  gap: clamp(12px, 1.6vw, 24px);
+  margin-top: clamp(20px, 2.6vw, 36px);
 }
 .figure {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: end;
-  gap: 8px 32px;
-  padding-block: clamp(16px, 2.4vw, 34px);
+  gap: clamp(10px, 2vw, 28px);
+  padding: clamp(22px, 3.4vw, 52px) clamp(22px, 4vw, 64px) clamp(18px, 3vw, 44px);
+  border-radius: clamp(24px, 3vw, 44px);
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(60% 120% at 100% 0%, color-mix(in srgb, var(--c) 26%, transparent), transparent 70%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.015));
+  overflow: hidden;
 }
-.figure:first-of-type {
-  margin-top: clamp(18px, 2.6vw, 36px);
-}
-.figure__rule {
+.figure::before {
+  /* a thin line of the figure's colour along the top edge */
+  content: '';
   position: absolute;
-  inset: 0 0 auto 0;
+  inset: 0 12% auto 12%;
   height: 1px;
-  background: linear-gradient(90deg, var(--c), var(--line) 30%);
-  transform-origin: 0 50%;
+  background: linear-gradient(90deg, transparent, var(--c), transparent);
+}
+.figure__label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+.figure__label strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(1.2rem, 2.2vw, 2rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+.figure__label strong::before {
+  content: '';
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 22%;
+  background: var(--c);
+  transform: rotate(45deg);
+  box-shadow: 0 0 18px var(--c);
+}
+.figure__label span {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 .figure__value {
-  font-size: clamp(3rem, 13.2vw, 13.2rem);
+  /* sized so "$1,000,000" always fits the panel */
+  font-size: clamp(2.6rem, 13.4vw, 13rem);
   font-weight: 800;
   line-height: 1;
-  letter-spacing: -0.06em;
   white-space: nowrap;
 }
 .odo {
   display: inline-flex;
   align-items: flex-end;
   line-height: 1;
+  letter-spacing: 0;
 }
 .odo__col {
+  position: relative;
   display: inline-block;
   height: 1em;
-  overflow: hidden;
+  /* tighten the digits without ever cutting them */
+  margin-inline: -0.022em;
+  /* clip above and below only: rolling digits may be wider than the final one */
+  clip-path: inset(-0.04em -1em);
+}
+.odo__sizer {
+  display: block;
+  height: 1em;
+  line-height: 1;
+  visibility: hidden;
 }
 .odo__strip {
+  position: absolute;
+  top: 0;
+  left: 50%;
   display: block;
-  transform: translateY(calc(var(--d) * -1em));
+  translate: -50% 0;
+  transform: translateY(calc(var(--d) * -5%));
   will-change: transform;
 }
 .odo__strip i {
@@ -1394,44 +1448,16 @@ button {
   height: 1em;
   line-height: 1;
   font-style: normal;
-  font-variant-numeric: tabular-nums;
+  text-align: center;
 }
 .odo__sep {
   display: inline-block;
   line-height: 1;
+  margin-inline: -0.02em;
 }
 .odo__sep--symbol {
+  margin-right: 0.02em;
   color: var(--c);
-}
-.figure__label {
-  display: grid;
-  justify-items: end;
-  padding-bottom: clamp(2px, 1.2vw, 20px);
-  text-align: right;
-}
-.figure__label strong {
-  font-size: clamp(1.3rem, 2.8vw, 2.6rem);
-  font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -0.035em;
-  color: var(--c);
-}
-.figure__label span {
-  max-width: 16rem;
-  font-family: var(--mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-@media (max-width: 900px) {
-  .figure {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .figure__label {
-    justify-items: start;
-    text-align: left;
-  }
 }
 
 /* Marquee */

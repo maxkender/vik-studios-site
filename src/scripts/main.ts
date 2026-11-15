@@ -154,13 +154,12 @@ function initFigures() {
 
   figures.forEach((figure) => {
     const strips = $$('.odo__strip', figure);
-    const rule = $('.figure__rule', figure);
     const label = $('.figure__label', figure);
     // Start every column on its first "0"; the strip holds 0-9 twice, so each digit travels at least one full turn.
     // Positions are percentages of the strip (20 cells), so they survive a resize.
     gsap.set(strips, { y: 0, yPercent: 0 });
-    const tl = gsap.timeline({ scrollTrigger: { trigger: figure, start: 'top 82%', once: true } });
-    if (rule) tl.from(rule, { scaleX: 0, duration: 1.2, ease: 'expo.out' }, 0);
+    const tl = gsap.timeline({ scrollTrigger: { trigger: figure, start: 'top 85%', once: true } });
+    tl.from(figure, { y: 60, opacity: 0, scale: 0.96, duration: 1.1, ease: 'expo.out' }, 0);
     tl.to(
       strips,
       {
@@ -172,7 +171,7 @@ function initFigures() {
       0,
     );
     tl.from($$('.odo__sep', figure), { opacity: 0, y: '0.3em', duration: 0.8, stagger: 0.08, ease: 'expo.out' }, 0.5);
-    if (label) tl.from(label, { opacity: 0, x: 24, duration: 1, ease: 'expo.out' }, 0.9);
+    if (label) tl.from(label.children, { opacity: 0, y: 14, duration: 0.9, stagger: 0.1, ease: 'expo.out' }, 0.3);
   });
 }
 

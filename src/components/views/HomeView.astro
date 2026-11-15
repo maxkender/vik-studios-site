@@ -59,16 +59,17 @@ const words = h.who.title.split(/\s+/);
   <section class="figures" id="numbers">
     <div class="wrap">
       <p class="label" data-reveal>{h.figures.label}</p>
-      {h.figures.items.map((f, i) => (
-        <div class="figure" data-figure style={`--c: var(--${i === 0 ? 'cyan' : 'amber'})`}>
-          <i class="figure__rule" aria-hidden="true" />
-          <p class="figure__value"><Odometer value={f.value} /></p>
-          <p class="figure__label">
-            <strong>{f.label}</strong>
-            <span>{f.note}</span>
-          </p>
-        </div>
-      ))}
+      <div class="figures__grid">
+        {h.figures.items.map((f, i) => (
+          <div class="figure" data-figure style={`--c: var(--${i === 0 ? 'cyan' : 'amber'})`}>
+            <p class="figure__label">
+              <strong>{f.label}</strong>
+              <span>{f.note}</span>
+            </p>
+            <p class="figure__value"><Odometer value={f.value} /></p>
+          </div>
+        ))}
+      </div>
     </div>
   </section>
 
