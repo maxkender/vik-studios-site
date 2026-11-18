@@ -168,7 +168,7 @@ const fr: Content = {
     ],
     contact: {
       title: 'Écrivez-nous',
-      text: 'Une seule adresse pour toutes les demandes.',
+      text: 'Écrivez à l’un de nous deux.',
       copy: 'Copier l’adresse',
       copied: 'Copié',
     },

@@ -51,7 +51,7 @@ const year = new Date().getFullYear();
         </ul>
         <ul>
           <li><a href={site.appStoreDeveloper[locale]} target="_blank" rel="noopener">{c.footer.developer}</a></li>
-          <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+          {site.emails.map((email) => <li><a href={`mailto:${email}`}>{email}</a></li>)}
         </ul>
       </div>
     </div>

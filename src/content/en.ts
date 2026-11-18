@@ -166,7 +166,7 @@ const en = {
     ],
     contact: {
       title: 'Write to us',
-      text: 'One address for all enquiries.',
+      text: 'Write to either of us.',
       copy: 'Copy address',
       copied: 'Copied',
     },

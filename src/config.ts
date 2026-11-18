@@ -5,7 +5,10 @@ export const site = {
   name: 'Vik Studios',
   legalName: 'Vik Studios SAS',
   url: 'https://vikstudios.com',
+  /** Main contact address (also used on the privacy pages). */
   email: 'maximilien@vikstudios.com',
+  /** Every address shown in the footer and on "Work with us". */
+  emails: ['maximilien@vikstudios.com', 'adrien@vikstudios.com'],
   appStoreDeveloper: {
     en: 'https://apps.apple.com/us/developer/vik-studios-sas/id1896332407',
     fr: 'https://apps.apple.com/fr/developer/vik-studios-sas/id1896332407',
