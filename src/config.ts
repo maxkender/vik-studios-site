@@ -7,6 +7,8 @@ export const site = {
   url: 'https://vikstudios.com',
   /** Main contact address (also used on the privacy pages). */
   email: 'maximilien@vikstudios.com',
+  /** Address shown on the apps' support pages. */
+  supportEmail: 'support@vikstudios.com',
   /** Every address shown in the footer and on "Work with us". */
   emails: ['maximilien@vikstudios.com', 'adrien@vikstudios.com'],
   appStoreDeveloper: {

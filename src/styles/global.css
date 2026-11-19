@@ -2002,3 +2002,14 @@ button {
   background: var(--navy);
   color: var(--white);
 }
+.support {
+  margin-top: clamp(24px, 3vw, 40px);
+}
+.support .btn {
+  margin-block: 8px;
+  color: var(--btn-fg);
+}
+.support p a:not(.btn) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
