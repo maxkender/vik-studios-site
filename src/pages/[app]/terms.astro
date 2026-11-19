@@ -1,0 +1,14 @@
+---
+/** Terms of use, for the apps that have them in src/data/privacy.json (e.g. /atala/terms). */
+import LegalDoc from '../../components/LegalDoc.astro';
+import policies from '../../data/privacy.json';
+
+export function getStaticPaths() {
+  return Object.entries(policies)
+    .filter(([, p]) => 'terms' in p)
+    .map(([app]) => ({ params: { app } }));
+}
+const { app } = Astro.params;
+---
+
+<LegalDoc app={app!} kind="terms" />

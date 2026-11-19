@@ -1,0 +1,74 @@
+---
+/**
+ * One legal document of an app (privacy policy or terms of use).
+ * The texts live in src/data/privacy.json.
+ */
+import Base from '../layouts/Base.astro';
+import policies from '../data/privacy.json';
+import { site } from '../config';
+
+type Block = { t: string; text: string };
+type Doc = { heading: string; languages: Record<string, Block[]> };
+interface Props {
+  app: string;
+  kind: 'privacy' | 'terms';
+}
+const { app, kind } = Astro.props;
+const entry = (policies as Record<string, Doc & { name: string; terms?: Doc }>)[app];
+const doc: Doc = kind === 'terms' ? entry.terms! : entry;
+const languages = Object.keys(doc.languages);
+const first = languages.includes('fr') ? 'fr' : languages[0];
+const names = new Intl.DisplayNames(['en'], { type: 'language' });
+const tabs = entry.terms
+  ? [
+      { href: `/${app}`, label: entry.heading, on: kind === 'privacy' },
+      { href: `/${app}/terms`, label: entry.terms.heading, on: kind === 'terms' },
+    ]
+  : [];
+---
+
+<Base locale="en" title={`${entry.name} — ${doc.heading} — Vik Studios`} description={`${doc.heading} — ${entry.name}, Vik Studios.`}>
+  <article class="legal wrap">
+    <p class="label">{doc.heading}</p>
+    <h1 class="pagehead__title">{entry.name}</h1>
+    {tabs.length > 0 && (
+      <nav class="legal__tabs" aria-label={entry.name}>
+        {tabs.map((t) => <a href={t.href} aria-current={t.on ? 'page' : undefined}>{t.label}</a>)}
+      </nav>
+    )}
+    <p class="legal__meta">
+      <a href={`mailto:${site.email}`}>{site.email}</a>
+      {languages.length > 1 && (
+        <label>
+          <span class="sr-only">Language</span>
+          <select data-legal-lang>
+            {languages.map((l) => <option value={l} selected={l === first}>{names.of(l)} ({l.toUpperCase()})</option>)}
+          </select>
+        </label>
+      )}
+    </p>
+
+    {languages.map((l) => (
+      <div class="legal__body" lang={l} data-legal={l} hidden={l !== first}>
+        {doc.languages[l].map((b) =>
+          b.t === 'h' ? <h2>{b.text}</h2> : b.t === 'li' ? <p class="legal__item">{b.text}</p> : <p>{b.text}</p>,
+        )}
+      </div>
+    ))}
+  </article>
+
+  <script>
+    const select = document.querySelector<HTMLSelectElement>('[data-legal-lang]');
+    const show = (lang: string) =>
+      document.querySelectorAll<HTMLElement>('[data-legal]').forEach((el) => (el.hidden = el.dataset.legal !== lang));
+    if (select) {
+      // ?lang=en opens a given language directly
+      const wanted = new URLSearchParams(location.search).get('lang');
+      if (wanted && [...select.options].some((o) => o.value === wanted)) {
+        select.value = wanted;
+        show(wanted);
+      }
+      select.addEventListener('change', () => show(select.value));
+    }
+  </script>
+</Base>
