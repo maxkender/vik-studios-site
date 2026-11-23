@@ -1,4 +1,255 @@
 {
+ "privacy": {
+  "name": "Vik Studios",
+  "heading": "Privacy Policy",
+  "default": "en",
+  "languages": {
+   "en": [
+    {
+     "t": "h",
+     "text": "1. Who we are"
+    },
+    {
+     "t": "p",
+     "text": "This Privacy Policy explains how Vik Studios SAS (\"Vik Studios\", \"we\", \"us\"), a company based in Paris, France, collects and uses personal data when you visit vikstudios.com, write to us, exchange messages with us on WhatsApp, or apply to work or collaborate with us. Vik Studios is the data controller. Each of our mobile apps (Sophia, Micabo, UnSwipe, Artura, Atala) has its own privacy policy, linked at the bottom of this website."
+    },
+    {
+     "t": "h",
+     "text": "2. Data we collect"
+    },
+    {
+     "t": "li",
+     "text": "When you write to us by email: your email address, your name and the content of your message"
+    },
+    {
+     "t": "li",
+     "text": "When you message us on WhatsApp: your phone number, your WhatsApp profile name, the content of the messages you send us (text and any files you choose to share) and the date and time of each message"
+    },
+    {
+     "t": "li",
+     "text": "When you apply for a position or a collaboration: the information you give us, such as your name, contact details, links to your work or social profiles, your CV and your answers to our questions"
+    },
+    {
+     "t": "li",
+     "text": "When you browse this website: technical data needed to serve the pages (IP address, browser type, date of the request). This website uses no advertising cookies and no third-party trackers."
+    },
+    {
+     "t": "h",
+     "text": "3. WhatsApp messaging"
+    },
+    {
+     "t": "p",
+     "text": "We use the WhatsApp Business Platform, provided by Meta, to communicate with people who contact us or who have agreed to be contacted on WhatsApp. We use these conversations only to answer you, to follow up on your request or application, and to send you the information you asked for. We do not send advertising to people who have not agreed to it, and we never sell or share your phone number for marketing. You can stop receiving messages at any time by replying STOP, and you can ask us to delete your conversation by writing to maximilien@vikstudios.com. Messages pass through Meta's systems under Meta's own terms and privacy policy."
+    },
+    {
+     "t": "h",
+     "text": "4. Applications"
+    },
+    {
+     "t": "p",
+     "text": "The data you send us when you apply is used only to assess your application and to contact you about it. It is read only by the people at Vik Studios involved in the selection. If you are not selected, we delete your application within 24 months of our last contact, unless you ask us to delete it sooner."
+    },
+    {
+     "t": "h",
+     "text": "5. Why we use your data"
+    },
+    {
+     "t": "p",
+     "text": "We use your data to answer your requests and manage our relationship with you (our legitimate interest in running our business), to take steps at your request before a possible contract (applications and collaborations), and, where required, on the basis of your consent, which you can withdraw at any time."
+    },
+    {
+     "t": "h",
+     "text": "6. Sharing"
+    },
+    {
+     "t": "p",
+     "text": "We do not sell or rent your personal data. It is shared only with the service providers we need to operate (Meta for WhatsApp, our hosting, email and database providers), to the strict extent necessary, or where the law requires it. Some of these providers may process data outside the European Union; in that case the transfer is covered by appropriate safeguards such as the European Commission's Standard Contractual Clauses."
+    },
+    {
+     "t": "h",
+     "text": "7. Retention"
+    },
+    {
+     "t": "p",
+     "text": "We keep messages and emails for as long as needed to handle your request, and for no more than three years after our last contact. Applications are kept as described in section 4. Technical logs are kept for a short period for security purposes."
+    },
+    {
+     "t": "h",
+     "text": "8. Your rights"
+    },
+    {
+     "t": "p",
+     "text": "Under the General Data Protection Regulation, you have the right to access, rectify, erase, restrict, object to and port your data, and to withdraw your consent. To exercise these rights, write to maximilien@vikstudios.com. You also have the right to lodge a complaint with your data protection authority (in France, the CNIL)."
+    },
+    {
+     "t": "h",
+     "text": "9. Deleting your data"
+    },
+    {
+     "t": "p",
+     "text": "You can ask us at any time to delete the data we hold about you, including your WhatsApp conversation and your application. Send an email to maximilien@vikstudios.com with the subject line \"Data deletion request\", stating the phone number or email address concerned. We process requests within 30 days at the latest."
+    },
+    {
+     "t": "h",
+     "text": "10. Security"
+    },
+    {
+     "t": "p",
+     "text": "We apply appropriate technical and organisational measures (encryption in transit, access controls, limited access within the team) to protect your data against unauthorised access, alteration or destruction."
+    },
+    {
+     "t": "h",
+     "text": "11. Children"
+    },
+    {
+     "t": "p",
+     "text": "Our website and our messaging are not intended for children under 13, and we do not knowingly collect their data."
+    },
+    {
+     "t": "h",
+     "text": "12. Changes"
+    },
+    {
+     "t": "p",
+     "text": "This policy may be updated. The date below shows the latest version."
+    },
+    {
+     "t": "h",
+     "text": "13. Contact"
+    },
+    {
+     "t": "p",
+     "text": "Vik Studios SAS, Paris, France. For any question about this policy: maximilien@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "Last updated: November 2026"
+    }
+   ],
+   "fr": [
+    {
+     "t": "h",
+     "text": "1. Qui sommes-nous"
+    },
+    {
+     "t": "p",
+     "text": "La présente Politique de confidentialité explique comment Vik Studios SAS (« Vik Studios », « nous »), société établie à Paris, France, collecte et utilise des données personnelles lorsque vous consultez vikstudios.com, nous écrivez, échangez avec nous sur WhatsApp ou candidatez pour travailler ou collaborer avec nous. Vik Studios est responsable du traitement. Chacune de nos applications mobiles (Sophia, Micabo, UnSwipe, Artura, Atala) dispose de sa propre politique de confidentialité, accessible en bas de ce site."
+    },
+    {
+     "t": "h",
+     "text": "2. Données collectées"
+    },
+    {
+     "t": "li",
+     "text": "Lorsque vous nous écrivez par e-mail : votre adresse e-mail, votre nom et le contenu de votre message"
+    },
+    {
+     "t": "li",
+     "text": "Lorsque vous nous écrivez sur WhatsApp : votre numéro de téléphone, votre nom de profil WhatsApp, le contenu des messages que vous nous envoyez (texte et fichiers que vous choisissez de partager) ainsi que la date et l'heure de chaque message"
+    },
+    {
+     "t": "li",
+     "text": "Lorsque vous candidatez à un poste ou à une collaboration : les informations que vous nous transmettez, telles que votre nom, vos coordonnées, des liens vers vos réalisations ou vos profils sociaux, votre CV et vos réponses à nos questions"
+    },
+    {
+     "t": "li",
+     "text": "Lorsque vous naviguez sur ce site : les données techniques nécessaires à l'affichage des pages (adresse IP, type de navigateur, date de la requête). Ce site n'utilise aucun cookie publicitaire ni traceur tiers."
+    },
+    {
+     "t": "h",
+     "text": "3. Messagerie WhatsApp"
+    },
+    {
+     "t": "p",
+     "text": "Nous utilisons la plateforme WhatsApp Business, fournie par Meta, pour échanger avec les personnes qui nous contactent ou qui ont accepté d'être contactées sur WhatsApp. Ces conversations servent uniquement à vous répondre, à assurer le suivi de votre demande ou de votre candidature et à vous envoyer les informations que vous avez demandées. Nous n'envoyons pas de publicité aux personnes qui n'y ont pas consenti, et nous ne vendons ni ne partageons jamais votre numéro à des fins commerciales. Vous pouvez cesser de recevoir des messages à tout moment en répondant STOP, et demander la suppression de votre conversation en écrivant à maximilien@vikstudios.com. Les messages transitent par les systèmes de Meta, selon les conditions et la politique de confidentialité de Meta."
+    },
+    {
+     "t": "h",
+     "text": "4. Candidatures"
+    },
+    {
+     "t": "p",
+     "text": "Les données que vous nous transmettez en candidatant servent uniquement à étudier votre candidature et à vous recontacter à son sujet. Elles ne sont consultées que par les personnes de Vik Studios qui participent à la sélection. Si vous n'êtes pas retenu, nous supprimons votre candidature dans les 24 mois suivant notre dernier contact, sauf si vous demandez sa suppression plus tôt."
+    },
+    {
+     "t": "h",
+     "text": "5. Pourquoi nous utilisons vos données"
+    },
+    {
+     "t": "p",
+     "text": "Nous utilisons vos données pour répondre à vos demandes et gérer notre relation avec vous (notre intérêt légitime à exercer notre activité), pour prendre, à votre demande, des mesures préalables à un éventuel contrat (candidatures et collaborations) et, lorsque c'est requis, sur la base de votre consentement, que vous pouvez retirer à tout moment."
+    },
+    {
+     "t": "h",
+     "text": "6. Partage"
+    },
+    {
+     "t": "p",
+     "text": "Nous ne vendons ni ne louons vos données personnelles. Elles ne sont partagées qu'avec les prestataires nécessaires à notre activité (Meta pour WhatsApp, nos prestataires d'hébergement, de messagerie et de base de données), dans la stricte mesure nécessaire, ou lorsque la loi l'exige. Certains de ces prestataires peuvent traiter des données hors de l'Union européenne ; le transfert est alors encadré par des garanties appropriées, telles que les clauses contractuelles types de la Commission européenne."
+    },
+    {
+     "t": "h",
+     "text": "7. Durée de conservation"
+    },
+    {
+     "t": "p",
+     "text": "Nous conservons les messages et les e-mails le temps nécessaire au traitement de votre demande, et au plus trois ans après notre dernier contact. Les candidatures sont conservées comme indiqué à la section 4. Les journaux techniques sont conservés brièvement, à des fins de sécurité."
+    },
+    {
+     "t": "h",
+     "text": "8. Vos droits"
+    },
+    {
+     "t": "p",
+     "text": "Conformément au Règlement général sur la protection des données, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité, ainsi que du droit de retirer votre consentement. Pour exercer ces droits, écrivez à maximilien@vikstudios.com. Vous pouvez également introduire une réclamation auprès de la CNIL."
+    },
+    {
+     "t": "h",
+     "text": "9. Suppression de vos données"
+    },
+    {
+     "t": "p",
+     "text": "Vous pouvez à tout moment nous demander de supprimer les données que nous détenons à votre sujet, y compris votre conversation WhatsApp et votre candidature. Envoyez un e-mail à maximilien@vikstudios.com avec pour objet « Suppression de données », en précisant le numéro de téléphone ou l'adresse e-mail concernés. Nous traitons les demandes sous 30 jours au plus tard."
+    },
+    {
+     "t": "h",
+     "text": "10. Sécurité"
+    },
+    {
+     "t": "p",
+     "text": "Nous mettons en œuvre des mesures techniques et organisationnelles appropriées (chiffrement en transit, contrôle des accès, accès limité au sein de l'équipe) pour protéger vos données contre tout accès, altération ou destruction non autorisés."
+    },
+    {
+     "t": "h",
+     "text": "11. Enfants"
+    },
+    {
+     "t": "p",
+     "text": "Notre site et notre messagerie ne s'adressent pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment leurs données."
+    },
+    {
+     "t": "h",
+     "text": "12. Modifications"
+    },
+    {
+     "t": "p",
+     "text": "Cette politique peut être mise à jour. La date ci-dessous indique la dernière version."
+    },
+    {
+     "t": "h",
+     "text": "13. Contact"
+    },
+    {
+     "t": "p",
+     "text": "Vik Studios SAS, Paris, France. Pour toute question relative à cette politique : maximilien@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "Dernière mise à jour : novembre 2026"
+    }
+   ]
+  }
+ },
  "sophia": {
   "name": "Sophia",
   "heading": "Politique de confidentialité",
