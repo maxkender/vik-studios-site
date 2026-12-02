@@ -27,7 +27,7 @@
     },
     {
      "t": "li",
-     "text": "When you apply for a position or a collaboration: the information you give us, such as your name, your age, your gender, your contact details, links to your work or social profiles, your CV and your answers to our questions"
+     "text": "When you apply for a position or a collaboration: the information you give us, such as your name, contact details, links to your work or social profiles, your CV and your answers to our questions"
     },
     {
      "t": "li",
@@ -149,7 +149,7 @@
     },
     {
      "t": "li",
-     "text": "Lorsque vous candidatez à un poste ou à une collaboration : les informations que vous nous transmettez, telles que votre nom, votre âge, votre genre, vos coordonnées, des liens vers vos réalisations ou vos profils sociaux, votre CV et vos réponses à nos questions"
+     "text": "Lorsque vous candidatez à un poste ou à une collaboration : les informations que vous nous transmettez, telles que votre nom, vos coordonnées, des liens vers vos réalisations ou vos profils sociaux, votre CV et vos réponses à nos questions"
     },
     {
      "t": "li",
@@ -2725,11 +2725,15 @@
     },
     {
      "t": "li",
-     "text": "The name you choose to give in the Application, if any"
+     "text": "The first name you choose to give in the Application, if any"
     },
     {
      "t": "li",
-     "text": "The answers you give when setting up the Application (for example your level, your weekly goal and the language you learn) and your in-app settings (theme, app icon, reminders)"
+     "text": "Your age range and your gender, asked when you set up the Application so that the words chosen suit you. You can answer \"Prefer not to say\" for gender."
+    },
+    {
+     "t": "li",
+     "text": "Your other answers when setting up the Application (for example your level, your weekly goal and the language you learn) and your in-app settings (theme, app icon, reminders)"
     },
     {
      "t": "li",
@@ -2793,7 +2797,7 @@
     },
     {
      "t": "p",
-     "text": "Bovary contains no advertising and no third-party analytics or tracking tools. We do not track you across other companies' apps or websites. Apple may provide us with anonymous and aggregated statistics (Apple App Analytics), which do not allow us to identify you. You can disable analytics sharing in your device settings: Settings > Privacy & Security > Analytics & Improvements."
+     "text": "Bovary contains no advertising and no third-party analytics or tracking tools. We do not track you across other companies' apps or websites, and your age range and gender are never used for advertising. Apple may provide us with anonymous and aggregated statistics (Apple App Analytics), which do not allow us to identify you. You can disable analytics sharing in your device settings: Settings > Privacy & Security > Analytics & Improvements."
     },
     {
      "t": "h",
