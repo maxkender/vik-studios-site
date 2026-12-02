@@ -14,7 +14,7 @@ interface Props {
   kind: 'privacy' | 'terms';
 }
 const { app, kind } = Astro.props;
-const entry = (policies as Record<string, Doc & { name: string; terms?: Doc; support?: boolean; default?: string }>)[app];
+const entry = (policies as Record<string, Doc & { name: string; terms?: Doc; support?: { deletePath: string }; default?: string }>)[app];
 const doc: Doc = kind === 'terms' ? entry.terms! : entry;
 const languages = Object.keys(doc.languages);
 // The language shown first: the entry's own choice, else French when there is one.

@@ -2698,6 +2698,322 @@
     ]
    }
   },
-  "support": true
+  "support": {
+   "deletePath": "Profile > Delete everything"
+  }
+ },
+ "bovary": {
+  "name": "Bovary",
+  "heading": "Privacy Policy",
+  "languages": {
+   "en": [
+    {
+     "t": "h",
+     "text": "1. Introduction"
+    },
+    {
+     "t": "p",
+     "text": "This Privacy Policy describes how Bovary (hereinafter \"we\", \"our\", \"the Application\" or \"the Service\") collects, uses and protects your personal information. Bovary is a vocabulary application published by Vik Studios SAS (Paris, France), available on Apple's App Store."
+    },
+    {
+     "t": "h",
+     "text": "2. Data collected"
+    },
+    {
+     "t": "p",
+     "text": "Bovary is designed according to a data minimization principle. You can use the Application without creating an account. We collect:"
+    },
+    {
+     "t": "li",
+     "text": "The name you choose to give in the Application, if any"
+    },
+    {
+     "t": "li",
+     "text": "The answers you give when setting up the Application (for example your level, your weekly goal and the language you learn) and your in-app settings (theme, app icon, reminders)"
+    },
+    {
+     "t": "li",
+     "text": "Your learning activity: favorite words, collections, the words you add yourself, your history, your practice results and the days you were active"
+    },
+    {
+     "t": "li",
+     "text": "Account information, only if you choose to sign in with Apple or Google: your email address and a unique identifier"
+    },
+    {
+     "t": "li",
+     "text": "Your subscription status"
+    },
+    {
+     "t": "li",
+     "text": "Anonymous technical data (device type, system version, language)"
+    },
+    {
+     "t": "h",
+     "text": "3. Use without an account"
+    },
+    {
+     "t": "p",
+     "text": "When you first open Bovary, an anonymous identifier is created so that your progress can be backed up. It is not linked to your name, your email address or any other account. If you later sign in with Apple or Google, your progress is attached to that account so that you can find it on another device."
+    },
+    {
+     "t": "h",
+     "text": "4. Authentication"
+    },
+    {
+     "t": "p",
+     "text": "Bovary offers optional sign-in with Apple and with Google. When you use one of these methods, a unique identifier and your email address are associated with your account. These are used solely to secure your access and to restore your data across your devices."
+    },
+    {
+     "t": "h",
+     "text": "5. Storage and hosting"
+    },
+    {
+     "t": "p",
+     "text": "Your data is stored locally on your device and securely backed up through our backend infrastructure provided by Supabase. All exchanges are encrypted (HTTPS/TLS) and access is restricted by database-level security rules, so that each account can only read its own data."
+    },
+    {
+     "t": "h",
+     "text": "6. Notifications, voice and widget"
+    },
+    {
+     "t": "p",
+     "text": "If you allow notifications, Bovary sends you the reminders you set up; they are scheduled on your device. Words are read aloud by the speech synthesis built into your iPhone: nothing you do is recorded and the Application does not use the microphone. The Home Screen and Lock Screen widgets display words from the Application and do not collect any data."
+    },
+    {
+     "t": "h",
+     "text": "7. Purchases and subscriptions"
+    },
+    {
+     "t": "p",
+     "text": "If you subscribe, the transaction is handled entirely by Apple via the App Store. We never have access to your payment information (card number, billing address). We use RevenueCat to receive and manage the status of your subscription; it receives an anonymous identifier and the details of your purchase (product, dates, country of the store)."
+    },
+    {
+     "t": "h",
+     "text": "8. Analytics and advertising"
+    },
+    {
+     "t": "p",
+     "text": "Bovary contains no advertising and no third-party analytics or tracking tools. We do not track you across other companies' apps or websites. Apple may provide us with anonymous and aggregated statistics (Apple App Analytics), which do not allow us to identify you. You can disable analytics sharing in your device settings: Settings > Privacy & Security > Analytics & Improvements."
+    },
+    {
+     "t": "h",
+     "text": "9. Data sharing"
+    },
+    {
+     "t": "p",
+     "text": "We do not sell or rent your personal data. It is shared only with the technical providers we need to operate the Service (hosting and authentication, subscription management, app distribution), to the strict extent necessary, or where required by law. Some of these providers may process data outside the European Union; in that case the transfer is covered by appropriate safeguards such as the European Commission's Standard Contractual Clauses."
+    },
+    {
+     "t": "h",
+     "text": "10. Legal basis and retention"
+    },
+    {
+     "t": "p",
+     "text": "We process your data to provide the Service you asked for (performance of the contract). Your data is kept for as long as you use the Application. When you delete your account, your data is deleted from our servers."
+    },
+    {
+     "t": "h",
+     "text": "11. Your rights (GDPR)"
+    },
+    {
+     "t": "p",
+     "text": "In accordance with the General Data Protection Regulation, you have the right to access, rectify, erase, restrict, object to and port your data. To exercise these rights, write to us at maximilien@vikstudios.com. You also have the right to lodge a complaint with your data protection authority (in France, the CNIL)."
+    },
+    {
+     "t": "h",
+     "text": "12. Deleting your account and data"
+    },
+    {
+     "t": "p",
+     "text": "You can delete your account and all associated data at any time from the Application, in your profile: Delete account. This removes your profile, your favorites, your collections, your own words, your history and your practice results from our servers. You can also send an email to maximilien@vikstudios.com with the subject line \"Data deletion request\"; your request will be processed within 30 days at the latest."
+    },
+    {
+     "t": "h",
+     "text": "13. Security"
+    },
+    {
+     "t": "p",
+     "text": "We implement appropriate technical and organizational measures (encryption in transit, access controls, secure authentication) to protect your data against unauthorized access, alteration or destruction."
+    },
+    {
+     "t": "h",
+     "text": "14. Children"
+    },
+    {
+     "t": "p",
+     "text": "Bovary is not intended for children under 13. We do not knowingly collect personal data from children under 13. If you believe this to be the case, contact us for immediate deletion."
+    },
+    {
+     "t": "h",
+     "text": "15. Changes"
+    },
+    {
+     "t": "p",
+     "text": "This Privacy Policy may be updated. In the event of a significant change, you will be informed within the Application."
+    },
+    {
+     "t": "h",
+     "text": "16. Contact"
+    },
+    {
+     "t": "p",
+     "text": "For any question regarding this policy: maximilien@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "Last updated: December 2026"
+    }
+   ]
+  },
+  "terms": {
+   "heading": "Terms of Use",
+   "languages": {
+    "en": [
+     {
+      "t": "h",
+      "text": "1. Acceptance of the terms"
+     },
+     {
+      "t": "p",
+      "text": "By downloading, installing or using the Bovary application, you accept these Terms of Use without reservation. If you do not accept them, please do not use the Service."
+     },
+     {
+      "t": "h",
+      "text": "2. Description of the service"
+     },
+     {
+      "t": "p",
+      "text": "Bovary is a vocabulary application for iPhone published by Vik Studios SAS. It presents words with their meaning, pronunciation, origin and examples, and offers practice games, collections, reminders and widgets. The Service is provided \"as is\" and may evolve, be modified or be interrupted at any time."
+     },
+     {
+      "t": "h",
+      "text": "3. Content"
+     },
+     {
+      "t": "p",
+      "text": "The definitions, examples, origins and other content of the Application are provided for learning purposes. We take care in preparing them, but we do not guarantee that they are complete or free of errors, and they do not replace a reference dictionary. Quotations come from works in the public domain."
+     },
+     {
+      "t": "h",
+      "text": "4. Account"
+     },
+     {
+      "t": "p",
+      "text": "Bovary can be used without an account. You can sign in with Apple or Google to keep your progress across devices. You are responsible for the confidentiality of your access and agree not to impersonate anyone."
+     },
+     {
+      "t": "h",
+      "text": "5. Your own words"
+     },
+     {
+      "t": "p",
+      "text": "You can add your own words and collections. You remain responsible for what you add and agree not to add content that is unlawful or that infringes the rights of others."
+     },
+     {
+      "t": "h",
+      "text": "6. Subscriptions and purchases"
+     },
+     {
+      "t": "p",
+      "text": "Some features require a paid subscription. Subscriptions are billed through the App Store (Apple) and renew automatically unless cancelled at least 24 hours before the end of the current period. Payment is charged to your Apple Account at confirmation of purchase. You can manage and cancel your subscription in your Apple Account settings. Prices are shown in the Application before purchase and may vary by country."
+     },
+     {
+      "t": "h",
+      "text": "7. Free trial"
+     },
+     {
+      "t": "p",
+      "text": "If a free trial is offered, it automatically converts into a paid subscription at the end of the trial unless you cancel before it ends."
+     },
+     {
+      "t": "h",
+      "text": "8. Refunds"
+     },
+     {
+      "t": "p",
+      "text": "Purchases are processed by Apple. Refund requests are handled by Apple under its own terms, at reportaproblem.apple.com."
+     },
+     {
+      "t": "h",
+      "text": "9. Intellectual property"
+     },
+     {
+      "t": "p",
+      "text": "All content, texts, visuals, logos, trademarks and software elements of Bovary are protected and remain the exclusive property of Vik Studios, with the exception of public-domain quotations and of the open-source components used under their own licences. Any unauthorized reproduction, extraction, modification or exploitation is prohibited."
+     },
+     {
+      "t": "h",
+      "text": "10. Prohibited behaviour"
+     },
+     {
+      "t": "p",
+      "text": "You may not:"
+     },
+     {
+      "t": "li",
+      "text": "Use the Service for illegal or fraudulent purposes"
+     },
+     {
+      "t": "li",
+      "text": "Attempt to access the systems, servers or accounts of other users without authorization"
+     },
+     {
+      "t": "li",
+      "text": "Decompile, disassemble or reverse engineer the Application"
+     },
+     {
+      "t": "li",
+      "text": "Use robots, scripts or automated tools to extract the content of the Service"
+     },
+     {
+      "t": "h",
+      "text": "11. Limitation of liability"
+     },
+     {
+      "t": "p",
+      "text": "The Service is provided without any guarantee of continuous availability or absence of errors. To the extent permitted by law, Vik Studios cannot be held liable for indirect damages or loss of data resulting from the use of, or the inability to use, the Service. Nothing in these terms limits the rights you have as a consumer under mandatory law."
+     },
+     {
+      "t": "h",
+      "text": "12. Suspension and termination"
+     },
+     {
+      "t": "p",
+      "text": "We reserve the right to suspend or delete an account in the event of a breach of these terms. You may stop using the Service at any time and delete your account from the Application. Deleting your account does not cancel a subscription: cancel it in your Apple Account settings."
+     },
+     {
+      "t": "h",
+      "text": "13. Governing law"
+     },
+     {
+      "t": "p",
+      "text": "These terms are governed by French law. Any dispute falls within the jurisdiction of the French courts, subject to the mandatory provisions applicable to consumers."
+     },
+     {
+      "t": "h",
+      "text": "14. Changes"
+     },
+     {
+      "t": "p",
+      "text": "These terms may be modified at any time. Continued use of the Service after the changes are published constitutes acceptance."
+     },
+     {
+      "t": "h",
+      "text": "15. Contact"
+     },
+     {
+      "t": "p",
+      "text": "For any question regarding these terms: maximilien@vikstudios.com"
+     },
+     {
+      "t": "p",
+      "text": "Last updated: December 2026"
+     }
+    ]
+   }
+  },
+  "support": {
+   "deletePath": "Profile > Delete account"
+  }
  }
 }

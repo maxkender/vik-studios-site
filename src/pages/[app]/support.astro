@@ -12,6 +12,7 @@ export function getStaticPaths() {
 const { app } = Astro.params as { app: keyof typeof policies };
 const entry = policies[app];
 const terms = 'terms' in entry ? entry.terms : null;
+const deletePath = 'support' in entry ? entry.support.deletePath : '';
 ---
 
 <Base locale="en" title={`${entry.name} — Support — Vik Studios`} description={`Help and contact for ${entry.name}, by Vik Studios.`}>
@@ -34,7 +35,7 @@ const terms = 'terms' in entry ? entry.terms : null;
       <p>Subscriptions are billed by Apple. You can manage or cancel yours at any time in Settings &gt; your name &gt; Subscriptions. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
 
       <h2>Deleting your account</h2>
-      <p>You can delete your account and all your data from the app: Profile &gt; Delete everything. You can also ask us by email at {site.supportEmail}, from the address linked to your account.</p>
+      <p>You can delete your account and all your data from the app: {deletePath}. You can also ask us by email at {site.supportEmail}, from the address linked to your account.</p>
     </div>
   </article>
 </Base>
