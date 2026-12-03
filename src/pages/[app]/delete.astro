@@ -1,0 +1,55 @@
+---
+/**
+ * Account and data deletion page of an app (e.g. /bovary/delete), as required by Google Play.
+ * For the apps that have a `support` entry in src/data/privacy.json.
+ */
+import Base from '../../layouts/Base.astro';
+import policies from '../../data/privacy.json';
+import { site } from '../../config';
+
+export function getStaticPaths() {
+  return Object.entries(policies)
+    .filter(([, p]) => 'support' in p)
+    .map(([app]) => ({ params: { app } }));
+}
+const { app } = Astro.params as { app: keyof typeof policies };
+const entry = policies[app];
+const terms = 'terms' in entry ? entry.terms : null;
+const support = 'support' in entry ? entry.support : null;
+const subject = `Delete my ${entry.name} account`;
+---
+
+<Base locale="en" title={`${entry.name} — Delete your account — Vik Studios`} description={`How to delete your ${entry.name} account and the data linked to it.`}>
+  <article class="legal wrap">
+    <p class="label">Account deletion</p>
+    <h1 class="pagehead__title">{entry.name}</h1>
+    <nav class="legal__tabs" aria-label={entry.name}>
+      <a href={`/${app}`}>{entry.heading}</a>
+      {terms && <a href={`/${app}/terms`}>{terms.heading}</a>}
+      <a href={`/${app}/support`}>Support</a>
+    </nav>
+
+    <div class="legal__body support">
+      <p>This page explains how to delete your {entry.name} account and the data linked to it. {entry.name} is published by {site.legalName}.</p>
+
+      <h2>Delete your account in the app</h2>
+      <p>Open {entry.name} and go to {support?.deletePath}, then confirm. Your account and its data are deleted from our servers straight away.</p>
+
+      <h2>Or ask us by email</h2>
+      <p>If you no longer have the app, write to us from the email address linked to your account, with the subject "{subject}":</p>
+      <p><a class="btn" href={`mailto:${site.supportEmail}?subject=${encodeURIComponent(subject)}`}>{site.supportEmail}</a></p>
+      <p>If you used {entry.name} without signing in, there is no email address to identify your account: delete it from the app itself, as described above. We process requests within 30 days at the latest.</p>
+
+      <h2>What is deleted</h2>
+      {support?.deleted.map((item) => <p class="legal__item">{item}</p>)}
+
+      <h2>What is not deleted</h2>
+      <p class="legal__item">Data stored only on your phone: it is removed when you delete the app.</p>
+      <p class="legal__item">Your subscription: deleting your account does not cancel it. Cancel it in your App Store or Google Play account settings.</p>
+      <p class="legal__item">Purchase records held by Apple or Google and by our subscription provider. They are not linked to your name or email address, and are kept for as long as accounting and tax rules require.</p>
+
+      <h2>Deleting part of your data</h2>
+      <p>You can also ask us to delete some of your data without deleting your account. Write to {site.supportEmail} and tell us what you want removed.</p>
+    </div>
+  </article>
+</Base>

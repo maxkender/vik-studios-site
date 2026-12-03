@@ -2699,7 +2699,13 @@
    }
   },
   "support": {
-   "deletePath": "Profile > Delete everything"
+   "deletePath": "Profile > Delete everything",
+   "deleted": [
+    "Your profile and your answers",
+    "Your training plan",
+    "Your runs, including their routes",
+    "Your conversations with your coach"
+   ]
   }
  },
  "bovary": {
@@ -3017,7 +3023,14 @@
    }
   },
   "support": {
-   "deletePath": "Profile > Delete account"
+   "deletePath": "Profile > Delete account",
+   "deleted": [
+    "Your profile, including your first name, age range and gender",
+    "Your favorites and collections",
+    "The words you added yourself",
+    "Your history and practice results",
+    "Your email address and sign-in identifier, if you signed in with Apple or Google"
+   ]
   }
  }
 }
