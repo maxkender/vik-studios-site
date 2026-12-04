@@ -18,6 +18,7 @@ const APPS = [
   { slug: 'sophia', id: 6760919622 },
   { slug: 'micabo', id: 6806651497 },
   { slug: 'unswipe', id: 6814633088 },
+  { slug: 'artura', id: 6767235995 },
 ];
 
 /** Site locale -> App Store storefront. */

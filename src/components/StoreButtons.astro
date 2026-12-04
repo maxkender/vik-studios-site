@@ -15,7 +15,19 @@ const { slug, name, locale, c, compact = false } = Astro.props;
 const store = storeData(slug, locale);
 ---
 
-{compact ? (
+{!store.url && (
+  <div class="badges">
+    <span class="badge badge--soon" aria-label={`${name} — ${c.apps.soon}`}>
+      <svg aria-hidden="true"><use href="#i-apple" /></svg>
+      <span>
+        <small>{c.apps.soonLead}</small>
+        <b>{c.apps.store}</b>
+      </span>
+    </span>
+  </div>
+)}
+
+{store.url && compact && (
   <div class="storelinks">
     <a href={store.url} target="_blank" rel="noopener" aria-label={`${name} — ${c.apps.store}`}>
       <svg class="ico" aria-hidden="true"><use href="#i-apple" /></svg>
@@ -28,7 +40,9 @@ const store = storeData(slug, locale);
       </a>
     )}
   </div>
-) : (
+)}
+
+{store.url && !compact && (
   <div class="badges">
     <a class="badge" href={store.url} target="_blank" rel="noopener" aria-label={`${name} — ${c.apps.download}${c.apps.store}`}>
       <svg aria-hidden="true"><use href="#i-apple" /></svg>

@@ -9,7 +9,7 @@ const fr: Content = {
     },
     apps: {
       title: 'Nos apps — Vik Studios',
-      description: 'Sophia, Micabo et UnSwipe : les apps mobiles conçues, développées et portées par Vik Studios.',
+      description: 'Sophia, Micabo, UnSwipe, Artura et Bovary : les apps mobiles conçues, développées et portées par Vik Studios.',
     },
     about: {
       title: 'Qui sommes-nous — Vik Studios',
@@ -64,11 +64,14 @@ const fr: Content = {
     label: 'Nos apps',
     title: 'Nos apps',
     intro:
-      'Trois apps, chacune conçue, développée et exploitée en interne.',
+      'Cinq apps, chacune conçue, développée et gérée par nous.',
     download: 'Télécharger dans l’',
     store: 'App Store',
     getPlay: 'Disponible sur',
     play: 'Google Play',
+    soon: 'Bientôt sur l’App Store',
+    soonTag: 'Bientôt',
+    soonLead: 'Bientôt sur l’',
     items: {
       sophia: {
         category: 'Éducation',
@@ -77,6 +80,7 @@ const fr: Content = {
         description:
           'Des leçons courtes en histoire, sciences, philosophie, géopolitique ou économie. Chacune se termine par un quiz, pour retenir l’essentiel.',
         features: ['Des centaines de leçons', 'Un quiz après chaque cours', 'Notée 4,7★ sur l’App Store'],
+        demo: ["Pourquoi Rome est-elle tombée ?", "C’est quoi l’indice de Gini ?", "Kant en cinq minutes", "Qui a tracé les frontières de l’Afrique ?"],
       },
       micabo: {
         category: 'Éducation · IA',
@@ -85,6 +89,7 @@ const fr: Content = {
         description:
           'Importez un PDF, une photo du tableau ou une vidéo. Micabo rédige la fiche, crée les cartes et planifie vos révisions jusqu’au jour de l’examen.',
         features: ['Import PDF, photo, Word ou YouTube', 'Fiches et cartes générées par l’IA', 'Répétition espacée et mode examen'],
+        demo: ["biologie.pdf → 12 cartes", "tableau.jpg → fiche de révision", "cours.mp4 → plan d’examen"],
       },
       unswipe: {
         category: 'Productivité',
@@ -93,6 +98,25 @@ const fr: Content = {
         description:
           'UnSwipe retire les Reels, les Shorts et les fils « Pour toi » d’Instagram, TikTok, YouTube et X. Vos messages et vos abonnements, eux, ne changent pas.',
         features: ['Reels, Shorts et « Pour toi » masqués', 'Des réglages application par application', 'Un mode strict pour tenir dans la durée'],
+        demo: ["Reels Instagram · masqués", "« Pour toi » TikTok · masqué", "Shorts YouTube · masqués", "Messages · intacts"],
+      },
+      artura: {
+        category: "Éducation · Art",
+        line: "Un chef-d’œuvre par jour",
+        tagline: "Un chef-d’œuvre par jour, et l’histoire qui se cache derrière.",
+        description:
+          "Faites défiler les grands tableaux, puis laissez la caméra zoomer sur ce qui les rend grandioses : la touche, la lumière, les symboles cachés. Un petit quiz aide à tout retenir.",
+        features: ["Un nouveau chef-d’œuvre chaque jour", "Des zooms guidés dans chaque détail", "Notée 4,8★ sur l’App Store"],
+        demo: ["La Nuit étoilée · Van Gogh, 1889", "La Jeune Fille à la perle · Vermeer, v. 1665", "La Grande Vague · Hokusai, v. 1831", "Les Ménines · Velázquez, 1656"],
+      },
+      bovary: {
+        category: "Éducation · Langue",
+        line: "Les mots qui comptent",
+        tagline: "Un vocabulaire plus riche, quelques mots par jour.",
+        description:
+          "Bovary choisit les mots que vous êtes prêt à apprendre, les explique avec de vraies phrases et vous les ramène juste avant que vous les oubliiez. Un nom emprunté à l’héroïne qui vivait dans ses livres.",
+        features: ["Quelques mots nouveaux chaque jour", "De vrais exemples, pas des définitions de dictionnaire", "Des révisions calées sur votre mémoire"],
+        demo: ["Ineffable — qu’on ne peut exprimer par des mots", "Pétrichor — l’odeur de la pluie sur la terre sèche", "Sérendipité — trouver ce qu’on ne cherchait pas", "Alcyon — un calme heureux"],
       },
     },
   },

@@ -1,0 +1,28 @@
+---
+/**
+ * A small live preview of what an app does: a card that cycles through real examples
+ * (a lesson, a painting, a word…). Text only, animated in src/scripts/main.ts ([data-demo]).
+ */
+interface Props {
+  items: readonly string[];
+  /** « Bovary » shows a word and its meaning on two lines. */
+  split?: boolean;
+}
+const { items, split = false } = Astro.props;
+const parts = (s: string) => (split && s.includes(' — ') ? s.split(' — ') : [s, '']);
+---
+
+<div class:list={['demo', { 'demo--split': split }]} data-demo aria-hidden="true">
+  <span class="demo__dot"></span>
+  <div class="demo__stage">
+    {items.map((item, i) => {
+      const [head, tail] = parts(item);
+      return (
+        <p class:list={['demo__item', { 'is-on': i === 0 }]} data-demo-item>
+          <b>{head}</b>
+          {tail && <span>{tail}</span>}
+        </p>
+      );
+    })}
+  </div>
+</div>

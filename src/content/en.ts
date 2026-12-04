@@ -7,7 +7,7 @@ const en = {
     },
     apps: {
       title: 'Our apps — Vik Studios',
-      description: 'Sophia, Micabo and UnSwipe: the mobile apps designed, built and grown by Vik Studios.',
+      description: 'Sophia, Micabo, UnSwipe, Artura and Bovary: the mobile apps designed, built and grown by Vik Studios.',
     },
     about: {
       title: 'Who we are — Vik Studios',
@@ -62,11 +62,14 @@ const en = {
     label: 'Our apps',
     title: 'Our apps',
     intro:
-      'Three apps, each designed, built and run in-house.',
+      'Five apps, each designed, built and run in-house.',
     download: 'Download on the',
     store: 'App Store',
     getPlay: 'Get it on',
     play: 'Google Play',
+    soon: 'Coming soon to the App Store',
+    soonTag: 'Coming soon',
+    soonLead: 'Coming soon on the',
     items: {
       sophia: {
         category: 'Education',
@@ -75,6 +78,7 @@ const en = {
         description:
           'Short lessons in history, science, philosophy, geopolitics and economics. Each one ends with a quiz, so the essentials stay with you.',
         features: ['Hundreds of lessons', 'A quiz after every course', 'Rated 4.7★ on the App Store'],
+        demo: ["Why did Rome fall?", "What is the Gini index?", "Kant in five minutes", "Who drew the borders of Africa?"],
       },
       micabo: {
         category: 'Education · AI',
@@ -83,6 +87,7 @@ const en = {
         description:
           'Import a PDF, a photo of the whiteboard or a video. Micabo writes the summary, creates the cards and plans your revision up to exam day.',
         features: ['Import PDF, photo, Word or YouTube', 'AI-generated summaries and flashcards', 'Spaced repetition and exam mode'],
+        demo: ["biology.pdf → 12 flashcards", "whiteboard.jpg → summary", "lecture.mp4 → exam plan"],
       },
       unswipe: {
         category: 'Productivity',
@@ -91,6 +96,25 @@ const en = {
         description:
           'UnSwipe removes Reels, Shorts and For You feeds from Instagram, TikTok, YouTube and X. Your messages and the accounts you follow stay exactly as they are.',
         features: ['Reels, Shorts and For You hidden', 'Settings for each app', 'A strict mode that helps you stick with it'],
+        demo: ["Instagram Reels · hidden", "TikTok For You · hidden", "YouTube Shorts · hidden", "Messages · untouched"],
+      },
+      artura: {
+        category: "Education · Art",
+        line: "One masterpiece a day",
+        tagline: "One masterpiece a day, and the story behind it.",
+        description:
+          "Scroll through great paintings, then let the camera zoom in on the details that make them great: the brushwork, the light, the hidden symbols. A short quiz helps you remember.",
+        features: ["A new masterpiece every day", "Guided zooms into every detail", "Rated 4.8★ on the App Store"],
+        demo: ["The Starry Night · Van Gogh, 1889", "Girl with a Pearl Earring · Vermeer, c. 1665", "The Great Wave · Hokusai, c. 1831", "Las Meninas · Velázquez, 1656"],
+      },
+      bovary: {
+        category: "Education · Language",
+        line: "Words worth knowing",
+        tagline: "A richer vocabulary, a few words a day.",
+        description:
+          "Bovary picks the words you are ready to learn, explains them with real sentences and brings them back right before you forget. Named after the heroine who lived through her books.",
+        features: ["A few new words every day", "Real examples, not dictionary entries", "Reviews timed to your memory"],
+        demo: ["Ineffable — too great to be put into words", "Petrichor — the smell of rain on dry earth", "Sonder — the sense that every passer-by lives a life as vivid as yours", "Halcyon — calm, happy, peaceful"],
       },
     },
   },

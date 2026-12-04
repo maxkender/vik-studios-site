@@ -40,7 +40,7 @@ const year = new Date().getFullYear();
         <ul>
           {apps.map((app) => (
             <li>
-              <a href={storeData(app.slug, locale).url} target="_blank" rel="noopener">{app.name}</a>
+              {storeData(app.slug, locale).url ? <a href={storeData(app.slug, locale).url} target="_blank" rel="noopener">{app.name}</a> : <a href={`${href(locale, 'apps')}#${app.slug}`}>{app.name}</a>}
             </li>
           ))}
         </ul>

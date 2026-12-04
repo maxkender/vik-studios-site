@@ -3,7 +3,8 @@ import Base from '../../layouts/Base.astro';
 import PageHead from '../PageHead.astro';
 import CtaBand from '../CtaBand.astro';
 import StoreButtons from '../StoreButtons.astro';
-import { apps, storeData } from '../../data/apps';
+import Demo from '../Demo.astro';
+import { apps, isSoon, storeData } from '../../data/apps';
 import type { Locale } from '../../config';
 import { t } from '../../content';
 
@@ -22,14 +23,15 @@ const c = t(locale);
       {apps.map((app) => {
         const copy = c.apps.items[app.slug];
         return (
-          <article class="approw" id={app.slug} data-reveal style={`--glow: ${app.color}`}>
+          <article class:list={['approw', { 'is-soon': isSoon(app.slug) }]} id={app.slug} data-reveal style={`--glow: ${app.color}`}>
             <div class="approw__icon" data-tilt>
               <span class="appcard__icon">
                 <img src={storeData(app.slug, locale).icon} alt="" width="512" height="512" loading="lazy" decoding="async" />
               </span>
+              <Demo items={copy.demo} split={app.slug === 'bovary'} />
             </div>
             <div class="approw__body">
-              <p class="label">{copy.category}</p>
+              <p class="label">{copy.category}{isSoon(app.slug) && <em class="tag tag--soon">{c.apps.soonTag}</em>}</p>
               <h2 class="approw__name">{app.name}</h2>
               <p class="approw__tagline">{copy.tagline}</p>
               <p class="lede">{copy.description}</p>

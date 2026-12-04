@@ -329,6 +329,25 @@ function initCopy() {
   });
 }
 
+/* Apps page: each preview card cycles through its examples while it is on screen */
+function initDemos() {
+  for (const demo of $$('[data-demo]')) {
+    const items = $$('[data-demo-item]', demo);
+    if (items.length < 2 || reduce) continue;
+    let i = 0;
+    let timer = 0;
+    const next = () => {
+      items[i].classList.remove('is-on');
+      i = (i + 1) % items.length;
+      items[i].classList.add('is-on');
+    };
+    new IntersectionObserver(([e]) => {
+      clearInterval(timer);
+      if (e.isIntersecting) timer = window.setInterval(next, 2600);
+    }).observe(demo);
+  }
+}
+
 /* Boot -------------------------------------------------------------------- */
 async function boot() {
   // Wait briefly for the fonts so line and letter splitting measure the real glyphs.
@@ -341,6 +360,7 @@ async function boot() {
   initSections();
   initPointer();
   initCopy();
+  initDemos();
   addEventListener('load', () => ScrollTrigger.refresh());
 }
 

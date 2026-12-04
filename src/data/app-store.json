@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-14",
+  "syncedAt": "2026-12-04",
   "apps": {
     "sophia": {
       "id": 6760919622,
@@ -35,6 +35,18 @@
       "fr": {
         "name": "UnSwipe: Réseau Anti Addiction",
         "url": "https://apps.apple.com/fr/app/unswipe-r%C3%A9seau-anti-addiction/id6814633088"
+      }
+    },
+    "artura": {
+      "id": 6767235995,
+      "icon": "/apps/artura/icon-512.webp",
+      "en": {
+        "name": "Artura - Art Learning",
+        "url": "https://apps.apple.com/us/app/artura-art-learning/id6767235995"
+      },
+      "fr": {
+        "name": "Artura - Apprendre l'art",
+        "url": "https://apps.apple.com/fr/app/artura-apprendre-lart/id6767235995"
       }
     }
   }
