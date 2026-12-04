@@ -108,12 +108,12 @@ const en = {
         demo: ["The Starry Night · Van Gogh, 1889", "Girl with a Pearl Earring · Vermeer, c. 1665", "The Great Wave · Hokusai, c. 1831", "Las Meninas · Velázquez, 1656"],
       },
       bovary: {
-        category: "Education · Language",
-        line: "Words worth knowing",
-        tagline: "A richer vocabulary, a few words a day.",
+        category: "Education · Vocabulary",
+        line: "Daily vocabulary in 1 minute",
+        tagline: "A richer vocabulary, one word at a time, in about a minute a day.",
         description:
-          "Bovary picks the words you are ready to learn, explains them with real sentences and brings them back right before you forget. Named after the heroine who lived through her books.",
-        features: ["A few new words every day", "Real examples, not dictionary entries", "Reviews timed to your memory"],
+          "Every day, words suited to your level, each with its meaning, its pronunciation, an example and its origin. Ten topics, from emotions to science and literature, and short games that make the words stick.",
+        features: ["Daily words suited to your level", "Ten topics, from emotions to literature", "Short games that make the words stick"],
         demo: ["Ineffable — too great to be put into words", "Petrichor — the smell of rain on dry earth", "Sonder — the sense that every passer-by lives a life as vivid as yours", "Halcyon — calm, happy, peaceful"],
       },
     },

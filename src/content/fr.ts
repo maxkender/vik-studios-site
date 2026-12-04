@@ -110,12 +110,12 @@ const fr: Content = {
         demo: ["La Nuit étoilée · Van Gogh, 1889", "La Jeune Fille à la perle · Vermeer, v. 1665", "La Grande Vague · Hokusai, v. 1831", "Les Ménines · Velázquez, 1656"],
       },
       bovary: {
-        category: "Éducation · Langue",
-        line: "Les mots qui comptent",
-        tagline: "Un vocabulaire plus riche, quelques mots par jour.",
+        category: "Éducation · Vocabulaire",
+        line: "Vocabulaire en 1 min par jour",
+        tagline: "Enrichir son vocabulaire, un mot à la fois, en une minute par jour.",
         description:
-          "Bovary choisit les mots que vous êtes prêt à apprendre, les explique avec de vraies phrases et vous les ramène juste avant que vous les oubliiez. Un nom emprunté à l’héroïne qui vivait dans ses livres.",
-        features: ["Quelques mots nouveaux chaque jour", "De vrais exemples, pas des définitions de dictionnaire", "Des révisions calées sur votre mémoire"],
+          "Chaque jour, des mots adaptés à votre niveau, avec leur sens, leur prononciation, un exemple et leur origine. Dix thèmes, des émotions aux sciences en passant par la littérature, et de petits jeux pour les retenir.",
+        features: ["Des mots adaptés à votre niveau, chaque jour", "Dix thèmes, des émotions à la littérature", "De petits jeux pour retenir les mots"],
         demo: ["Ineffable — qu’on ne peut exprimer par des mots", "Pétrichor — l’odeur de la pluie sur la terre sèche", "Sérendipité — trouver ce qu’on ne cherchait pas", "Alcyon — un calme heureux"],
       },
     },
