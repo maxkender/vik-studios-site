@@ -49,6 +49,14 @@ export const apps = [
     /** Not on the App Store lookup yet: its icon lives in public/apps/bovary/, its link is a taap.it short link. */
     link: 'https://taap.it/bovary',
   },
+  {
+    slug: 'atala',
+    name: 'Atala',
+    color: '#FF7A45',
+    orbit: 0,
+    play: '',
+    link: 'https://taap.it/atala.run',
+  },
 ] as const;
 
 export type AppSlug = (typeof apps)[number]['slug'];

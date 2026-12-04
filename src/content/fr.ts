@@ -9,7 +9,7 @@ const fr: Content = {
     },
     apps: {
       title: 'Nos apps — Vik Studios',
-      description: 'Sophia, Micabo, UnSwipe, Artura et Bovary : les apps mobiles conçues, développées et portées par Vik Studios.',
+      description: 'Sophia, Micabo, UnSwipe, Artura, Bovary et Atala : les apps mobiles conçues, développées et portées par Vik Studios.',
     },
     about: {
       title: 'Qui sommes-nous — Vik Studios',
@@ -64,7 +64,7 @@ const fr: Content = {
     label: 'Nos apps',
     title: 'Nos apps',
     intro:
-      'Cinq apps, chacune conçue, développée et gérée par nous.',
+      'Six apps, chacune conçue, développée et gérée par nous.',
     download: 'Télécharger dans l’',
     store: 'App Store',
     getPlay: 'Disponible sur',
@@ -117,6 +117,15 @@ const fr: Content = {
           "Chaque jour, des mots adaptés à votre niveau, avec leur sens, leur prononciation, un exemple et leur origine. Dix thèmes, des émotions aux sciences en passant par la littérature, et de petits jeux pour les retenir.",
         features: ["Des mots adaptés à votre niveau, chaque jour", "Dix thèmes, des émotions à la littérature", "De petits jeux pour retenir les mots"],
         demo: ["Ineffable — qu’on ne peut exprimer par des mots", "Pétrichor — l’odeur de la pluie sur la terre sèche", "Sérendipité — trouver ce qu’on ne cherchait pas", "Alcyon — un calme heureux"],
+      },
+      atala: {
+        category: "Santé · Running",
+        line: "Ton coach de running",
+        tagline: "Un coach de running dans la poche.",
+        description:
+          "Donnez à Atala votre objectif, votre niveau et les jours où vous pouvez courir : il construit un plan qui s'adapte à votre vie, puis vous guide à chaque séance, avec l'allure en direct et un coach qui répond à vos questions.",
+        features: ["Un plan construit autour de votre objectif et de votre semaine", "L'allure guidée en direct à chaque sortie", "Un coach qui ajuste le plan à la demande"],
+        demo: ["Premier 5 km · semaine 3 sur 8", "Fractionné · 6 × 400 m à 5:10/km", "Sortie longue · 10 km en endurance", "Prédiction · 10 km en 54:30"],
       },
     },
   },

@@ -7,7 +7,7 @@ const en = {
     },
     apps: {
       title: 'Our apps — Vik Studios',
-      description: 'Sophia, Micabo, UnSwipe, Artura and Bovary: the mobile apps designed, built and grown by Vik Studios.',
+      description: 'Sophia, Micabo, UnSwipe, Artura, Bovary and Atala: the mobile apps designed, built and grown by Vik Studios.',
     },
     about: {
       title: 'Who we are — Vik Studios',
@@ -62,7 +62,7 @@ const en = {
     label: 'Our apps',
     title: 'Our apps',
     intro:
-      'Five apps, each designed, built and run in-house.',
+      'Six apps, each designed, built and run in-house.',
     download: 'Download on the',
     store: 'App Store',
     getPlay: 'Get it on',
@@ -115,6 +115,15 @@ const en = {
           "Every day, words suited to your level, each with its meaning, its pronunciation, an example and its origin. Ten topics, from emotions to science and literature, and short games that make the words stick.",
         features: ["Daily words suited to your level", "Ten topics, from emotions to literature", "Short games that make the words stick"],
         demo: ["Ineffable — too great to be put into words", "Petrichor — the smell of rain on dry earth", "Sonder — the sense that every passer-by lives a life as vivid as yours", "Halcyon — calm, happy, peaceful"],
+      },
+      atala: {
+        category: "Health · Running",
+        line: "Your running coach",
+        tagline: "A running coach in your pocket.",
+        description:
+          "Tell Atala your goal, your level and the days you can run: it builds a training plan that fits your life, then guides you through every session, with live pace guidance and a coach who answers when life gets in the way.",
+        features: ["A plan built around your goal and your week", "Live pace guidance on every run", "A coach who adapts the plan when you ask"],
+        demo: ["First 5K · week 3 of 8", "Intervals · 6 × 400 m at 5:10/km", "Long run · 10 km, easy pace", "Race prediction · 10K in 54:30"],
       },
     },
   },
