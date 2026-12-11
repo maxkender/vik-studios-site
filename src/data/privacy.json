@@ -261,7 +261,7 @@
     },
     {
      "t": "p",
-     "text": "La présente Politique de Confidentialité décrit comment Sophia (ci-après \"nous\", \"notre\" ou \"l'Application\") collecte, utilise et protège vos informations personnelles. Sophia est disponible sur iOS via l'App Store d'Apple et sur Android via le Google Play Store. Nous nous engageons à protéger votre vie privée et à traiter vos données de manière transparente."
+     "text": "La présente Politique de Confidentialité décrit comment Sophia (ci-après \"nous\", \"notre\" ou \"l'Application\") collecte, utilise et protège vos informations personnelles. Sophia est disponible sur iOS via l'App Store d'Apple et sur Android via le Google Play Store. Nous nous engageons à protéger votre vie privée et à traiter vos données de manière transparente. Sophia est éditée par Vik Studios SAS (Paris, France). Contact : support@vikstudios.com"
     },
     {
      "t": "h",
@@ -313,15 +313,43 @@
     },
     {
      "t": "p",
-     "text": "Nous utilisons RevenueCat pour gérer les abonnements in-app sur iOS et Android. RevenueCat peut collecter un identifiant anonyme d'appareil pour vérifier votre statut d'abonnement. Aucune donnée personnelle identifiable n'est partagée. Pour plus d'informations, consultez la politique de confidentialité de RevenueCat sur leur site web."
+     "text": "Les abonnements sont gérés par RevenueCat, sur iOS et Android. RevenueCat reçoit l'historique de vos achats et un identifiant anonyme afin de vérifier l'état de votre abonnement. RevenueCat ne reçoit jamais vos moyens de paiement."
     },
     {
      "t": "h",
-     "text": "5. Données analytiques"
+     "text": "5. Statistiques d'usage"
     },
     {
      "t": "p",
-     "text": "L'Application peut collecter des données analytiques anonymes fournies par Apple (App Analytics) sur iOS et par Google (Google Play Console / statistiques d'utilisation) sur Android, afin d'améliorer l'expérience utilisateur. Ces données sont agrégées et ne permettent pas de vous identifier personnellement. Vous pouvez désactiver le partage d'analytics dans les réglages de votre appareil : sur iPhone (Réglages > Confidentialité et sécurité > Analyses et améliorations) ou sur Android (Paramètres > Google > Utilisation et diagnostics)."
+     "text": "Sophia enregistre la manière dont l'app est utilisée (écrans visités, cours et quiz terminés, réponses lors de la configuration) afin de l'améliorer. Ces statistiques sont stockées sur nos propres serveurs (Supabase) et rattachées à un identifiant aléatoire créé pour chaque installation et, si vous êtes connecté, à votre compte. Elles ne sont ni vendues ni utilisées pour de la publicité. Apple et Google nous fournissent par ailleurs des statistiques anonymes et agrégées."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Mesure publicitaire avec Meta"
+    },
+    {
+     "t": "p",
+     "text": "La version iOS de Sophia intègre le SDK de Meta Platforms pour mesurer l'efficacité de nos publicités sur Facebook et Instagram. Les données suivantes sont transmises à Meta :"
+    },
+    {
+     "t": "li",
+     "text": "Un identifiant de l'appareil, dont l'identifiant publicitaire (IDFA) si vous l'autorisez"
+    },
+    {
+     "t": "li",
+     "text": "Des événements dans l'app : installation, ouverture de l'app, fin de l'inscription, début d'essai gratuit, abonnement"
+    },
+    {
+     "t": "li",
+     "text": "Des données techniques de l'appareil (modèle, version du système, langue, fuseau horaire, adresse IP)"
+    },
+    {
+     "t": "p",
+     "text": "Sur iPhone, le suivi entre les apps et sites d'autres sociétés n'a lieu que si vous l'acceptez dans la fenêtre d'autorisation d'Apple. Vous pouvez changer d'avis à tout moment dans Réglages > Confidentialité et sécurité > Suivi. Vos cours, vos réponses et votre progression ne sont jamais transmis à Meta."
+    },
+    {
+     "t": "p",
+     "text": "Politique de confidentialité de Meta : https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -337,7 +365,7 @@
     },
     {
      "t": "p",
-     "text": "Nous ne vendons, ne louons et ne partageons aucune donnée personnelle avec des tiers à des fins commerciales ou publicitaires. Les seules données transmises sont celles nécessaires au fonctionnement des abonnements (via Apple, Google et RevenueCat) et à la synchronisation du compte (via Supabase)."
+     "text": "Nous ne vendons ni ne louons vos données personnelles. Elles ne sont partagées qu'avec les prestataires nécessaires au fonctionnement de l'app : Apple et Google (distribution et paiement), RevenueCat (abonnements), Supabase (hébergement et connexion) et Meta (mesure publicitaire, décrite à la section 5.1)."
     },
     {
      "t": "h",
@@ -369,7 +397,7 @@
     },
     {
      "t": "p",
-     "text": "Pour exercer ces droits, écrivez-nous à maximilien@vikstudios.com."
+     "text": "Pour exercer ces droits, écrivez-nous à support@vikstudios.com."
     },
     {
      "t": "h",
@@ -393,11 +421,11 @@
     },
     {
      "t": "p",
-     "text": "Conformément aux exigences de l'App Store et du Google Play Store, vous pouvez demander la suppression de vos données personnelles. Pour exercer ce droit, envoyez simplement un e-mail à maximilien@vikstudios.com. Votre demande sera traitée dans les meilleurs délais."
+     "text": "Vous pouvez supprimer votre compte et les données associées depuis l'app : Réglages > Compte > Supprimer mon compte. Vous pouvez aussi écrire à support@vikstudios.com ; votre demande est traitée sous 30 jours au plus tard."
     },
     {
      "t": "p",
-     "text": "Dernière mise à jour : Août 2026"
+     "text": "Dernière mise à jour : décembre 2026"
     }
    ],
    "en": [
@@ -407,7 +435,7 @@
     },
     {
      "t": "p",
-     "text": "This Privacy Policy explains how Sophia (hereinafter \"we\", \"our\" or \"the App\") collects, uses and protects your personal information. Sophia is available on iOS via the Apple App Store and on Android via the Google Play Store. We are committed to protecting your privacy and handling your data transparently."
+     "text": "This Privacy Policy explains how Sophia (hereinafter \"we\", \"our\" or \"the App\") collects, uses and protects your personal information. Sophia is available on iOS via the Apple App Store and on Android via the Google Play Store. We are committed to protecting your privacy and handling your data transparently. Sophia is published by Vik Studios SAS (Paris, France). Contact: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -459,15 +487,43 @@
     },
     {
      "t": "p",
-     "text": "We use RevenueCat to manage in-app subscriptions on iOS and Android. RevenueCat may collect an anonymous device identifier to verify your subscription status. No personally identifiable data is shared. For more information, see RevenueCat's privacy policy on their website."
+     "text": "Subscriptions are managed by RevenueCat, on iOS and Android. RevenueCat receives your purchase history and an anonymous identifier in order to check your subscription status. RevenueCat never receives your payment details."
     },
     {
      "t": "h",
-     "text": "5. Analytics data"
+     "text": "5. Usage statistics"
     },
     {
      "t": "p",
-     "text": "The App may collect anonymous analytics provided by Apple (App Analytics) on iOS and by Google (Google Play Console / usage statistics) on Android, in order to improve the user experience. This data is aggregated and cannot identify you personally. You can disable analytics sharing in your device settings: on iPhone (Settings > Privacy & Security > Analytics & Improvements) or on Android (Settings > Google > Usage & diagnostics)."
+     "text": "Sophia records how the app is used (screens viewed, lessons and quizzes completed, answers given during setup) in order to improve it. These statistics are stored on our own servers (Supabase) and linked to a random identifier created for each installation and, if you are signed in, to your account. They are neither sold nor used for advertising. Apple and Google also provide us with anonymous, aggregated statistics."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Advertising measurement with Meta"
+    },
+    {
+     "t": "p",
+     "text": "The iOS version of Sophia includes the SDK of Meta Platforms to measure the effectiveness of our ads on Facebook and Instagram. The following data is sent to Meta:"
+    },
+    {
+     "t": "li",
+     "text": "A device identifier, including the advertising identifier (IDFA) if you allow it"
+    },
+    {
+     "t": "li",
+     "text": "Events in the app: installation, opening the app, end of sign-up, start of a free trial, subscription"
+    },
+    {
+     "t": "li",
+     "text": "Technical data about the device (model, system version, language, time zone, IP address)"
+    },
+    {
+     "t": "p",
+     "text": "On iPhone, tracking across other companies' apps and websites only takes place if you accept it in Apple's permission window. You can change your mind at any time in Settings > Privacy & Security > Tracking. Your lessons, your answers and your progress are never sent to Meta."
+    },
+    {
+     "t": "p",
+     "text": "Meta's privacy policy: https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -483,7 +539,7 @@
     },
     {
      "t": "p",
-     "text": "We do not sell, rent or share any personal data with third parties for commercial or advertising purposes. The only data transmitted is what is necessary for subscriptions to work (via Apple, Google and RevenueCat) and for account synchronisation (via Supabase)."
+     "text": "We do not sell or rent your personal data. It is shared only with the providers needed to run the app: Apple and Google (distribution and payment), RevenueCat (subscriptions), Supabase (hosting and sign-in) and Meta (advertising measurement, described in section 5.1)."
     },
     {
      "t": "h",
@@ -515,7 +571,7 @@
     },
     {
      "t": "p",
-     "text": "To exercise these rights, write to us at maximilien@vikstudios.com."
+     "text": "To exercise these rights, write to us at support@vikstudios.com."
     },
     {
      "t": "h",
@@ -539,11 +595,11 @@
     },
     {
      "t": "p",
-     "text": "In accordance with App Store and Google Play Store requirements, you may request deletion of your personal data. To exercise this right, simply send an email to maximilien@vikstudios.com. Your request will be handled as soon as possible."
+     "text": "You can delete your account and the data linked to it from the app: Settings > Account > Delete my account. You can also write to support@vikstudios.com; your request is processed within 30 days at the latest."
     },
     {
      "t": "p",
-     "text": "Last updated: August 2026"
+     "text": "Last updated: December 2026"
     }
    ],
    "de": [
@@ -553,7 +609,7 @@
     },
     {
      "t": "p",
-     "text": "Diese Datenschutzerklärung beschreibt, wie Sophia (nachfolgend \"wir\", \"unser\" oder \"die App\") Ihre personenbezogenen Daten erhebt, verwendet und schützt. Sophia ist für iOS im Apple App Store und für Android im Google Play Store verfügbar. Wir verpflichten uns, Ihre Privatsphäre zu schützen und Ihre Daten transparent zu verarbeiten."
+     "text": "Diese Datenschutzerklärung beschreibt, wie Sophia (nachfolgend \"wir\", \"unser\" oder \"die App\") Ihre personenbezogenen Daten erhebt, verwendet und schützt. Sophia ist für iOS im Apple App Store und für Android im Google Play Store verfügbar. Wir verpflichten uns, Ihre Privatsphäre zu schützen und Ihre Daten transparent zu verarbeiten. Sophia wird von Vik Studios SAS (Paris, Frankreich) herausgegeben. Kontakt: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -605,15 +661,43 @@
     },
     {
      "t": "p",
-     "text": "Wir nutzen RevenueCat zur Verwaltung von In-App-Abonnements unter iOS und Android. RevenueCat kann eine anonyme Gerätekennung erfassen, um Ihren Abonnementstatus zu prüfen. Es werden keine personenbezogenen Daten weitergegeben. Weitere Informationen finden Sie in der Datenschutzerklärung von RevenueCat."
+     "text": "Abonnements werden auf iOS und Android von RevenueCat verwaltet. RevenueCat erhält Ihren Kaufverlauf und eine anonyme Kennung, um den Status Ihres Abonnements zu prüfen. RevenueCat erhält niemals Ihre Zahlungsdaten."
     },
     {
      "t": "h",
-     "text": "5. Analysedaten"
+     "text": "5. Nutzungsstatistiken"
     },
     {
      "t": "p",
-     "text": "Die App kann anonyme Analysedaten erheben, die von Apple (App Analytics) unter iOS und von Google (Google Play Console / Nutzungsstatistiken) unter Android bereitgestellt werden, um die Nutzererfahrung zu verbessern. Diese Daten sind aggregiert und lassen keine persönliche Identifizierung zu. Sie können die Weitergabe in den Geräteeinstellungen deaktivieren: auf dem iPhone (Einstellungen > Datenschutz & Sicherheit > Analyse & Verbesserungen) oder auf Android (Einstellungen > Google > Nutzung & Diagnose)."
+     "text": "Sophia erfasst, wie die App genutzt wird (aufgerufene Bildschirme, abgeschlossene Kurse und Quiz, Antworten bei der Einrichtung), um sie zu verbessern. Diese Statistiken werden auf unseren eigenen Servern (Supabase) gespeichert und mit einer zufälligen Kennung verknüpft, die für jede Installation erstellt wird, sowie mit Ihrem Konto, wenn Sie angemeldet sind. Sie werden weder verkauft noch für Werbung verwendet. Apple und Google stellen uns außerdem anonyme, aggregierte Statistiken bereit."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Werbemessung mit Meta"
+    },
+    {
+     "t": "p",
+     "text": "Die iOS-Version von Sophia enthält das SDK von Meta Platforms, um die Wirksamkeit unserer Werbung auf Facebook und Instagram zu messen. Folgende Daten werden an Meta übermittelt:"
+    },
+    {
+     "t": "li",
+     "text": "Eine Gerätekennung, einschließlich der Werbe-ID (IDFA), wenn Sie dies erlauben"
+    },
+    {
+     "t": "li",
+     "text": "Ereignisse in der App: Installation, Öffnen der App, Abschluss der Registrierung, Beginn eines kostenlosen Probezeitraums, Abonnement"
+    },
+    {
+     "t": "li",
+     "text": "Technische Daten des Geräts (Modell, Systemversion, Sprache, Zeitzone, IP-Adresse)"
+    },
+    {
+     "t": "p",
+     "text": "Auf dem iPhone findet das Tracking über Apps und Websites anderer Unternehmen hinweg nur statt, wenn Sie es im Berechtigungsfenster von Apple akzeptieren. Sie können Ihre Entscheidung jederzeit unter Einstellungen > Datenschutz & Sicherheit > Tracking ändern. Ihre Kurse, Ihre Antworten und Ihr Fortschritt werden niemals an Meta übermittelt."
+    },
+    {
+     "t": "p",
+     "text": "Datenschutzrichtlinie von Meta: https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -629,7 +713,7 @@
     },
     {
      "t": "p",
-     "text": "Wir verkaufen, vermieten oder teilen keine personenbezogenen Daten zu kommerziellen oder Werbezwecken. Übermittelt werden ausschließlich die für Abonnements (Apple, Google, RevenueCat) und die Kontosynchronisierung (Supabase) erforderlichen Daten."
+     "text": "Wir verkaufen oder vermieten Ihre personenbezogenen Daten nicht. Sie werden nur an die Dienstleister weitergegeben, die für den Betrieb der App erforderlich sind: Apple und Google (Vertrieb und Zahlung), RevenueCat (Abonnements), Supabase (Hosting und Anmeldung) und Meta (Werbemessung, beschrieben in Abschnitt 5.1)."
     },
     {
      "t": "h",
@@ -661,7 +745,7 @@
     },
     {
      "t": "p",
-     "text": "Zur Ausübung dieser Rechte schreiben Sie uns an maximilien@vikstudios.com."
+     "text": "Zur Ausübung dieser Rechte schreiben Sie uns an support@vikstudios.com."
     },
     {
      "t": "h",
@@ -685,11 +769,11 @@
     },
     {
      "t": "p",
-     "text": "Gemäß den Anforderungen des App Store und des Google Play Store können Sie die Löschung Ihrer personenbezogenen Daten beantragen. Senden Sie dazu einfach eine E-Mail an maximilien@vikstudios.com. Ihr Antrag wird schnellstmöglich bearbeitet."
+     "text": "Sie können Ihr Konto und die zugehörigen Daten in der App löschen: Einstellungen > Konto > Mein Konto löschen. Sie können auch an support@vikstudios.com schreiben; Ihre Anfrage wird spätestens innerhalb von 30 Tagen bearbeitet."
     },
     {
      "t": "p",
-     "text": "Letzte Aktualisierung: August 2026"
+     "text": "Letzte Aktualisierung: Dezember 2026"
     }
    ],
    "it": [
@@ -699,7 +783,7 @@
     },
     {
      "t": "p",
-     "text": "La presente Informativa sulla privacy descrive come Sophia (di seguito \"noi\", \"nostro\" o \"l'App\") raccoglie, utilizza e protegge le tue informazioni personali. Sophia è disponibile su iOS tramite l'Apple App Store e su Android tramite il Google Play Store. Ci impegniamo a proteggere la tua privacy e a trattare i tuoi dati in modo trasparente."
+     "text": "La presente Informativa sulla privacy descrive come Sophia (di seguito \"noi\", \"nostro\" o \"l'App\") raccoglie, utilizza e protegge le tue informazioni personali. Sophia è disponibile su iOS tramite l'Apple App Store e su Android tramite il Google Play Store. Ci impegniamo a proteggere la tua privacy e a trattare i tuoi dati in modo trasparente. Sophia è pubblicata da Vik Studios SAS (Parigi, Francia). Contatto: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -751,15 +835,43 @@
     },
     {
      "t": "p",
-     "text": "Utilizziamo RevenueCat per gestire gli abbonamenti in-app su iOS e Android. RevenueCat può raccogliere un identificativo anonimo del dispositivo per verificare lo stato dell'abbonamento. Nessun dato personale identificabile viene condiviso. Per maggiori informazioni consulta l'informativa privacy di RevenueCat sul loro sito."
+     "text": "Gli abbonamenti sono gestiti da RevenueCat, su iOS e Android. RevenueCat riceve la cronologia dei tuoi acquisti e un identificativo anonimo per verificare lo stato del tuo abbonamento. RevenueCat non riceve mai i tuoi dati di pagamento."
     },
     {
      "t": "h",
-     "text": "5. Dati analitici"
+     "text": "5. Statistiche di utilizzo"
     },
     {
      "t": "p",
-     "text": "L'App può raccogliere dati analitici anonimi forniti da Apple (App Analytics) su iOS e da Google (Google Play Console / statistiche di utilizzo) su Android, per migliorare l'esperienza utente. Questi dati sono aggregati e non permettono di identificarti. Puoi disattivare la condivisione nelle impostazioni del dispositivo: su iPhone (Impostazioni > Privacy e sicurezza > Analisi e miglioramenti) o su Android (Impostazioni > Google > Utilizzo e diagnostica)."
+     "text": "Sophia registra come viene utilizzata l'app (schermate visitate, corsi e quiz completati, risposte fornite durante la configurazione) per migliorarla. Queste statistiche sono conservate sui nostri server (Supabase) e collegate a un identificativo casuale creato per ogni installazione e, se hai effettuato l'accesso, al tuo account. Non sono vendute né utilizzate per la pubblicità. Apple e Google ci forniscono inoltre statistiche anonime e aggregate."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Misurazione pubblicitaria con Meta"
+    },
+    {
+     "t": "p",
+     "text": "La versione iOS di Sophia integra l'SDK di Meta Platforms per misurare l'efficacia delle nostre pubblicità su Facebook e Instagram. I seguenti dati vengono trasmessi a Meta:"
+    },
+    {
+     "t": "li",
+     "text": "Un identificativo del dispositivo, incluso l'identificativo pubblicitario (IDFA) se lo autorizzi"
+    },
+    {
+     "t": "li",
+     "text": "Eventi nell'app: installazione, apertura dell'app, fine della registrazione, inizio della prova gratuita, abbonamento"
+    },
+    {
+     "t": "li",
+     "text": "Dati tecnici del dispositivo (modello, versione del sistema, lingua, fuso orario, indirizzo IP)"
+    },
+    {
+     "t": "p",
+     "text": "Su iPhone, il tracciamento tra app e siti di altre società avviene solo se lo accetti nella finestra di autorizzazione di Apple. Puoi cambiare idea in qualsiasi momento in Impostazioni > Privacy e sicurezza > Tracciamento. I tuoi corsi, le tue risposte e i tuoi progressi non vengono mai trasmessi a Meta."
+    },
+    {
+     "t": "p",
+     "text": "Informativa sulla privacy di Meta: https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -775,7 +887,7 @@
     },
     {
      "t": "p",
-     "text": "Non vendiamo, affittiamo né condividiamo dati personali con terzi per scopi commerciali o pubblicitari. Gli unici dati trasmessi sono quelli necessari al funzionamento degli abbonamenti (Apple, Google e RevenueCat) e alla sincronizzazione dell'account (Supabase)."
+     "text": "Non vendiamo né affittiamo i tuoi dati personali. Sono condivisi solo con i fornitori necessari al funzionamento dell'app: Apple e Google (distribuzione e pagamento), RevenueCat (abbonamenti), Supabase (hosting e accesso) e Meta (misurazione pubblicitaria, descritta nella sezione 5.1)."
     },
     {
      "t": "h",
@@ -807,7 +919,7 @@
     },
     {
      "t": "p",
-     "text": "Per esercitare questi diritti scrivici a maximilien@vikstudios.com."
+     "text": "Per esercitare questi diritti scrivici a support@vikstudios.com."
     },
     {
      "t": "h",
@@ -831,11 +943,11 @@
     },
     {
      "t": "p",
-     "text": "In conformità ai requisiti dell'App Store e del Google Play Store, puoi richiedere la cancellazione dei tuoi dati personali. Per farlo, invia semplicemente un'e-mail a maximilien@vikstudios.com. La richiesta sarà gestita nel più breve tempo possibile."
+     "text": "Puoi eliminare il tuo account e i dati associati dall'app: Impostazioni > Account > Elimina il mio account. Puoi anche scrivere a support@vikstudios.com; la tua richiesta sarà trattata entro 30 giorni al massimo."
     },
     {
      "t": "p",
-     "text": "Ultimo aggiornamento: agosto 2026"
+     "text": "Ultimo aggiornamento: dicembre 2026"
     }
    ],
    "es": [
@@ -845,7 +957,7 @@
     },
     {
      "t": "p",
-     "text": "Esta Política de Privacidad describe cómo Sophia (en adelante \"nosotros\", \"nuestro\" o \"la App\") recopila, utiliza y protege tu información personal. Sophia está disponible en iOS a través de la App Store de Apple y en Android a través de Google Play Store. Nos comprometemos a proteger tu privacidad y tratar tus datos de forma transparente."
+     "text": "Esta Política de Privacidad describe cómo Sophia (en adelante \"nosotros\", \"nuestro\" o \"la App\") recopila, utiliza y protege tu información personal. Sophia está disponible en iOS a través de la App Store de Apple y en Android a través de Google Play Store. Nos comprometemos a proteger tu privacidad y tratar tus datos de forma transparente. Sophia está publicada por Vik Studios SAS (París, Francia). Contacto: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -897,15 +1009,43 @@
     },
     {
      "t": "p",
-     "text": "Utilizamos RevenueCat para gestionar las suscripciones in-app en iOS y Android. RevenueCat puede recopilar un identificador anónimo de dispositivo para verificar el estado de tu suscripción. No se comparte ningún dato personal identificable. Para más información, consulta la política de privacidad de RevenueCat en su sitio web."
+     "text": "Las suscripciones son gestionadas por RevenueCat, en iOS y Android. RevenueCat recibe tu historial de compras y un identificador anónimo para comprobar el estado de tu suscripción. RevenueCat nunca recibe tus datos de pago."
     },
     {
      "t": "h",
-     "text": "5. Datos analíticos"
+     "text": "5. Estadísticas de uso"
     },
     {
      "t": "p",
-     "text": "La App puede recopilar datos analíticos anónimos proporcionados por Apple (App Analytics) en iOS y por Google (Google Play Console / estadísticas de uso) en Android, para mejorar la experiencia de usuario. Estos datos son agregados y no permiten identificarte. Puedes desactivar el envío en los ajustes del dispositivo: en iPhone (Ajustes > Privacidad y seguridad > Análisis y mejoras) o en Android (Ajustes > Google > Uso y diagnóstico)."
+     "text": "Sophia registra cómo se utiliza la app (pantallas visitadas, cursos y cuestionarios completados, respuestas dadas durante la configuración) para mejorarla. Estas estadísticas se almacenan en nuestros propios servidores (Supabase) y se vinculan a un identificador aleatorio creado para cada instalación y, si has iniciado sesión, a tu cuenta. No se venden ni se utilizan para publicidad. Apple y Google también nos proporcionan estadísticas anónimas y agregadas."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Medición publicitaria con Meta"
+    },
+    {
+     "t": "p",
+     "text": "La versión iOS de Sophia integra el SDK de Meta Platforms para medir la eficacia de nuestros anuncios en Facebook e Instagram. Se transmiten a Meta los siguientes datos:"
+    },
+    {
+     "t": "li",
+     "text": "Un identificador del dispositivo, incluido el identificador de publicidad (IDFA) si lo autorizas"
+    },
+    {
+     "t": "li",
+     "text": "Eventos en la app: instalación, apertura de la app, fin del registro, inicio de la prueba gratuita, suscripción"
+    },
+    {
+     "t": "li",
+     "text": "Datos técnicos del dispositivo (modelo, versión del sistema, idioma, zona horaria, dirección IP)"
+    },
+    {
+     "t": "p",
+     "text": "En iPhone, el rastreo entre apps y sitios web de otras empresas solo se realiza si lo aceptas en la ventana de permiso de Apple. Puedes cambiar de opinión en cualquier momento en Ajustes > Privacidad y seguridad > Rastreo. Tus cursos, tus respuestas y tu progreso nunca se transmiten a Meta."
+    },
+    {
+     "t": "p",
+     "text": "Política de privacidad de Meta: https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -921,7 +1061,7 @@
     },
     {
      "t": "p",
-     "text": "No vendemos, alquilamos ni compartimos datos personales con terceros con fines comerciales o publicitarios. Los únicos datos transmitidos son los necesarios para el funcionamiento de las suscripciones (Apple, Google y RevenueCat) y la sincronización de la cuenta (Supabase)."
+     "text": "No vendemos ni alquilamos tus datos personales. Solo se comparten con los proveedores necesarios para el funcionamiento de la app: Apple y Google (distribución y pago), RevenueCat (suscripciones), Supabase (alojamiento e inicio de sesión) y Meta (medición publicitaria, descrita en la sección 5.1)."
     },
     {
      "t": "h",
@@ -953,7 +1093,7 @@
     },
     {
      "t": "p",
-     "text": "Para ejercerlos, escríbenos a maximilien@vikstudios.com."
+     "text": "Para ejercerlos, escríbenos a support@vikstudios.com."
     },
     {
      "t": "h",
@@ -977,11 +1117,11 @@
     },
     {
      "t": "p",
-     "text": "Conforme a los requisitos de la App Store y de Google Play Store, puedes solicitar la eliminación de tus datos personales. Para ello, envía un correo a maximilien@vikstudios.com. Tu solicitud se tramitará lo antes posible."
+     "text": "Puedes eliminar tu cuenta y los datos asociados desde la app: Ajustes > Cuenta > Eliminar mi cuenta. También puedes escribir a support@vikstudios.com; tu solicitud se tramitará en un plazo máximo de 30 días."
     },
     {
      "t": "p",
-     "text": "Última actualización: agosto de 2026"
+     "text": "Última actualización: diciembre de 2026"
     }
    ],
    "pl": [
@@ -991,7 +1131,7 @@
     },
     {
      "t": "p",
-     "text": "Niniejsza Polityka prywatności opisuje, w jaki sposób Sophia (dalej \"my\", \"nasz\" lub \"Aplikacja\") zbiera, wykorzystuje i chroni Twoje dane osobowe. Sophia jest dostępna na iOS w Apple App Store oraz na Androida w Google Play Store. Zobowiązujemy się chronić Twoją prywatność i przetwarzać dane w sposób przejrzysty."
+     "text": "Niniejsza Polityka prywatności opisuje, w jaki sposób Sophia (dalej \"my\", \"nasz\" lub \"Aplikacja\") zbiera, wykorzystuje i chroni Twoje dane osobowe. Sophia jest dostępna na iOS w Apple App Store oraz na Androida w Google Play Store. Zobowiązujemy się chronić Twoją prywatność i przetwarzać dane w sposób przejrzysty. Wydawcą aplikacji Sophia jest Vik Studios SAS (Paryż, Francja). Kontakt: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -1043,15 +1183,43 @@
     },
     {
      "t": "p",
-     "text": "Korzystamy z RevenueCat do zarządzania subskrypcjami w aplikacji na iOS i Androidzie. RevenueCat może zbierać anonimowy identyfikator urządzenia w celu weryfikacji statusu subskrypcji. Nie są udostępniane żadne dane umożliwiające identyfikację. Więcej informacji znajdziesz w polityce prywatności RevenueCat."
+     "text": "Subskrypcjami na iOS i Androidzie zarządza RevenueCat. RevenueCat otrzymuje historię Twoich zakupów oraz anonimowy identyfikator, aby sprawdzić status subskrypcji. RevenueCat nigdy nie otrzymuje Twoich danych płatniczych."
     },
     {
      "t": "h",
-     "text": "5. Dane analityczne"
+     "text": "5. Statystyki użytkowania"
     },
     {
      "t": "p",
-     "text": "Aplikacja może zbierać anonimowe dane analityczne dostarczane przez Apple (App Analytics) na iOS i Google (Google Play Console / statystyki użycia) na Androidzie, aby ulepszać doświadczenie użytkownika. Dane są zagregowane i nie pozwalają na identyfikację. Udostępnianie możesz wyłączyć w ustawieniach urządzenia: na iPhonie (Ustawienia > Prywatność i ochrona > Analizy i ulepszenia) lub na Androidzie (Ustawienia > Google > Użytkowanie i diagnostyka)."
+     "text": "Sophia rejestruje sposób korzystania z aplikacji (odwiedzane ekrany, ukończone kursy i quizy, odpowiedzi udzielone podczas konfiguracji), aby ją ulepszać. Statystyki te są przechowywane na naszych własnych serwerach (Supabase) i powiązane z losowym identyfikatorem tworzonym dla każdej instalacji oraz, jeśli jesteś zalogowany, z Twoim kontem. Nie są sprzedawane ani wykorzystywane do celów reklamowych. Apple i Google dostarczają nam ponadto anonimowe, zagregowane statystyki."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Pomiar skuteczności reklam z Meta"
+    },
+    {
+     "t": "p",
+     "text": "Wersja Sophii na iOS zawiera SDK firmy Meta Platforms, aby mierzyć skuteczność naszych reklam na Facebooku i Instagramie. Do Meta przekazywane są następujące dane:"
+    },
+    {
+     "t": "li",
+     "text": "Identyfikator urządzenia, w tym identyfikator reklamowy (IDFA), jeśli na to zezwolisz"
+    },
+    {
+     "t": "li",
+     "text": "Zdarzenia w aplikacji: instalacja, otwarcie aplikacji, zakończenie rejestracji, rozpoczęcie bezpłatnego okresu próbnego, subskrypcja"
+    },
+    {
+     "t": "li",
+     "text": "Dane techniczne urządzenia (model, wersja systemu, język, strefa czasowa, adres IP)"
+    },
+    {
+     "t": "p",
+     "text": "Na iPhonie śledzenie w aplikacjach i witrynach innych firm odbywa się tylko wtedy, gdy zaakceptujesz je w oknie uprawnień Apple. Możesz zmienić zdanie w dowolnym momencie w Ustawienia > Prywatność i ochrona > Śledzenie. Twoje kursy, odpowiedzi i postępy nigdy nie są przekazywane do Meta."
+    },
+    {
+     "t": "p",
+     "text": "Polityka prywatności Meta: https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -1067,7 +1235,7 @@
     },
     {
      "t": "p",
-     "text": "Nie sprzedajemy, nie wynajmujemy ani nie udostępniamy danych osobowych stronom trzecim w celach komercyjnych czy reklamowych. Przekazywane są wyłącznie dane niezbędne do działania subskrypcji (Apple, Google, RevenueCat) i synchronizacji konta (Supabase)."
+     "text": "Nie sprzedajemy ani nie wynajmujemy Twoich danych osobowych. Są one udostępniane wyłącznie dostawcom niezbędnym do działania aplikacji: Apple i Google (dystrybucja i płatności), RevenueCat (subskrypcje), Supabase (hosting i logowanie) oraz Meta (pomiar skuteczności reklam, opisany w punkcie 5.1)."
     },
     {
      "t": "h",
@@ -1099,7 +1267,7 @@
     },
     {
      "t": "p",
-     "text": "Aby skorzystać z tych praw, napisz na maximilien@vikstudios.com."
+     "text": "Aby skorzystać z tych praw, napisz na support@vikstudios.com."
     },
     {
      "t": "h",
@@ -1123,11 +1291,11 @@
     },
     {
      "t": "p",
-     "text": "Zgodnie z wymogami App Store i Google Play Store możesz zażądać usunięcia swoich danych osobowych. Wystarczy wysłać e-mail na maximilien@vikstudios.com. Wniosek zostanie rozpatrzony w najkrótszym możliwym terminie."
+     "text": "Możesz usunąć swoje konto i powiązane z nim dane w aplikacji: Ustawienia > Konto > Usuń moje konto. Możesz też napisać na adres support@vikstudios.com; Twoja prośba zostanie rozpatrzona najpóźniej w ciągu 30 dni."
     },
     {
      "t": "p",
-     "text": "Ostatnia aktualizacja: sierpień 2026"
+     "text": "Ostatnia aktualizacja: grudzień 2026"
     }
    ],
    "pt": [
@@ -1137,7 +1305,7 @@
     },
     {
      "t": "p",
-     "text": "Esta Política de Privacidade descreve como a Sophia (doravante \"nós\", \"nosso\" ou \"a Aplicação\") recolhe, utiliza e protege as suas informações pessoais. A Sophia está disponível em iOS através da App Store da Apple e em Android através da Google Play Store. Comprometemo-nos a proteger a sua privacidade e a tratar os seus dados de forma transparente."
+     "text": "Esta Política de Privacidade descreve como a Sophia (doravante \"nós\", \"nosso\" ou \"a Aplicação\") recolhe, utiliza e protege as suas informações pessoais. A Sophia está disponível em iOS através da App Store da Apple e em Android através da Google Play Store. Comprometemo-nos a proteger a sua privacidade e a tratar os seus dados de forma transparente. A Sophia é publicada pela Vik Studios SAS (Paris, França). Contacto: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -1189,15 +1357,43 @@
     },
     {
      "t": "p",
-     "text": "Utilizamos a RevenueCat para gerir subscrições in-app em iOS e Android. A RevenueCat pode recolher um identificador anónimo do dispositivo para verificar o estado da subscrição. Nenhum dado pessoal identificável é partilhado. Para mais informações, consulte a política de privacidade da RevenueCat no respetivo site."
+     "text": "As subscrições são geridas pela RevenueCat, em iOS e Android. A RevenueCat recebe o seu histórico de compras e um identificador anónimo para verificar o estado da sua subscrição. A RevenueCat nunca recebe os seus dados de pagamento."
     },
     {
      "t": "h",
-     "text": "5. Dados analíticos"
+     "text": "5. Estatísticas de utilização"
     },
     {
      "t": "p",
-     "text": "A Aplicação pode recolher dados analíticos anónimos fornecidos pela Apple (App Analytics) em iOS e pela Google (Google Play Console / estatísticas de utilização) em Android, para melhorar a experiência do utilizador. Estes dados são agregados e não permitem identificá-lo. Pode desativar a partilha nas definições do dispositivo: no iPhone (Definições > Privacidade e segurança > Análise e melhorias) ou no Android (Definições > Google > Utilização e diagnóstico)."
+     "text": "A Sophia regista a forma como a app é utilizada (ecrãs visitados, cursos e questionários concluídos, respostas dadas durante a configuração) para a melhorar. Estas estatísticas são guardadas nos nossos próprios servidores (Supabase) e associadas a um identificador aleatório criado para cada instalação e, se tiver sessão iniciada, à sua conta. Não são vendidas nem utilizadas para publicidade. A Apple e a Google fornecem-nos ainda estatísticas anónimas e agregadas."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Medição publicitária com a Meta"
+    },
+    {
+     "t": "p",
+     "text": "A versão iOS da Sophia integra o SDK da Meta Platforms para medir a eficácia dos nossos anúncios no Facebook e no Instagram. São transmitidos à Meta os seguintes dados:"
+    },
+    {
+     "t": "li",
+     "text": "Um identificador do dispositivo, incluindo o identificador de publicidade (IDFA), se o autorizar"
+    },
+    {
+     "t": "li",
+     "text": "Eventos na app: instalação, abertura da app, fim do registo, início do período de avaliação gratuito, subscrição"
+    },
+    {
+     "t": "li",
+     "text": "Dados técnicos do dispositivo (modelo, versão do sistema, idioma, fuso horário, endereço IP)"
+    },
+    {
+     "t": "p",
+     "text": "No iPhone, o seguimento entre apps e sites de outras empresas só ocorre se o aceitar na janela de autorização da Apple. Pode mudar de ideias a qualquer momento em Definições > Privacidade e segurança > Seguimento. Os seus cursos, as suas respostas e o seu progresso nunca são transmitidos à Meta."
+    },
+    {
+     "t": "p",
+     "text": "Política de privacidade da Meta: https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -1213,7 +1409,7 @@
     },
     {
      "t": "p",
-     "text": "Não vendemos, alugamos nem partilhamos dados pessoais com terceiros para fins comerciais ou publicitários. Os únicos dados transmitidos são os necessários ao funcionamento das subscrições (Apple, Google e RevenueCat) e à sincronização da conta (Supabase)."
+     "text": "Não vendemos nem alugamos os seus dados pessoais. São partilhados apenas com os prestadores necessários ao funcionamento da app: Apple e Google (distribuição e pagamento), RevenueCat (subscrições), Supabase (alojamento e início de sessão) e Meta (medição publicitária, descrita na secção 5.1)."
     },
     {
      "t": "h",
@@ -1245,7 +1441,7 @@
     },
     {
      "t": "p",
-     "text": "Para exercer estes direitos, escreva-nos para maximilien@vikstudios.com."
+     "text": "Para exercer estes direitos, escreva-nos para support@vikstudios.com."
     },
     {
      "t": "h",
@@ -1269,11 +1465,11 @@
     },
     {
      "t": "p",
-     "text": "Em conformidade com os requisitos da App Store e da Google Play Store, pode solicitar a eliminação dos seus dados pessoais. Para tal, basta enviar um e-mail para maximilien@vikstudios.com. O seu pedido será tratado com a maior brevidade."
+     "text": "Pode eliminar a sua conta e os dados associados na app: Definições > Conta > Eliminar a minha conta. Pode também escrever para support@vikstudios.com; o seu pedido será tratado no prazo máximo de 30 dias."
     },
     {
      "t": "p",
-     "text": "Última atualização: agosto de 2026"
+     "text": "Última atualização: dezembro de 2026"
     }
    ],
    "nl": [
@@ -1283,7 +1479,7 @@
     },
     {
      "t": "p",
-     "text": "Dit Privacybeleid beschrijft hoe Sophia (hierna \"wij\", \"ons\" of \"de App\") uw persoonsgegevens verzamelt, gebruikt en beschermt. Sophia is beschikbaar op iOS via de Apple App Store en op Android via de Google Play Store. Wij zetten ons in om uw privacy te beschermen en uw gegevens transparant te verwerken."
+     "text": "Dit Privacybeleid beschrijft hoe Sophia (hierna \"wij\", \"ons\" of \"de App\") uw persoonsgegevens verzamelt, gebruikt en beschermt. Sophia is beschikbaar op iOS via de Apple App Store en op Android via de Google Play Store. Wij zetten ons in om uw privacy te beschermen en uw gegevens transparant te verwerken. Sophia wordt uitgegeven door Vik Studios SAS (Parijs, Frankrijk). Contact: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -1335,15 +1531,43 @@
     },
     {
      "t": "p",
-     "text": "Wij gebruiken RevenueCat om in-app-abonnementen op iOS en Android te beheren. RevenueCat kan een anonieme apparaat-ID verzamelen om uw abonnementsstatus te controleren. Er worden geen identificeerbare persoonsgegevens gedeeld. Zie voor meer informatie het privacybeleid van RevenueCat op hun website."
+     "text": "Abonnementen worden op iOS en Android beheerd door RevenueCat. RevenueCat ontvangt je aankoopgeschiedenis en een anonieme identificatiecode om de status van je abonnement te controleren. RevenueCat ontvangt nooit je betaalgegevens."
     },
     {
      "t": "h",
-     "text": "5. Analysegegevens"
+     "text": "5. Gebruiksstatistieken"
     },
     {
      "t": "p",
-     "text": "De App kan anonieme analysegegevens verzamelen die door Apple (App Analytics) op iOS en door Google (Google Play Console / gebruiksstatistieken) op Android worden geleverd, om de gebruikerservaring te verbeteren. Deze gegevens zijn geaggregeerd en maken u niet persoonlijk identificeerbaar. U kunt het delen uitschakelen in uw apparaatinstellingen: op iPhone (Instellingen > Privacy en beveiliging > Analyse en verbeteringen) of op Android (Instellingen > Google > Gebruik en diagnostiek)."
+     "text": "Sophia registreert hoe de app wordt gebruikt (bekeken schermen, voltooide lessen en quizzen, antwoorden tijdens de configuratie) om de app te verbeteren. Deze statistieken worden opgeslagen op onze eigen servers (Supabase) en gekoppeld aan een willekeurige identificatiecode die voor elke installatie wordt aangemaakt en, als je bent ingelogd, aan je account. Ze worden niet verkocht en niet voor reclame gebruikt. Apple en Google leveren ons daarnaast anonieme, geaggregeerde statistieken."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Advertentiemeting met Meta"
+    },
+    {
+     "t": "p",
+     "text": "De iOS-versie van Sophia bevat de SDK van Meta Platforms om de effectiviteit van onze advertenties op Facebook en Instagram te meten. De volgende gegevens worden naar Meta verzonden:"
+    },
+    {
+     "t": "li",
+     "text": "Een apparaat-ID, inclusief de reclame-ID (IDFA) als je dit toestaat"
+    },
+    {
+     "t": "li",
+     "text": "Gebeurtenissen in de app: installatie, openen van de app, einde van de registratie, start van een gratis proefperiode, abonnement"
+    },
+    {
+     "t": "li",
+     "text": "Technische gegevens van het apparaat (model, systeemversie, taal, tijdzone, IP-adres)"
+    },
+    {
+     "t": "p",
+     "text": "Op de iPhone vindt tracking tussen apps en websites van andere bedrijven alleen plaats als je dit accepteert in het toestemmingsvenster van Apple. Je kunt je keuze op elk moment wijzigen in Instellingen > Privacy en beveiliging > Tracking. Je lessen, je antwoorden en je voortgang worden nooit naar Meta verzonden."
+    },
+    {
+     "t": "p",
+     "text": "Privacybeleid van Meta: https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -1359,7 +1583,7 @@
     },
     {
      "t": "p",
-     "text": "Wij verkopen, verhuren of delen geen persoonsgegevens met derden voor commerciële of reclamedoeleinden. De enige verzonden gegevens zijn die welke nodig zijn voor abonnementen (Apple, Google en RevenueCat) en accountsynchronisatie (Supabase)."
+     "text": "We verkopen of verhuren je persoonsgegevens niet. Ze worden alleen gedeeld met de dienstverleners die nodig zijn om de app te laten werken: Apple en Google (distributie en betaling), RevenueCat (abonnementen), Supabase (hosting en inloggen) en Meta (advertentiemeting, beschreven in sectie 5.1)."
     },
     {
      "t": "h",
@@ -1391,7 +1615,7 @@
     },
     {
      "t": "p",
-     "text": "Om deze rechten uit te oefenen, schrijf naar maximilien@vikstudios.com."
+     "text": "Om deze rechten uit te oefenen, schrijf naar support@vikstudios.com."
     },
     {
      "t": "h",
@@ -1415,11 +1639,11 @@
     },
     {
      "t": "p",
-     "text": "Conform de vereisten van de App Store en de Google Play Store kunt u verwijdering van uw persoonsgegevens vragen. Stuur hiervoor een e-mail naar maximilien@vikstudios.com. Uw verzoek wordt zo snel mogelijk behandeld."
+     "text": "Je kunt je account en de bijbehorende gegevens verwijderen in de app: Instellingen > Account > Mijn account verwijderen. Je kunt ook schrijven naar support@vikstudios.com; je verzoek wordt uiterlijk binnen 30 dagen verwerkt."
     },
     {
      "t": "p",
-     "text": "Laatst bijgewerkt: augustus 2026"
+     "text": "Laatst bijgewerkt: december 2026"
     }
    ],
    "bg": [
@@ -1429,7 +1653,7 @@
     },
     {
      "t": "p",
-     "text": "Настоящата Политика за поверителност описва как Sophia (наричана по-долу \"ние\", \"наш\" или \"Приложението\") събира, използва и защитава вашата лична информация. Sophia е достъпна за iOS чрез Apple App Store и за Android чрез Google Play Store. Ангажираме се да защитаваме вашата поверителност и да обработваме данните ви прозрачно."
+     "text": "Настоящата Политика за поверителност описва как Sophia (наричана по-долу \"ние\", \"наш\" или \"Приложението\") събира, използва и защитава вашата лична информация. Sophia е достъпна за iOS чрез Apple App Store и за Android чрез Google Play Store. Ангажираме се да защитаваме вашата поверителност и да обработваме данните ви прозрачно. Sophia се издава от Vik Studios SAS (Париж, Франция). Контакт: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -1481,15 +1705,43 @@
     },
     {
      "t": "p",
-     "text": "Използваме RevenueCat за управление на абонаментите в приложението на iOS и Android. RevenueCat може да събира анонимен идентификатор на устройството, за да провери статуса на абонамента. Не се споделят лични данни за идентификация. За повече информация вижте политиката за поверителност на RevenueCat."
+     "text": "Абонаментите се управляват от RevenueCat, на iOS и Android. RevenueCat получава историята на вашите покупки и анонимен идентификатор, за да провери статуса на абонамента ви. RevenueCat никога не получава вашите платежни данни."
     },
     {
      "t": "h",
-     "text": "5. Аналитични данни"
+     "text": "5. Статистика за използването"
     },
     {
      "t": "p",
-     "text": "Приложението може да събира анонимни аналитични данни, предоставени от Apple (App Analytics) на iOS и от Google (Google Play Console / статистика за използване) на Android, за да подобри потребителското изживяване. Данните са обобщени и не позволяват идентифициране. Можете да изключите споделянето в настройките на устройството: на iPhone (Настройки > Поверителност и сигурност > Анализи и подобрения) или на Android (Настройки > Google > Използване и диагностика)."
+     "text": "Sophia записва как се използва приложението (посетени екрани, завършени курсове и тестове, отговори при настройката), за да го подобрява. Тези статистики се съхраняват на нашите собствени сървъри (Supabase) и са свързани със случаен идентификатор, създаден за всяка инсталация, и, ако сте влезли в профила си, с вашия акаунт. Те не се продават и не се използват за реклама. Apple и Google също ни предоставят анонимни, обобщени статистики."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Измерване на рекламите с Meta"
+    },
+    {
+     "t": "p",
+     "text": "Версията на Sophia за iOS включва SDK на Meta Platforms, за да измерва ефективността на нашите реклами във Facebook и Instagram. На Meta се предават следните данни:"
+    },
+    {
+     "t": "li",
+     "text": "Идентификатор на устройството, включително рекламният идентификатор (IDFA), ако разрешите"
+    },
+    {
+     "t": "li",
+     "text": "Събития в приложението: инсталиране, отваряне на приложението, завършване на регистрацията, начало на безплатен пробен период, абонамент"
+    },
+    {
+     "t": "li",
+     "text": "Технически данни за устройството (модел, версия на системата, език, часова зона, IP адрес)"
+    },
+    {
+     "t": "p",
+     "text": "На iPhone проследяването между приложения и уебсайтове на други компании се извършва само ако го приемете в прозореца за разрешение на Apple. Можете да промените решението си по всяко време в Настройки > Поверителност и сигурност > Проследяване. Вашите курсове, отговори и напредък никога не се предават на Meta."
+    },
+    {
+     "t": "p",
+     "text": "Политика за поверителност на Meta: https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -1505,7 +1757,7 @@
     },
     {
      "t": "p",
-     "text": "Не продаваме, не отдаваме под наем и не споделяме лични данни с трети страни за търговски или рекламни цели. Предават се само данните, необходими за работата на абонаментите (Apple, Google и RevenueCat) и синхронизацията на профила (Supabase)."
+     "text": "Не продаваме и не отдаваме под наем вашите лични данни. Те се споделят само с доставчиците, необходими за работата на приложението: Apple и Google (разпространение и плащане), RevenueCat (абонаменти), Supabase (хостинг и вход) и Meta (измерване на рекламите, описано в раздел 5.1)."
     },
     {
      "t": "h",
@@ -1537,7 +1789,7 @@
     },
     {
      "t": "p",
-     "text": "За да упражните тези права, пишете ни на maximilien@vikstudios.com."
+     "text": "За да упражните тези права, пишете ни на support@vikstudios.com."
     },
     {
      "t": "h",
@@ -1561,11 +1813,11 @@
     },
     {
      "t": "p",
-     "text": "В съответствие с изискванията на App Store и Google Play Store можете да поискате изтриване на личните си данни. За целта изпратете имейл на maximilien@vikstudios.com. Заявката ви ще бъде обработена възможно най-бързо."
+     "text": "Можете да изтриете акаунта си и свързаните с него данни от приложението: Настройки > Акаунт > Изтриване на моя акаунт. Можете също да пишете на support@vikstudios.com; заявката ви ще бъде обработена най-късно в рамките на 30 дни."
     },
     {
      "t": "p",
-     "text": "Последна актуализация: август 2026 г."
+     "text": "Последна актуализация: декември 2026 г."
     }
    ],
    "tr": [
@@ -1575,7 +1827,7 @@
     },
     {
      "t": "p",
-     "text": "Bu Gizlilik Politikası, Sophia'nın (bundan sonra \"biz\", \"bizim\" veya \"Uygulama\") kişisel bilgilerinizi nasıl topladığını, kullandığını ve koruduğunu açıklar. Sophia, iOS'ta Apple App Store ve Android'de Google Play Store üzerinden sunulmaktadır. Gizliliğinizi korumayı ve verilerinizi şeffaf biçimde işlemeyi taahhüt ediyoruz."
+     "text": "Bu Gizlilik Politikası, Sophia'nın (bundan sonra \"biz\", \"bizim\" veya \"Uygulama\") kişisel bilgilerinizi nasıl topladığını, kullandığını ve koruduğunu açıklar. Sophia, iOS'ta Apple App Store ve Android'de Google Play Store üzerinden sunulmaktadır. Gizliliğinizi korumayı ve verilerinizi şeffaf biçimde işlemeyi taahhüt ediyoruz. Sophia, Vik Studios SAS (Paris, Fransa) tarafından yayımlanmaktadır. İletişim: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -1627,15 +1879,43 @@
     },
     {
      "t": "p",
-     "text": "Uygulama içi abonelikleri iOS ve Android'de yönetmek için RevenueCat kullanıyoruz. RevenueCat, abonelik durumunuzu doğrulamak için anonim bir cihaz tanımlayıcısı toplayabilir. Kimliği belirlenebilir hiçbir kişisel veri paylaşılmaz. Daha fazla bilgi için RevenueCat'in gizlilik politikasına bakın."
+     "text": "Abonelikler iOS ve Android'de RevenueCat tarafından yönetilir. RevenueCat, abonelik durumunuzu doğrulamak için satın alma geçmişinizi ve anonim bir tanımlayıcıyı alır. RevenueCat ödeme bilgilerinizi hiçbir zaman almaz."
     },
     {
      "t": "h",
-     "text": "5. Analitik veriler"
+     "text": "5. Kullanım istatistikleri"
     },
     {
      "t": "p",
-     "text": "Uygulama, kullanıcı deneyimini iyileştirmek amacıyla iOS'ta Apple (App Analytics) ve Android'de Google (Google Play Console / kullanım istatistikleri) tarafından sağlanan anonim analitik verileri toplayabilir. Bu veriler toplu haldedir ve sizi kişisel olarak tanımlamaz. Paylaşımı cihaz ayarlarından kapatabilirsiniz: iPhone'da (Ayarlar > Gizlilik ve Güvenlik > Analiz ve İyileştirmeler) veya Android'de (Ayarlar > Google > Kullanım ve tanılama)."
+     "text": "Sophia, uygulamayı geliştirmek için nasıl kullanıldığını (görüntülenen ekranlar, tamamlanan dersler ve testler, kurulum sırasında verilen yanıtlar) kaydeder. Bu istatistikler kendi sunucularımızda (Supabase) saklanır ve her kurulum için oluşturulan rastgele bir tanımlayıcıya, oturum açtıysanız hesabınıza bağlanır. Satılmaz ve reklam amacıyla kullanılmaz. Apple ve Google da bize anonim ve toplu istatistikler sağlar."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Meta ile reklam ölçümü"
+    },
+    {
+     "t": "p",
+     "text": "Sophia'nın iOS sürümü, Facebook ve Instagram'daki reklamlarımızın etkinliğini ölçmek için Meta Platforms SDK'sını içerir. Meta'ya şu veriler iletilir:"
+    },
+    {
+     "t": "li",
+     "text": "İzin verirseniz reklam tanımlayıcısı (IDFA) dahil olmak üzere bir cihaz tanımlayıcısı"
+    },
+    {
+     "t": "li",
+     "text": "Uygulama içi olaylar: yükleme, uygulamanın açılması, kaydın tamamlanması, ücretsiz denemenin başlaması, abonelik"
+    },
+    {
+     "t": "li",
+     "text": "Cihaza ilişkin teknik veriler (model, sistem sürümü, dil, saat dilimi, IP adresi)"
+    },
+    {
+     "t": "p",
+     "text": "iPhone'da, diğer şirketlerin uygulamaları ve web siteleri arasında izleme yalnızca Apple'ın izin penceresinde kabul ederseniz gerçekleşir. Kararınızı istediğiniz zaman Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden değiştirebilirsiniz. Dersleriniz, yanıtlarınız ve ilerlemeniz hiçbir zaman Meta'ya iletilmez."
+    },
+    {
+     "t": "p",
+     "text": "Meta gizlilik politikası: https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -1651,7 +1931,7 @@
     },
     {
      "t": "p",
-     "text": "Kişisel verileri ticari veya reklam amaçlı olarak üçüncü taraflarla satmıyor, kiralamıyor veya paylaşmıyoruz. Yalnızca aboneliklerin çalışması (Apple, Google ve RevenueCat) ve hesap senkronizasyonu (Supabase) için gerekli veriler aktarılır."
+     "text": "Kişisel verilerinizi satmıyor veya kiralamıyoruz. Veriler yalnızca uygulamanın çalışması için gerekli sağlayıcılarla paylaşılır: Apple ve Google (dağıtım ve ödeme), RevenueCat (abonelikler), Supabase (barındırma ve oturum açma) ve Meta (5.1. bölümde açıklanan reklam ölçümü)."
     },
     {
      "t": "h",
@@ -1683,7 +1963,7 @@
     },
     {
      "t": "p",
-     "text": "Bu hakları kullanmak için maximilien@vikstudios.com adresine yazın."
+     "text": "Bu hakları kullanmak için support@vikstudios.com adresine yazın."
     },
     {
      "t": "h",
@@ -1707,11 +1987,11 @@
     },
     {
      "t": "p",
-     "text": "App Store ve Google Play Store gerekliliklerine uygun olarak kişisel verilerinizin silinmesini talep edebilirsiniz. Bunun için maximilien@vikstudios.com adresine bir e-posta göndermeniz yeterlidir. Talebiniz en kısa sürede işleme alınacaktır."
+     "text": "Hesabınızı ve ilgili verileri uygulamadan silebilirsiniz: Ayarlar > Hesap > Hesabımı sil. Ayrıca support@vikstudios.com adresine yazabilirsiniz; talebiniz en geç 30 gün içinde işleme alınır."
     },
     {
      "t": "p",
-     "text": "Son güncelleme: Ağustos 2026"
+     "text": "Son güncelleme: Aralık 2026"
     }
    ],
    "sv": [
@@ -1721,7 +2001,7 @@
     },
     {
      "t": "p",
-     "text": "Denna integritetspolicy beskriver hur Sophia (nedan \"vi\", \"vår\" eller \"Appen\") samlar in, använder och skyddar dina personuppgifter. Sophia finns för iOS via Apple App Store och för Android via Google Play Store. Vi åtar oss att skydda din integritet och behandla dina uppgifter transparent."
+     "text": "Denna integritetspolicy beskriver hur Sophia (nedan \"vi\", \"vår\" eller \"Appen\") samlar in, använder och skyddar dina personuppgifter. Sophia finns för iOS via Apple App Store och för Android via Google Play Store. Vi åtar oss att skydda din integritet och behandla dina uppgifter transparent. Sophia ges ut av Vik Studios SAS (Paris, Frankrike). Kontakt: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -1773,15 +2053,43 @@
     },
     {
      "t": "p",
-     "text": "Vi använder RevenueCat för att hantera prenumerationer i appen på iOS och Android. RevenueCat kan samla in en anonym enhetsidentifierare för att verifiera din prenumerationsstatus. Inga identifierbara personuppgifter delas. Mer information finns i RevenueCats integritetspolicy."
+     "text": "Prenumerationer hanteras av RevenueCat, på iOS och Android. RevenueCat tar emot din köphistorik och en anonym identifierare för att kontrollera status för din prenumeration. RevenueCat får aldrig dina betalningsuppgifter."
     },
     {
      "t": "h",
-     "text": "5. Analysdata"
+     "text": "5. Användningsstatistik"
     },
     {
      "t": "p",
-     "text": "Appen kan samla in anonym analysdata som tillhandahålls av Apple (App Analytics) på iOS och av Google (Google Play Console / användningsstatistik) på Android, för att förbättra användarupplevelsen. Uppgifterna är aggregerade och kan inte identifiera dig personligen. Du kan stänga av delningen i enhetens inställningar: på iPhone (Inställningar > Integritet och säkerhet > Analys och förbättringar) eller på Android (Inställningar > Google > Användning och diagnostik)."
+     "text": "Sophia registrerar hur appen används (visade skärmar, avslutade kurser och quiz, svar som ges under konfigurationen) för att förbättra den. Statistiken lagras på våra egna servrar (Supabase) och kopplas till en slumpmässig identifierare som skapas för varje installation och, om du är inloggad, till ditt konto. Den säljs inte och används inte för reklam. Apple och Google förser oss dessutom med anonym, aggregerad statistik."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Annonsmätning med Meta"
+    },
+    {
+     "t": "p",
+     "text": "iOS-versionen av Sophia innehåller SDK från Meta Platforms för att mäta effekten av våra annonser på Facebook och Instagram. Följande uppgifter skickas till Meta:"
+    },
+    {
+     "t": "li",
+     "text": "En enhetsidentifierare, inklusive annonsidentifieraren (IDFA) om du tillåter det"
+    },
+    {
+     "t": "li",
+     "text": "Händelser i appen: installation, öppning av appen, slutförd registrering, start av gratis provperiod, prenumeration"
+    },
+    {
+     "t": "li",
+     "text": "Tekniska uppgifter om enheten (modell, systemversion, språk, tidszon, IP-adress)"
+    },
+    {
+     "t": "p",
+     "text": "På iPhone sker spårning mellan andra företags appar och webbplatser endast om du godkänner det i Apples behörighetsfönster. Du kan ändra dig när som helst i Inställningar > Integritet och säkerhet > Spårning. Dina kurser, dina svar och dina framsteg skickas aldrig till Meta."
+    },
+    {
+     "t": "p",
+     "text": "Metas integritetspolicy: https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -1797,7 +2105,7 @@
     },
     {
      "t": "p",
-     "text": "Vi säljer, hyr ut eller delar inga personuppgifter med tredje part för kommersiella ändamål eller reklamändamål. De enda uppgifter som överförs är de som krävs för prenumerationer (Apple, Google och RevenueCat) och kontosynkronisering (Supabase)."
+     "text": "Vi säljer eller hyr inte ut dina personuppgifter. De delas endast med de leverantörer som behövs för att appen ska fungera: Apple och Google (distribution och betalning), RevenueCat (prenumerationer), Supabase (hosting och inloggning) och Meta (annonsmätning, som beskrivs i avsnitt 5.1)."
     },
     {
      "t": "h",
@@ -1829,7 +2137,7 @@
     },
     {
      "t": "p",
-     "text": "För att utöva dessa rättigheter, skriv till maximilien@vikstudios.com."
+     "text": "För att utöva dessa rättigheter, skriv till support@vikstudios.com."
     },
     {
      "t": "h",
@@ -1853,11 +2161,11 @@
     },
     {
      "t": "p",
-     "text": "I enlighet med kraven från App Store och Google Play Store kan du begära radering av dina personuppgifter. Skicka helt enkelt ett e-postmeddelande till maximilien@vikstudios.com. Din begäran behandlas så snart som möjligt."
+     "text": "Du kan radera ditt konto och tillhörande uppgifter i appen: Inställningar > Konto > Radera mitt konto. Du kan också skriva till support@vikstudios.com; din begäran behandlas senast inom 30 dagar."
     },
     {
      "t": "p",
-     "text": "Senast uppdaterad: augusti 2026"
+     "text": "Senast uppdaterad: december 2026"
     }
    ],
    "el": [
@@ -1867,7 +2175,7 @@
     },
     {
      "t": "p",
-     "text": "Η παρούσα Πολιτική Απορρήτου περιγράφει πώς η Sophia (εφεξής \"εμείς\", \"μας\" ή \"η Εφαρμογή\") συλλέγει, χρησιμοποιεί και προστατεύει τα προσωπικά σας δεδομένα. Η Sophia διατίθεται σε iOS μέσω του Apple App Store και σε Android μέσω του Google Play Store. Δεσμευόμαστε να προστατεύουμε το απόρρητό σας και να επεξεργαζόμαστε τα δεδομένα σας με διαφάνεια."
+     "text": "Η παρούσα Πολιτική Απορρήτου περιγράφει πώς η Sophia (εφεξής \"εμείς\", \"μας\" ή \"η Εφαρμογή\") συλλέγει, χρησιμοποιεί και προστατεύει τα προσωπικά σας δεδομένα. Η Sophia διατίθεται σε iOS μέσω του Apple App Store και σε Android μέσω του Google Play Store. Δεσμευόμαστε να προστατεύουμε το απόρρητό σας και να επεξεργαζόμαστε τα δεδομένα σας με διαφάνεια. Η Sophia εκδίδεται από τη Vik Studios SAS (Παρίσι, Γαλλία). Επικοινωνία: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -1919,15 +2227,43 @@
     },
     {
      "t": "p",
-     "text": "Χρησιμοποιούμε το RevenueCat για τη διαχείριση των συνδρομών εντός εφαρμογής σε iOS και Android. Το RevenueCat ενδέχεται να συλλέγει ανώνυμο αναγνωριστικό συσκευής για την επαλήθευση της συνδρομής σας. Δεν κοινοποιούνται δεδομένα που επιτρέπουν την ταυτοποίησή σας. Για περισσότερες πληροφορίες, δείτε την πολιτική απορρήτου του RevenueCat."
+     "text": "Οι συνδρομές διαχειρίζονται από τη RevenueCat, σε iOS και Android. Η RevenueCat λαμβάνει το ιστορικό των αγορών σας και ένα ανώνυμο αναγνωριστικό για να ελέγχει την κατάσταση της συνδρομής σας. Η RevenueCat δεν λαμβάνει ποτέ τα στοιχεία πληρωμής σας."
     },
     {
      "t": "h",
-     "text": "5. Αναλυτικά δεδομένα"
+     "text": "5. Στατιστικά χρήσης"
     },
     {
      "t": "p",
-     "text": "Η Εφαρμογή ενδέχεται να συλλέγει ανώνυμα αναλυτικά δεδομένα που παρέχονται από την Apple (App Analytics) σε iOS και από την Google (Google Play Console / στατιστικά χρήσης) σε Android, με σκοπό τη βελτίωση της εμπειρίας χρήστη. Τα δεδομένα είναι συγκεντρωτικά και δεν επιτρέπουν την ταυτοποίησή σας. Μπορείτε να απενεργοποιήσετε την κοινοποίηση στις ρυθμίσεις της συσκευής: σε iPhone (Ρυθμίσεις > Απόρρητο και ασφάλεια > Αναλύσεις και βελτιώσεις) ή σε Android (Ρυθμίσεις > Google > Χρήση και διαγνωστικά)."
+     "text": "Η Sophia καταγράφει πώς χρησιμοποιείται η εφαρμογή (οθόνες που προβλήθηκαν, μαθήματα και κουίζ που ολοκληρώθηκαν, απαντήσεις κατά τη ρύθμιση) για να τη βελτιώνει. Αυτά τα στατιστικά αποθηκεύονται στους δικούς μας διακομιστές (Supabase) και συνδέονται με ένα τυχαίο αναγνωριστικό που δημιουργείται για κάθε εγκατάσταση και, αν έχετε συνδεθεί, με τον λογαριασμό σας. Δεν πωλούνται ούτε χρησιμοποιούνται για διαφήμιση. Η Apple και η Google μάς παρέχουν επίσης ανώνυμα, συγκεντρωτικά στατιστικά."
+    },
+    {
+     "t": "h",
+     "text": "5.1. Μέτρηση διαφημίσεων με τη Meta"
+    },
+    {
+     "t": "p",
+     "text": "Η έκδοση iOS της Sophia ενσωματώνει το SDK της Meta Platforms για τη μέτρηση της αποτελεσματικότητας των διαφημίσεών μας στο Facebook και το Instagram. Στη Meta διαβιβάζονται τα ακόλουθα δεδομένα:"
+    },
+    {
+     "t": "li",
+     "text": "Ένα αναγνωριστικό συσκευής, συμπεριλαμβανομένου του αναγνωριστικού διαφήμισης (IDFA) αν το επιτρέψετε"
+    },
+    {
+     "t": "li",
+     "text": "Συμβάντα στην εφαρμογή: εγκατάσταση, άνοιγμα της εφαρμογής, ολοκλήρωση εγγραφής, έναρξη δωρεάν δοκιμής, συνδρομή"
+    },
+    {
+     "t": "li",
+     "text": "Τεχνικά δεδομένα της συσκευής (μοντέλο, έκδοση συστήματος, γλώσσα, ζώνη ώρας, διεύθυνση IP)"
+    },
+    {
+     "t": "p",
+     "text": "Στο iPhone, η παρακολούθηση μεταξύ εφαρμογών και ιστότοπων άλλων εταιρειών γίνεται μόνο αν την αποδεχθείτε στο παράθυρο άδειας της Apple. Μπορείτε να αλλάξετε γνώμη ανά πάσα στιγμή στις Ρυθμίσεις > Απόρρητο και ασφάλεια > Παρακολούθηση. Τα μαθήματα, οι απαντήσεις και η πρόοδός σας δεν διαβιβάζονται ποτέ στη Meta."
+    },
+    {
+     "t": "p",
+     "text": "Πολιτική απορρήτου της Meta: https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
@@ -1943,7 +2279,7 @@
     },
     {
      "t": "p",
-     "text": "Δεν πωλούμε, δεν ενοικιάζουμε και δεν κοινοποιούμε προσωπικά δεδομένα σε τρίτους για εμπορικούς ή διαφημιστικούς σκοπούς. Τα μόνα δεδομένα που διαβιβάζονται είναι όσα απαιτούνται για τη λειτουργία των συνδρομών (Apple, Google και RevenueCat) και τον συγχρονισμό του λογαριασμού (Supabase)."
+     "text": "Δεν πωλούμε ούτε ενοικιάζουμε τα προσωπικά σας δεδομένα. Κοινοποιούνται μόνο στους παρόχους που είναι απαραίτητοι για τη λειτουργία της εφαρμογής: Apple και Google (διανομή και πληρωμή), RevenueCat (συνδρομές), Supabase (φιλοξενία και σύνδεση) και Meta (μέτρηση διαφημίσεων, όπως περιγράφεται στην ενότητα 5.1)."
     },
     {
      "t": "h",
@@ -1975,7 +2311,7 @@
     },
     {
      "t": "p",
-     "text": "Για να ασκήσετε αυτά τα δικαιώματα, γράψτε μας στο maximilien@vikstudios.com."
+     "text": "Για να ασκήσετε αυτά τα δικαιώματα, γράψτε μας στο support@vikstudios.com."
     },
     {
      "t": "h",
@@ -1999,14 +2335,15 @@
     },
     {
      "t": "p",
-     "text": "Σύμφωνα με τις απαιτήσεις του App Store και του Google Play Store, μπορείτε να ζητήσετε τη διαγραφή των προσωπικών σας δεδομένων. Αρκεί να στείλετε email στο maximilien@vikstudios.com. Το αίτημά σας θα διεκπεραιωθεί το συντομότερο δυνατό."
+     "text": "Μπορείτε να διαγράψετε τον λογαριασμό σας και τα σχετικά δεδομένα από την εφαρμογή: Ρυθμίσεις > Λογαριασμός > Διαγραφή του λογαριασμού μου. Μπορείτε επίσης να γράψετε στο support@vikstudios.com· το αίτημά σας θα διεκπεραιωθεί το αργότερο εντός 30 ημερών."
     },
     {
      "t": "p",
-     "text": "Τελευταία ενημέρωση: Αύγουστος 2026"
+     "text": "Τελευταία ενημέρωση: Δεκέμβριος 2026"
     }
    ]
-  }
+  },
+  "contact": "support@vikstudios.com"
  },
  "micabo": {
   "name": "Micabo",
@@ -2282,32 +2619,52 @@
  },
  "artura": {
   "name": "Artura",
-  "heading": "Politique de confidentialité",
+  "heading": "Privacy Policy",
   "languages": {
    "fr": [
     {
      "t": "h",
-     "text": "1. Données collectées"
+     "text": "1. Éditeur"
     },
     {
      "t": "p",
-     "text": "Artura collecte uniquement les informations strictement nécessaires au fonctionnement du service : prénom saisi à l'onboarding, artistes préférés, œuvres collectées et favoris. Ces données sont stockées localement sur votre appareil."
+     "text": "Artura est une application éditée par Vik Studios SAS (Paris, France). Contact : support@vikstudios.com"
     },
     {
      "t": "h",
-     "text": "2. Photos et caméra"
+     "text": "2. Données collectées"
     },
     {
      "t": "p",
-     "text": "L'accès à la caméra est utilisé exclusivement pour scanner des œuvres d'art. Les images capturées sont traitées sur l'appareil et, le cas échéant, envoyées de façon temporaire à notre service de reconnaissance pour identifier l'œuvre. Elles ne sont pas conservées sur nos serveurs."
+     "text": "Artura collecte uniquement les informations nécessaires au fonctionnement du service :"
+    },
+    {
+     "t": "li",
+     "text": "Le prénom que vous indiquez, le cas échéant"
+    },
+    {
+     "t": "li",
+     "text": "Vos réponses lors de la configuration de l'app (par exemple vos artistes et mouvements préférés)"
+    },
+    {
+     "t": "li",
+     "text": "Votre progression : leçons suivies, résultats aux quiz, œuvres collectées, favoris, série de jours"
+    },
+    {
+     "t": "li",
+     "text": "Vos réglages (langue, heure du rappel, widget)"
+    },
+    {
+     "t": "p",
+     "text": "Ces données sont stockées sur votre appareil."
     },
     {
      "t": "h",
-     "text": "3. Localisation"
+     "text": "3. Compte"
     },
     {
      "t": "p",
-     "text": "Si vous l'autorisez, votre position approximative est utilisée pour vous indiquer les musées proches d'une œuvre. La localisation n'est jamais enregistrée ni transmise à des tiers."
+     "text": "Artura s'utilise sans compte. Vous pouvez, si vous le souhaitez, vous connecter avec Apple ou Google pour sauvegarder votre progression et la retrouver sur un autre appareil. Dans ce cas, votre adresse e-mail et un identifiant unique sont associés à votre compte, et votre progression est sauvegardée sur nos serveurs (Supabase)."
     },
     {
      "t": "h",
@@ -2315,7 +2672,7 @@
     },
     {
      "t": "p",
-     "text": "Les paiements sont gérés par Apple via l'App Store. Nous utilisons RevenueCat pour vérifier l'état de votre abonnement. Aucun moyen de paiement n'est conservé par Artura."
+     "text": "Les paiements sont gérés par Apple via l'App Store. Les abonnements sont gérés par RevenueCat, qui reçoit l'historique de vos achats et un identifiant anonyme afin de vérifier l'état de votre abonnement. RevenueCat reçoit également l'identifiant anonyme attribué par Meta et des identifiants de l'appareil, afin de signaler à Meta les renouvellements et les conversions d'essai. Aucun moyen de paiement n'est conservé par Artura."
     },
     {
      "t": "h",
@@ -2323,35 +2680,79 @@
     },
     {
      "t": "p",
-     "text": "Nous pouvons collecter des statistiques anonymes (nombre d'œuvres scannées, écrans visités) pour améliorer l'application. Ces données ne permettent pas de vous identifier."
+     "text": "Nous enregistrons des statistiques d'usage anonymes (écrans visités, leçons commencées et terminées, étapes de la configuration, achats) pour améliorer l'application. Elles sont rattachées à un identifiant aléatoire créé pour chaque installation, sans nom, sans e-mail et sans lien avec votre compte Apple ou Google. Elles sont stockées sur nos propres serveurs et ne sont ni vendues ni utilisées pour de la publicité."
     },
     {
      "t": "h",
-     "text": "6. Partage des données"
+     "text": "6. Mesure publicitaire avec Meta"
     },
     {
      "t": "p",
-     "text": "Nous ne vendons ni ne louons vos données. Les seuls prestataires impliqués sont Apple (distribution, paiement), RevenueCat (gestion des abonnements) et notre service d'IA pour la reconnaissance d'œuvres."
+     "text": "Artura intègre le SDK de Meta Platforms pour mesurer l'efficacité de nos publicités sur Facebook et Instagram. Les données suivantes sont transmises à Meta :"
     },
     {
-     "t": "h",
-     "text": "7. Vos droits"
+     "t": "li",
+     "text": "Un identifiant de l'appareil, dont l'identifiant publicitaire (IDFA) si vous l'autorisez"
+    },
+    {
+     "t": "li",
+     "text": "Des événements dans l'app : installation, ouverture de l'app, fin de l'inscription, début d'essai gratuit, abonnement"
+    },
+    {
+     "t": "li",
+     "text": "Des données techniques de l'appareil (modèle, version du système, langue, fuseau horaire, adresse IP)"
     },
     {
      "t": "p",
-     "text": "Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression de vos données. Vous pouvez supprimer toutes les données locales en désinstallant l'application ou en réinitialisant votre profil depuis l'écran Profil."
-    },
-    {
-     "t": "h",
-     "text": "8. Sécurité"
+     "text": "Sur iPhone, le suivi entre les apps et sites d'autres sociétés n'a lieu que si vous l'acceptez dans la fenêtre d'autorisation d'Apple. Vous pouvez changer d'avis à tout moment dans Réglages > Confidentialité et sécurité > Suivi. Vos leçons, vos réponses et votre progression ne sont jamais transmis à Meta."
     },
     {
      "t": "p",
-     "text": "Les communications avec nos services s'effectuent en HTTPS. Les clés sensibles ne sont jamais embarquées en clair dans le code client."
+     "text": "Politique de confidentialité de Meta : https://www.facebook.com/privacy/policy/"
     },
     {
      "t": "h",
-     "text": "9. Enfants"
+     "text": "7. Notifications"
+    },
+    {
+     "t": "p",
+     "text": "Si vous les autorisez, Artura vous envoie les rappels que vous avez réglés. Ils sont programmés sur votre appareil."
+    },
+    {
+     "t": "h",
+     "text": "8. Partage des données"
+    },
+    {
+     "t": "p",
+     "text": "Nous ne vendons ni ne louons vos données. Les seuls prestataires impliqués sont Apple (distribution, paiement), RevenueCat (gestion des abonnements), Supabase (hébergement et connexion) et Meta (mesure publicitaire, décrite à la section 6)."
+    },
+    {
+     "t": "h",
+     "text": "9. Vos droits"
+    },
+    {
+     "t": "p",
+     "text": "Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données. Pour les exercer, écrivez à support@vikstudios.com. Vous pouvez également introduire une réclamation auprès de la CNIL."
+    },
+    {
+     "t": "h",
+     "text": "10. Supprimer votre compte et vos données"
+    },
+    {
+     "t": "p",
+     "text": "Si vous êtes connecté, vous pouvez supprimer votre compte et les données associées depuis l'app : Profil > Compte > Supprimer mon compte. Sans compte, vos données ne se trouvent que sur votre appareil : elles disparaissent lorsque vous supprimez l'application. Vous pouvez aussi écrire à support@vikstudios.com ; votre demande est traitée sous 30 jours au plus tard."
+    },
+    {
+     "t": "h",
+     "text": "11. Sécurité"
+    },
+    {
+     "t": "p",
+     "text": "Les communications avec nos services s'effectuent en HTTPS, et chaque compte ne peut lire que ses propres données."
+    },
+    {
+     "t": "h",
+     "text": "12. Enfants"
     },
     {
      "t": "p",
@@ -2359,18 +2760,169 @@
     },
     {
      "t": "h",
-     "text": "10. Contact"
+     "text": "13. Contact"
     },
     {
      "t": "p",
-     "text": "Pour toute question relative à vos données personnelles, contactez-nous à maximilien@vikstudios.com."
+     "text": "Pour toute question relative à vos données personnelles : support@vikstudios.com"
     },
     {
      "t": "p",
-     "text": "Dernière mise à jour : mai 2026"
+     "text": "Dernière mise à jour : décembre 2026"
+    }
+   ],
+   "en": [
+    {
+     "t": "h",
+     "text": "1. Publisher"
+    },
+    {
+     "t": "p",
+     "text": "Artura is an application published by Vik Studios SAS (Paris, France). Contact: support@vikstudios.com"
+    },
+    {
+     "t": "h",
+     "text": "2. Data collected"
+    },
+    {
+     "t": "p",
+     "text": "Artura only collects the information needed to run the service:"
+    },
+    {
+     "t": "li",
+     "text": "The first name you give, if any"
+    },
+    {
+     "t": "li",
+     "text": "Your answers when setting up the app (for example your favourite artists and movements)"
+    },
+    {
+     "t": "li",
+     "text": "Your progress: lessons followed, quiz results, collected artworks, favourites, streak"
+    },
+    {
+     "t": "li",
+     "text": "Your settings (language, reminder time, widget)"
+    },
+    {
+     "t": "p",
+     "text": "This data is stored on your device."
+    },
+    {
+     "t": "h",
+     "text": "3. Account"
+    },
+    {
+     "t": "p",
+     "text": "Artura can be used without an account. If you wish, you can sign in with Apple or Google to back up your progress and find it on another device. In that case your email address and a unique identifier are linked to your account, and your progress is saved on our servers (Supabase)."
+    },
+    {
+     "t": "h",
+     "text": "4. Purchases and subscriptions"
+    },
+    {
+     "t": "p",
+     "text": "Payments are handled by Apple through the App Store. Subscriptions are managed by RevenueCat, which receives your purchase history and an anonymous identifier in order to check your subscription status. RevenueCat also receives the anonymous identifier assigned by Meta and device identifiers, so that renewals and trial conversions can be reported to Meta. Artura keeps no payment details."
+    },
+    {
+     "t": "h",
+     "text": "5. Usage statistics"
+    },
+    {
+     "t": "p",
+     "text": "We record anonymous usage statistics (screens viewed, lessons started and finished, setup steps, purchases) to improve the app. They are linked to a random identifier created for each installation, with no name, no email address and no link to your Apple or Google account. They are stored on our own servers and are neither sold nor used for advertising."
+    },
+    {
+     "t": "h",
+     "text": "6. Advertising measurement with Meta"
+    },
+    {
+     "t": "p",
+     "text": "Artura includes the SDK of Meta Platforms to measure the effectiveness of our ads on Facebook and Instagram. The following data is sent to Meta:"
+    },
+    {
+     "t": "li",
+     "text": "A device identifier, including the advertising identifier (IDFA) if you allow it"
+    },
+    {
+     "t": "li",
+     "text": "Events in the app: installation, opening the app, end of sign-up, start of a free trial, subscription"
+    },
+    {
+     "t": "li",
+     "text": "Technical data about the device (model, system version, language, time zone, IP address)"
+    },
+    {
+     "t": "p",
+     "text": "On iPhone, tracking across other companies' apps and websites only takes place if you accept it in Apple's permission window. You can change your mind at any time in Settings > Privacy & Security > Tracking. Your lessons, your answers and your progress are never sent to Meta."
+    },
+    {
+     "t": "p",
+     "text": "Meta's privacy policy: https://www.facebook.com/privacy/policy/"
+    },
+    {
+     "t": "h",
+     "text": "7. Notifications"
+    },
+    {
+     "t": "p",
+     "text": "If you allow them, Artura sends you the reminders you set up. They are scheduled on your device."
+    },
+    {
+     "t": "h",
+     "text": "8. Data sharing"
+    },
+    {
+     "t": "p",
+     "text": "We do not sell or rent your data. The only providers involved are Apple (distribution, payment), RevenueCat (subscription management), Supabase (hosting and sign-in) and Meta (advertising measurement, described in section 6)."
+    },
+    {
+     "t": "h",
+     "text": "9. Your rights"
+    },
+    {
+     "t": "p",
+     "text": "Under the GDPR, you have the right to access, rectify, erase, restrict, object to and port your data. To exercise these rights, write to support@vikstudios.com. You may also lodge a complaint with your data protection authority (in France, the CNIL)."
+    },
+    {
+     "t": "h",
+     "text": "10. Deleting your account and data"
+    },
+    {
+     "t": "p",
+     "text": "If you are signed in, you can delete your account and the data linked to it from the app: Profile > Account > Delete my account. Without an account, your data is only on your device: it disappears when you delete the app. You can also write to support@vikstudios.com; your request is processed within 30 days at the latest."
+    },
+    {
+     "t": "h",
+     "text": "11. Security"
+    },
+    {
+     "t": "p",
+     "text": "Exchanges with our services use HTTPS, and each account can only read its own data."
+    },
+    {
+     "t": "h",
+     "text": "12. Children"
+    },
+    {
+     "t": "p",
+     "text": "Artura is intended for a general audience. We do not knowingly collect personal data from children under 13."
+    },
+    {
+     "t": "h",
+     "text": "13. Contact"
+    },
+    {
+     "t": "p",
+     "text": "For any question about your personal data: support@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "Last updated: December 2026"
     }
    ]
-  }
+  },
+  "contact": "support@vikstudios.com"
  },
  "atala": {
   "name": "Atala",
@@ -2719,7 +3271,7 @@
     },
     {
      "t": "p",
-     "text": "This Privacy Policy describes how Bovary (hereinafter \"we\", \"our\", \"the Application\" or \"the Service\") collects, uses and protects your personal information. Bovary is a vocabulary application published by Vik Studios SAS (Paris, France), available on Apple's App Store."
+     "text": "This Privacy Policy describes how Bovary (hereinafter \"we\", \"our\", \"the Application\" or \"the Service\") collects, uses and protects your personal information. Bovary is a vocabulary application published by Vik Studios SAS (Paris, France), available on Apple's App Store. Contact: support@vikstudios.com"
     },
     {
      "t": "h",
@@ -2755,7 +3307,7 @@
     },
     {
      "t": "li",
-     "text": "Anonymous technical data (device type, system version, language)"
+     "text": "Technical data (device model, system version, language, region, time zone) and usage statistics, described in section 8"
     },
     {
      "t": "h",
@@ -2795,15 +3347,51 @@
     },
     {
      "t": "p",
-     "text": "If you subscribe, the transaction is handled entirely by Apple via the App Store. We never have access to your payment information (card number, billing address). We use RevenueCat to receive and manage the status of your subscription; it receives an anonymous identifier and the details of your purchase (product, dates, country of the store)."
+     "text": "If you subscribe, the transaction is handled entirely by Apple via the App Store. We never have access to your payment information (card number, billing address). Subscriptions are managed by RevenueCat, which receives your purchase history and an anonymous identifier in order to check your subscription status."
     },
     {
      "t": "h",
-     "text": "8. Analytics and advertising"
+     "text": "8. Usage statistics"
     },
     {
      "t": "p",
-     "text": "Bovary contains no advertising and no third-party analytics or tracking tools. We do not track you across other companies' apps or websites, and your age range and gender are never used for advertising. Apple may provide us with anonymous and aggregated statistics (Apple App Analytics), which do not allow us to identify you. You can disable analytics sharing in your device settings: Settings > Privacy & Security > Analytics & Improvements."
+     "text": "Bovary records how the app is used (screens viewed, setup steps and answers, words seen, games played, purchases) in order to improve it. These statistics are stored on our own servers (Supabase) and linked to a random identifier created for each installation. They are sent together with a description of the installation: device and system, language, your settings, the first name you gave, whether you are signed in and your subscription status. They are neither sold nor used for advertising. Apple may also provide us with anonymous, aggregated statistics (Apple App Analytics)."
+    },
+    {
+     "t": "h",
+     "text": "8.1. Advertising measurement with Meta"
+    },
+    {
+     "t": "p",
+     "text": "Bovary includes the SDK of Meta Platforms to measure the effectiveness of our ads on Facebook and Instagram. The following data is sent to Meta:"
+    },
+    {
+     "t": "li",
+     "text": "A device identifier, including the advertising identifier (IDFA) if you allow it"
+    },
+    {
+     "t": "li",
+     "text": "Events in the app: installation, opening the app, end of sign-up, start of a free trial, subscription"
+    },
+    {
+     "t": "li",
+     "text": "Technical data about the device (model, system version, language, time zone, IP address)"
+    },
+    {
+     "t": "p",
+     "text": "On iPhone, tracking across other companies' apps and websites only takes place if you accept it in Apple's permission window. You can change your mind at any time in Settings > Privacy & Security > Tracking. Your words, your answers and your practice results are never sent to Meta."
+    },
+    {
+     "t": "p",
+     "text": "Meta's privacy policy: https://www.facebook.com/privacy/policy/"
+    },
+    {
+     "t": "h",
+     "text": "8.2. Apple Search Ads"
+    },
+    {
+     "t": "p",
+     "text": "When Bovary is first opened, it asks Apple whether the installation follows an ad shown on the App Store. Apple answers with the campaign concerned, without any information that identifies you. This does not track you across other apps."
     },
     {
      "t": "h",
@@ -2811,7 +3399,7 @@
     },
     {
      "t": "p",
-     "text": "We do not sell or rent your personal data. It is shared only with the technical providers we need to operate the Service (hosting and authentication, subscription management, app distribution), to the strict extent necessary, or where required by law. Some of these providers may process data outside the European Union; in that case the transfer is covered by appropriate safeguards such as the European Commission's Standard Contractual Clauses."
+     "text": "We do not sell or rent your personal data. It is shared only with the providers we need to operate the Service: Apple (distribution and payment), Supabase (hosting and sign-in), RevenueCat (subscriptions) and Meta (advertising measurement, described in section 8.1), to the strict extent necessary, or where required by law. Some of these providers may process data outside the European Union; in that case the transfer is covered by appropriate safeguards such as the European Commission's Standard Contractual Clauses."
     },
     {
      "t": "h",
@@ -2827,7 +3415,7 @@
     },
     {
      "t": "p",
-     "text": "In accordance with the General Data Protection Regulation, you have the right to access, rectify, erase, restrict, object to and port your data. To exercise these rights, write to us at maximilien@vikstudios.com. You also have the right to lodge a complaint with your data protection authority (in France, the CNIL)."
+     "text": "In accordance with the General Data Protection Regulation, you have the right to access, rectify, erase, restrict, object to and port your data. To exercise these rights, write to us at support@vikstudios.com. You also have the right to lodge a complaint with your data protection authority (in France, the CNIL)."
     },
     {
      "t": "h",
@@ -2835,7 +3423,7 @@
     },
     {
      "t": "p",
-     "text": "You can delete your account and all associated data at any time from the Application, in your profile: Delete account. This removes your profile, your favorites, your collections, your own words, your history and your practice results from our servers. You can also send an email to maximilien@vikstudios.com with the subject line \"Data deletion request\"; your request will be processed within 30 days at the latest."
+     "text": "You can delete your account and all associated data at any time from the Application, in your profile: Delete account. This removes your profile, your favorites, your collections, your own words, your history and your practice results from our servers. You can also send an email to support@vikstudios.com with the subject line \"Data deletion request\"; your request will be processed within 30 days at the latest."
     },
     {
      "t": "h",
@@ -2867,7 +3455,7 @@
     },
     {
      "t": "p",
-     "text": "For any question regarding this policy: maximilien@vikstudios.com"
+     "text": "For any question regarding this policy: support@vikstudios.com"
     },
     {
      "t": "p",
@@ -3030,6 +3618,396 @@
     "The words you added yourself",
     "Your history and practice results",
     "Your email address and sign-in identifier, if you signed in with Apple or Google"
+   ]
+  },
+  "contact": "support@vikstudios.com"
+ },
+ "calyra": {
+  "name": "Calyra",
+  "heading": "Privacy Policy",
+  "contact": "support@vikstudios.com",
+  "default": "en",
+  "footer": false,
+  "languages": {
+   "en": [
+    {
+     "t": "h",
+     "text": "1. Publisher"
+    },
+    {
+     "t": "p",
+     "text": "Calyra is a nutrition-tracking application published by NUTRIA SAS (France). Contact: support@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "This Privacy Policy describes what data Calyra collects, why, and who receives it."
+    },
+    {
+     "t": "h",
+     "text": "2. Account"
+    },
+    {
+     "t": "p",
+     "text": "Calyra requires an account. You can create it with your name, an email address and a password, or sign in with Apple or Google. Your email address and a unique identifier are linked to your account."
+    },
+    {
+     "t": "h",
+     "text": "3. Data collected"
+    },
+    {
+     "t": "li",
+     "text": "Your profile: gender, date of birth, height, weight and target weight, goal, diet, level of physical activity"
+    },
+    {
+     "t": "li",
+     "text": "Your meals: the photos you take or choose, the descriptions you type, the barcodes you scan, and the nutritional values calculated from them"
+    },
+    {
+     "t": "li",
+     "text": "Your activity and weight entries"
+    },
+    {
+     "t": "li",
+     "text": "Your settings and reminders"
+    },
+    {
+     "t": "li",
+     "text": "Your subscription status"
+    },
+    {
+     "t": "li",
+     "text": "Technical data (device model, system version, language, app version)"
+    },
+    {
+     "t": "p",
+     "text": "Some of this data relates to your health (weight, eating habits, physical activity). We process it only to provide the service, on the basis of your explicit consent, which you can withdraw at any time by deleting your account."
+    },
+    {
+     "t": "h",
+     "text": "4. Meal analysis by artificial intelligence"
+    },
+    {
+     "t": "p",
+     "text": "To recognise your meals, the photos and descriptions you submit are sent to our servers and then to OpenAI, which analyses them and returns nutritional estimates. They are sent without your name or email address. Barcodes are looked up in the Open Food Facts database. The values shown are estimates for information only and do not replace medical advice."
+    },
+    {
+     "t": "h",
+     "text": "5. Apple Health"
+    },
+    {
+     "t": "p",
+     "text": "If you choose to connect Apple Health, Calyra reads your steps, walking and running distance, active calories, workouts and sleep to display your activity, and writes the meals you log (calories and nutrients). Apple Health data is never used for advertising and is never shared with advertisers or data brokers."
+    },
+    {
+     "t": "h",
+     "text": "6. Camera, photos and notifications"
+    },
+    {
+     "t": "p",
+     "text": "The camera and your photo library are used only to add the meals you choose to analyse. If you allow notifications, Calyra sends you the reminders you set up."
+    },
+    {
+     "t": "h",
+     "text": "7. Subscriptions"
+    },
+    {
+     "t": "p",
+     "text": "Payments are handled by Apple through the App Store or by Google through Google Play. Subscriptions are managed by RevenueCat, which receives your purchase history and an anonymous identifier in order to check your subscription status. We never have access to your payment details."
+    },
+    {
+     "t": "h",
+     "text": "8. Usage statistics"
+    },
+    {
+     "t": "p",
+     "text": "We use Mixpanel to understand how the app is used (screens viewed, features used, steps of the sign-up, purchases) and to improve it. These statistics are linked to the identifier of your account, without your name or email address. They do not include the photos or the content of your meals."
+    },
+    {
+     "t": "h",
+     "text": "9. Advertising attribution"
+    },
+    {
+     "t": "p",
+     "text": "We use AppsFlyer to know which advertising campaign an installation comes from. AppsFlyer receives device identifiers (including the advertising identifier if you allow it), the identifier of your account, and events such as installation, sign-up and subscription."
+    },
+    {
+     "t": "h",
+     "text": "10. Advertising measurement with Meta"
+    },
+    {
+     "t": "p",
+     "text": "Calyra includes the SDK of Meta Platforms to measure the effectiveness of our ads on Facebook and Instagram. The following data is sent to Meta:"
+    },
+    {
+     "t": "li",
+     "text": "A device identifier, including the advertising identifier (IDFA) if you allow it"
+    },
+    {
+     "t": "li",
+     "text": "Events in the app: installation, opening the app, end of sign-up, start of a free trial, subscription"
+    },
+    {
+     "t": "li",
+     "text": "Technical data about the device (model, system version, language, time zone, IP address)"
+    },
+    {
+     "t": "p",
+     "text": "On iPhone, tracking across other companies' apps and websites only takes place if you accept it in Apple's permission window. You can change your mind at any time in Settings > Privacy & Security > Tracking. Your meals, your photos, your weight and your health data are never sent to Meta."
+    },
+    {
+     "t": "p",
+     "text": "Meta's privacy policy: https://www.facebook.com/privacy/policy/"
+    },
+    {
+     "t": "h",
+     "text": "11. Hosting and sharing"
+    },
+    {
+     "t": "p",
+     "text": "Your data is hosted by Supabase. We do not sell or rent your personal data. It is shared only with the providers named in this policy (Apple, Google, Supabase, OpenAI, RevenueCat, Mixpanel, AppsFlyer, Meta), to the extent needed for the purposes described. Some of them may process data outside the European Union; the transfer is then covered by appropriate safeguards such as the European Commission's Standard Contractual Clauses."
+    },
+    {
+     "t": "h",
+     "text": "12. Retention"
+    },
+    {
+     "t": "p",
+     "text": "Your data is kept for as long as your account exists. When you delete your account, your data is deleted from our servers."
+    },
+    {
+     "t": "h",
+     "text": "13. Your rights"
+    },
+    {
+     "t": "p",
+     "text": "Under the GDPR, you have the right to access, rectify, erase, restrict, object to and port your data, and to withdraw your consent. To exercise these rights, write to support@vikstudios.com. You may also lodge a complaint with your data protection authority (in France, the CNIL)."
+    },
+    {
+     "t": "h",
+     "text": "14. Deleting your account and data"
+    },
+    {
+     "t": "p",
+     "text": "You can delete your account and all the data linked to it from the app: Profile > Delete account. You can also write to support@vikstudios.com from the email address of your account; your request is processed within 30 days at the latest. Deleting your account does not cancel a subscription: cancel it in your App Store or Google Play account settings."
+    },
+    {
+     "t": "h",
+     "text": "15. Security"
+    },
+    {
+     "t": "p",
+     "text": "Exchanges with our services are encrypted (HTTPS), and each account can only read its own data."
+    },
+    {
+     "t": "h",
+     "text": "16. Children"
+    },
+    {
+     "t": "p",
+     "text": "Calyra is not intended for people under 16. We do not knowingly collect their data."
+    },
+    {
+     "t": "h",
+     "text": "17. Changes and contact"
+    },
+    {
+     "t": "p",
+     "text": "This policy may be updated; the date below shows the latest version. For any question: support@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "Last updated: December 2026"
+    }
+   ],
+   "fr": [
+    {
+     "t": "h",
+     "text": "1. Éditeur"
+    },
+    {
+     "t": "p",
+     "text": "Calyra est une application de suivi nutritionnel éditée par NUTRIA SAS (France). Contact : support@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "La présente Politique de confidentialité décrit les données que Calyra collecte, pourquoi, et qui les reçoit."
+    },
+    {
+     "t": "h",
+     "text": "2. Compte"
+    },
+    {
+     "t": "p",
+     "text": "Calyra nécessite un compte. Vous pouvez le créer avec votre nom, une adresse e-mail et un mot de passe, ou vous connecter avec Apple ou Google. Votre adresse e-mail et un identifiant unique sont associés à votre compte."
+    },
+    {
+     "t": "h",
+     "text": "3. Données collectées"
+    },
+    {
+     "t": "li",
+     "text": "Votre profil : genre, date de naissance, taille, poids et poids visé, objectif, régime alimentaire, niveau d'activité physique"
+    },
+    {
+     "t": "li",
+     "text": "Vos repas : les photos que vous prenez ou choisissez, les descriptions que vous saisissez, les codes-barres que vous scannez et les valeurs nutritionnelles qui en sont calculées"
+    },
+    {
+     "t": "li",
+     "text": "Vos activités et vos pesées"
+    },
+    {
+     "t": "li",
+     "text": "Vos réglages et vos rappels"
+    },
+    {
+     "t": "li",
+     "text": "L'état de votre abonnement"
+    },
+    {
+     "t": "li",
+     "text": "Des données techniques (modèle de l'appareil, version du système, langue, version de l'app)"
+    },
+    {
+     "t": "p",
+     "text": "Certaines de ces données concernent votre santé (poids, habitudes alimentaires, activité physique). Nous les traitons uniquement pour fournir le service, sur la base de votre consentement explicite, que vous pouvez retirer à tout moment en supprimant votre compte."
+    },
+    {
+     "t": "h",
+     "text": "4. Analyse des repas par intelligence artificielle"
+    },
+    {
+     "t": "p",
+     "text": "Pour reconnaître vos repas, les photos et descriptions que vous envoyez sont transmises à nos serveurs puis à OpenAI, qui les analyse et renvoie des estimations nutritionnelles. Elles sont transmises sans votre nom ni votre adresse e-mail. Les codes-barres sont recherchés dans la base Open Food Facts. Les valeurs affichées sont des estimations données à titre informatif et ne remplacent pas un avis médical."
+    },
+    {
+     "t": "h",
+     "text": "5. Apple Santé"
+    },
+    {
+     "t": "p",
+     "text": "Si vous choisissez de connecter Apple Santé, Calyra lit vos pas, votre distance de marche et de course, vos calories actives, vos entraînements et votre sommeil pour afficher votre activité, et y écrit les repas que vous enregistrez (calories et nutriments). Les données d'Apple Santé ne sont jamais utilisées à des fins publicitaires ni partagées avec des annonceurs ou des courtiers en données."
+    },
+    {
+     "t": "h",
+     "text": "6. Caméra, photos et notifications"
+    },
+    {
+     "t": "p",
+     "text": "La caméra et votre photothèque servent uniquement à ajouter les repas que vous choisissez d'analyser. Si vous autorisez les notifications, Calyra vous envoie les rappels que vous avez réglés."
+    },
+    {
+     "t": "h",
+     "text": "7. Abonnements"
+    },
+    {
+     "t": "p",
+     "text": "Les paiements sont gérés par Apple via l'App Store ou par Google via Google Play. Les abonnements sont gérés par RevenueCat, qui reçoit l'historique de vos achats et un identifiant anonyme afin de vérifier l'état de votre abonnement. Nous n'avons jamais accès à vos moyens de paiement."
+    },
+    {
+     "t": "h",
+     "text": "8. Statistiques d'usage"
+    },
+    {
+     "t": "p",
+     "text": "Nous utilisons Mixpanel pour comprendre comment l'app est utilisée (écrans visités, fonctions utilisées, étapes de l'inscription, achats) et l'améliorer. Ces statistiques sont rattachées à l'identifiant de votre compte, sans votre nom ni votre adresse e-mail. Elles ne contiennent ni les photos ni le contenu de vos repas."
+    },
+    {
+     "t": "h",
+     "text": "9. Attribution publicitaire"
+    },
+    {
+     "t": "p",
+     "text": "Nous utilisons AppsFlyer pour savoir de quelle campagne publicitaire provient une installation. AppsFlyer reçoit des identifiants de l'appareil (dont l'identifiant publicitaire si vous l'autorisez), l'identifiant de votre compte et des événements tels que l'installation, l'inscription et l'abonnement."
+    },
+    {
+     "t": "h",
+     "text": "10. Mesure publicitaire avec Meta"
+    },
+    {
+     "t": "p",
+     "text": "Calyra intègre le SDK de Meta Platforms pour mesurer l'efficacité de nos publicités sur Facebook et Instagram. Les données suivantes sont transmises à Meta :"
+    },
+    {
+     "t": "li",
+     "text": "Un identifiant de l'appareil, dont l'identifiant publicitaire (IDFA) si vous l'autorisez"
+    },
+    {
+     "t": "li",
+     "text": "Des événements dans l'app : installation, ouverture de l'app, fin de l'inscription, début d'essai gratuit, abonnement"
+    },
+    {
+     "t": "li",
+     "text": "Des données techniques de l'appareil (modèle, version du système, langue, fuseau horaire, adresse IP)"
+    },
+    {
+     "t": "p",
+     "text": "Sur iPhone, le suivi entre les apps et sites d'autres sociétés n'a lieu que si vous l'acceptez dans la fenêtre d'autorisation d'Apple. Vous pouvez changer d'avis à tout moment dans Réglages > Confidentialité et sécurité > Suivi. Vos repas, vos photos, votre poids et vos données de santé ne sont jamais transmis à Meta."
+    },
+    {
+     "t": "p",
+     "text": "Politique de confidentialité de Meta : https://www.facebook.com/privacy/policy/"
+    },
+    {
+     "t": "h",
+     "text": "11. Hébergement et partage"
+    },
+    {
+     "t": "p",
+     "text": "Vos données sont hébergées par Supabase. Nous ne vendons ni ne louons vos données personnelles. Elles ne sont partagées qu'avec les prestataires cités dans cette politique (Apple, Google, Supabase, OpenAI, RevenueCat, Mixpanel, AppsFlyer, Meta), dans la mesure nécessaire aux finalités décrites. Certains peuvent traiter des données hors de l'Union européenne ; le transfert est alors encadré par des garanties appropriées, telles que les clauses contractuelles types de la Commission européenne."
+    },
+    {
+     "t": "h",
+     "text": "12. Durée de conservation"
+    },
+    {
+     "t": "p",
+     "text": "Vos données sont conservées tant que votre compte existe. Lorsque vous supprimez votre compte, vos données sont supprimées de nos serveurs."
+    },
+    {
+     "t": "h",
+     "text": "13. Vos droits"
+    },
+    {
+     "t": "p",
+     "text": "Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité, ainsi que du droit de retirer votre consentement. Pour les exercer, écrivez à support@vikstudios.com. Vous pouvez également introduire une réclamation auprès de la CNIL."
+    },
+    {
+     "t": "h",
+     "text": "14. Supprimer votre compte et vos données"
+    },
+    {
+     "t": "p",
+     "text": "Vous pouvez supprimer votre compte et toutes les données associées depuis l'app : Profil > Supprimer le compte. Vous pouvez aussi écrire à support@vikstudios.com depuis l'adresse e-mail de votre compte ; votre demande est traitée sous 30 jours au plus tard. Supprimer votre compte n'annule pas un abonnement : annulez-le dans les réglages de votre compte App Store ou Google Play."
+    },
+    {
+     "t": "h",
+     "text": "15. Sécurité"
+    },
+    {
+     "t": "p",
+     "text": "Les échanges avec nos services sont chiffrés (HTTPS), et chaque compte ne peut lire que ses propres données."
+    },
+    {
+     "t": "h",
+     "text": "16. Enfants"
+    },
+    {
+     "t": "p",
+     "text": "Calyra ne s'adresse pas aux personnes de moins de 16 ans. Nous ne collectons pas sciemment leurs données."
+    },
+    {
+     "t": "h",
+     "text": "17. Modifications et contact"
+    },
+    {
+     "t": "p",
+     "text": "Cette politique peut être mise à jour ; la date ci-dessous indique la dernière version. Pour toute question : support@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "Dernière mise à jour : décembre 2026"
+    }
    ]
   }
  }

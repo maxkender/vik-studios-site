@@ -2124,3 +2124,8 @@ button {
     animation: none;
   }
 }
+.legal__body p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}

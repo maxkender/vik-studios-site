@@ -45,7 +45,7 @@ const year = new Date().getFullYear();
           ))}
         </ul>
         <ul>
-          {Object.entries(policies).map(([slug, p]) => (
+          {Object.entries(policies).filter(([, p]) => !('footer' in p)).map(([slug, p]) => (
             <li><a href={`/${slug}`}>{p.name} — {c.footer.privacy}</a></li>
           ))}
         </ul>
