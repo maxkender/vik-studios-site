@@ -2672,7 +2672,11 @@
     },
     {
      "t": "p",
-     "text": "Les paiements sont gérés par Apple via l'App Store. Les abonnements sont gérés par RevenueCat, qui reçoit l'historique de vos achats et un identifiant anonyme afin de vérifier l'état de votre abonnement. RevenueCat reçoit également l'identifiant anonyme attribué par Meta et des identifiants de l'appareil, afin de signaler à Meta les renouvellements et les conversions d'essai. Aucun moyen de paiement n'est conservé par Artura."
+     "text": "Dans l'application, les paiements sont gérés par Apple (App Store) ou Google (Google Play). Sur le site artura-app.com, le paiement est traité par Stripe : nous recevons votre adresse e-mail, votre pays et l'état de votre paiement, jamais votre numéro de carte. Les abonnements sont gérés par RevenueCat, qui reçoit l'historique de vos achats, un identifiant anonyme et, pour un achat sur le site, votre adresse e-mail, afin de vérifier l'état de votre abonnement et de vous envoyer votre reçu. RevenueCat reçoit également l'identifiant anonyme attribué par Meta et des identifiants de l'appareil, afin de signaler à Meta les renouvellements et les conversions d'essai. Aucun moyen de paiement n'est conservé par Artura."
+    },
+    {
+     "t": "p",
+     "text": "Sur la page d'achat du site (artura-app.com/start), vos réponses aux questions restent dans votre navigateur et ne nous sont pas envoyées. Si vous l'acceptez dans le bandeau affiché, un cookie de Meta mesure quelles publicités amènent des visiteurs et des achats ; sans votre accord, il n'est pas chargé."
     },
     {
      "t": "h",
@@ -2724,7 +2728,7 @@
     },
     {
      "t": "p",
-     "text": "Nous ne vendons ni ne louons vos données. Les seuls prestataires impliqués sont Apple (distribution, paiement), RevenueCat (gestion des abonnements), Supabase (hébergement et connexion) et Meta (mesure publicitaire, décrite à la section 6)."
+     "text": "Nous ne vendons ni ne louons vos données. Les seuls prestataires impliqués sont Apple et Google (distribution, paiement dans l'application), Stripe (paiement sur le site), RevenueCat (gestion des abonnements), Supabase (hébergement et connexion) et Meta (mesure publicitaire, décrite à la section 6)."
     },
     {
      "t": "h",
@@ -2822,7 +2826,11 @@
     },
     {
      "t": "p",
-     "text": "Payments are handled by Apple through the App Store. Subscriptions are managed by RevenueCat, which receives your purchase history and an anonymous identifier in order to check your subscription status. RevenueCat also receives the anonymous identifier assigned by Meta and device identifiers, so that renewals and trial conversions can be reported to Meta. Artura keeps no payment details."
+     "text": "In the app, payments are handled by Apple (App Store) or Google (Google Play). On the website artura-app.com, payment is processed by Stripe: we receive your email address, your country and the status of your payment, never your card number. Subscriptions are managed by RevenueCat, which receives your purchase history, an anonymous identifier and, for a purchase on the website, your email address, in order to check your subscription status and send you your receipt. RevenueCat also receives the anonymous identifier assigned by Meta and device identifiers, so that renewals and trial conversions can be reported to Meta. Artura keeps no payment details."
+    },
+    {
+     "t": "p",
+     "text": "On the purchase page of the website (artura-app.com/start), your answers to the questions stay in your browser and are not sent to us. If you accept it in the banner shown, a Meta cookie measures which ads bring visitors and purchases; without your consent, it is not loaded."
     },
     {
      "t": "h",
@@ -2874,7 +2882,7 @@
     },
     {
      "t": "p",
-     "text": "We do not sell or rent your data. The only providers involved are Apple (distribution, payment), RevenueCat (subscription management), Supabase (hosting and sign-in) and Meta (advertising measurement, described in section 6)."
+     "text": "We do not sell or rent your data. The only providers involved are Apple and Google (distribution, payment in the app), Stripe (payment on the website), RevenueCat (subscription management), Supabase (hosting and sign-in) and Meta (advertising measurement, described in section 6)."
     },
     {
      "t": "h",
@@ -2921,6 +2929,311 @@
      "text": "Last updated: December 2026"
     }
    ]
+  },
+  "terms": {
+   "heading": "Terms of Use",
+   "languages": {
+    "fr": [
+     {
+      "t": "h",
+      "text": "1. Acceptation des conditions"
+     },
+     {
+      "t": "p",
+      "text": "Les présentes conditions s'appliquent à l'application Artura et aux achats d'Artura Pro effectués sur le site artura-app.com. En téléchargeant ou en utilisant Artura, ou en achetant Artura Pro, vous les acceptez. Si vous ne les acceptez pas, merci de ne pas utiliser le service."
+     },
+     {
+      "t": "h",
+      "text": "2. Qui sommes-nous"
+     },
+     {
+      "t": "p",
+      "text": "Artura est éditée et vendue par Vik Studios SAS, société établie à Paris, France. Contact : support@vikstudios.com"
+     },
+     {
+      "t": "h",
+      "text": "3. Le service"
+     },
+     {
+      "t": "p",
+      "text": "Artura fait découvrir l'histoire de l'art par de courtes leçons quotidiennes, des quiz, des cartes de révision et des jeux. Les leçons s'adressent au grand public et sont fournies à des fins éducatives. Nous les vérifions avec soin et corrigeons les erreurs signalées à support@vikstudios.com, sans pouvoir garantir qu'elles en sont exemptes."
+     },
+     {
+      "t": "h",
+      "text": "4. Compte"
+     },
+     {
+      "t": "p",
+      "text": "Artura peut être utilisée sans compte. Vous pouvez vous connecter avec Apple ou Google pour sauvegarder votre progression et la retrouver sur un autre appareil. Vous êtes responsable de l'accès à votre compte, et vous pouvez le supprimer à tout moment depuis l'application (Profil > Compte > Supprimer mon compte)."
+     },
+     {
+      "t": "h",
+      "text": "5. Artura Pro"
+     },
+     {
+      "t": "p",
+      "text": "Une partie d'Artura est gratuite. Artura Pro est un abonnement payant qui débloque toutes les leçons, les quiz, les jeux et l'entraînement, ainsi que le widget. Le contenu de la version gratuite et d'Artura Pro peut évoluer ; un changement ne retire jamais, pendant une période déjà payée, ce que vous avez acheté."
+     },
+     {
+      "t": "h",
+      "text": "6. Abonnements achetés dans l'application"
+     },
+     {
+      "t": "p",
+      "text": "Les abonnements achetés dans l'application sont facturés par Apple (App Store) ou Google (Google Play), au prix affiché avant votre confirmation. Un essai gratuit, lorsqu'il est proposé, devient un abonnement payant à son terme si vous ne l'annulez pas avant. L'abonnement se renouvelle automatiquement pour la même durée, sauf résiliation au moins 24 heures avant son échéance, dans les réglages de votre compte App Store ou Google Play. Les remboursements de ces achats sont traités par Apple ou Google selon leurs propres règles."
+     },
+     {
+      "t": "h",
+      "text": "7. Abonnements achetés sur le site"
+     },
+     {
+      "t": "p",
+      "text": "Sur artura-app.com, Artura Pro est vendu par Vik Studios SAS. Avant le paiement, la page affiche la formule, son prix toutes taxes comprises, sa durée et, le cas échéant, la durée de l'essai gratuit."
+     },
+     {
+      "t": "li",
+      "text": "Le paiement est traité par Stripe ; l'abonnement est géré par RevenueCat. Nous ne voyons ni ne conservons jamais votre numéro de carte."
+     },
+     {
+      "t": "li",
+      "text": "Le premier paiement est prélevé à la souscription, ou à la fin de l'essai gratuit s'il y en a un. L'abonnement se renouvelle ensuite automatiquement pour la même durée, au prix en vigueur, jusqu'à sa résiliation."
+     },
+     {
+      "t": "li",
+      "text": "Vous pouvez résilier à tout moment depuis le lien présent dans l'e-mail de reçu, ou en écrivant à support@vikstudios.com. La résiliation empêche le renouvellement suivant ; vous conservez Artura Pro jusqu'à la fin de la période déjà payée."
+     },
+     {
+      "t": "li",
+      "text": "Après le paiement, vous recevez par e-mail un reçu et un lien qui débloque Artura Pro dans l'application. L'application est nécessaire pour utiliser Artura Pro ; son téléchargement est gratuit sur iPhone et Android."
+     },
+     {
+      "t": "li",
+      "text": "Si nous modifions le prix d'une formule, nous vous en informons par e-mail avant votre prochain renouvellement, et vous pouvez résilier avant que le nouveau prix ne s'applique."
+     },
+     {
+      "t": "h",
+      "text": "8. Droit de rétractation et remboursements (achats sur le site)"
+     },
+     {
+      "t": "p",
+      "text": "Si vous avez acheté Artura Pro sur le site, vous pouvez vous rétracter dans les 14 jours suivant votre souscription, sans avoir à donner de motif. Écrivez à support@vikstudios.com depuis l'adresse e-mail utilisée pour l'achat, en indiquant que vous vous rétractez. Nous remboursons l'intégralité de la somme payée sous 14 jours, sur le moyen de paiement utilisé, et Artura Pro prend fin. C'est la garantie « satisfait ou remboursé 14 jours » affichée sur la page de paiement."
+     },
+     {
+      "t": "p",
+      "text": "Passé ce délai, une période commencée n'est pas remboursée, sauf lorsque la loi l'impose. Rien dans les présentes conditions ne limite les garanties légales dont vous bénéficiez en tant que consommateur."
+     },
+     {
+      "t": "h",
+      "text": "9. Bon usage"
+     },
+     {
+      "t": "p",
+      "text": "Vous vous engagez à utiliser Artura pour votre usage personnel et non commercial, à ne pas en copier, revendre ou extraire massivement le contenu, et à ne pas perturber son fonctionnement ni tenter d'accéder à Artura Pro sans le payer."
+     },
+     {
+      "t": "h",
+      "text": "10. Propriété intellectuelle"
+     },
+     {
+      "t": "p",
+      "text": "L'application, ses textes, leçons, quiz, illustrations et son design appartiennent à Vik Studios SAS. Les œuvres présentées sont des reproductions d'œuvres du domaine public ou utilisées avec autorisation ; les sources sont indiquées dans l'application et sur le site."
+     },
+     {
+      "t": "h",
+      "text": "11. Disponibilité et responsabilité"
+     },
+     {
+      "t": "p",
+      "text": "Nous faisons de notre mieux pour qu'Artura reste disponible, sans pouvoir garantir un fonctionnement sans interruption ni erreur. Dans la limite permise par la loi, Vik Studios SAS n'est pas responsable des dommages indirects liés à l'utilisation d'Artura. Cela ne limite ni notre responsabilité lorsque la loi interdit de la limiter, ni vos droits de consommateur."
+     },
+     {
+      "t": "h",
+      "text": "12. Fin"
+     },
+     {
+      "t": "p",
+      "text": "Vous pouvez cesser d'utiliser Artura à tout moment, et résilier votre abonnement comme indiqué ci-dessus. Nous pouvons suspendre un compte en cas de manquement grave aux présentes conditions, après vous en avoir indiqué la raison, sauf si le manquement impose d'agir immédiatement."
+     },
+     {
+      "t": "h",
+      "text": "13. Modification des conditions"
+     },
+     {
+      "t": "p",
+      "text": "Nous pouvons mettre à jour les présentes conditions. Pour les abonnés, un changement important est annoncé par e-mail ou dans l'application avant de s'appliquer."
+     },
+     {
+      "t": "h",
+      "text": "14. Droit applicable et litiges"
+     },
+     {
+      "t": "p",
+      "text": "Les présentes conditions sont soumises au droit français. Si vous êtes un consommateur résidant dans un autre pays de l'Union européenne, vous conservez en outre la protection des règles impératives de votre pays. En cas de difficulté, écrivez-nous d'abord à support@vikstudios.com : nous répondons à chaque demande. À défaut de solution, vous pouvez recourir gratuitement à un médiateur de la consommation, ou saisir les tribunaux compétents."
+     },
+     {
+      "t": "h",
+      "text": "15. Contact"
+     },
+     {
+      "t": "p",
+      "text": "Vik Studios SAS, Paris, France. support@vikstudios.com"
+     },
+     {
+      "t": "p",
+      "text": "Dernière mise à jour : décembre 2026"
+     }
+    ],
+    "en": [
+     {
+      "t": "h",
+      "text": "1. Acceptance of the terms"
+     },
+     {
+      "t": "p",
+      "text": "These Terms apply to the Artura application and to purchases of Artura Pro made on the website artura-app.com. By downloading or using Artura, or by buying Artura Pro, you accept them. If you do not accept them, please do not use the Service."
+     },
+     {
+      "t": "h",
+      "text": "2. Who we are"
+     },
+     {
+      "t": "p",
+      "text": "Artura is published and sold by Vik Studios SAS, a company based in Paris, France. Contact: support@vikstudios.com"
+     },
+     {
+      "t": "h",
+      "text": "3. The service"
+     },
+     {
+      "t": "p",
+      "text": "Artura teaches art history with short daily lessons, quizzes, review cards and games. The lessons are written for a general audience and are provided for educational purposes. We take care to check them, and we correct errors reported to support@vikstudios.com, but we do not guarantee that they are free of mistakes."
+     },
+     {
+      "t": "h",
+      "text": "4. Account"
+     },
+     {
+      "t": "p",
+      "text": "Artura can be used without an account. You can sign in with Apple or Google to save your progress and find it on another device. You are responsible for keeping access to your account, and you can delete it at any time from the app (Profile > Account > Delete my account)."
+     },
+     {
+      "t": "h",
+      "text": "5. Artura Pro"
+     },
+     {
+      "t": "p",
+      "text": "Part of Artura is free. Artura Pro is a paid subscription that unlocks all lessons, the quizzes, the games and training, and the widget. What is included in the free version and in Artura Pro may change over time; a change never removes, during a period you have already paid for, what you bought."
+     },
+     {
+      "t": "h",
+      "text": "6. Subscriptions bought in the app"
+     },
+     {
+      "t": "p",
+      "text": "Subscriptions bought in the app are billed by Apple (App Store) or Google (Google Play), at the price shown before you confirm. A free trial, when offered, becomes a paid subscription at its end unless you cancel before. The subscription renews automatically for the same period unless you cancel at least 24 hours before it ends, in your App Store or Google Play account settings. Refunds for these purchases are handled by Apple or Google under their own rules."
+     },
+     {
+      "t": "h",
+      "text": "7. Subscriptions bought on the website"
+     },
+     {
+      "t": "p",
+      "text": "On artura-app.com, Artura Pro is sold by Vik Studios SAS. Before you pay, the page shows the plan, its price including taxes, its period and, when there is one, the length of the free trial."
+     },
+     {
+      "t": "li",
+      "text": "Payment is processed by Stripe; the subscription is managed by RevenueCat. We never see or store your card number."
+     },
+     {
+      "t": "li",
+      "text": "The first payment is taken when you subscribe, or at the end of the free trial when there is one. The subscription then renews automatically for the same period, at the price in force, until you cancel."
+     },
+     {
+      "t": "li",
+      "text": "You can cancel at any time from the link in your receipt e-mail, or by writing to support@vikstudios.com. Cancelling stops the next renewal; you keep Artura Pro until the end of the period already paid."
+     },
+     {
+      "t": "li",
+      "text": "After the payment, you receive by e-mail a receipt and a link that unlocks Artura Pro in the app. The application is needed to use Artura Pro; it is free to download on iPhone and Android."
+     },
+     {
+      "t": "li",
+      "text": "If we change the price of a plan, we tell you by e-mail before your next renewal, and you can cancel before the new price applies."
+     },
+     {
+      "t": "h",
+      "text": "8. Right of withdrawal and refunds (website purchases)"
+     },
+     {
+      "t": "p",
+      "text": "If you bought Artura Pro on the website, you may withdraw within 14 days of your subscription, without giving a reason. Write to support@vikstudios.com from the e-mail address used for the purchase, saying that you withdraw. We refund the full amount paid within 14 days, on the payment method you used, and Artura Pro ends. This is the 14-day money-back guarantee shown on the payment page."
+     },
+     {
+      "t": "p",
+      "text": "After these 14 days, a period that has started is not refunded, except where the law requires it. Nothing in these Terms limits the legal guarantees you have as a consumer."
+     },
+     {
+      "t": "h",
+      "text": "9. Proper use"
+     },
+     {
+      "t": "p",
+      "text": "You agree to use Artura for your personal, non-commercial use, and not to copy, resell or extract its content in bulk, nor to interfere with its operation or try to access Artura Pro without paying for it."
+     },
+     {
+      "t": "h",
+      "text": "10. Intellectual property"
+     },
+     {
+      "t": "p",
+      "text": "The application, its texts, lessons, quizzes, illustrations and design belong to Vik Studios SAS. The artworks shown are reproductions of works in the public domain or used with permission; the sources are given in the app and on the website."
+     },
+     {
+      "t": "h",
+      "text": "11. Availability and liability"
+     },
+     {
+      "t": "p",
+      "text": "We do our best to keep Artura available, but we cannot promise that it will be without interruption or error. To the extent permitted by law, Vik Studios SAS is not liable for indirect damage arising from the use of Artura. This does not limit our liability where the law does not allow it to be limited, nor your rights as a consumer."
+     },
+     {
+      "t": "h",
+      "text": "12. Ending"
+     },
+     {
+      "t": "p",
+      "text": "You can stop using Artura at any time, and cancel your subscription as described above. We may suspend an account that seriously breaches these Terms, after telling you why, unless the breach requires acting at once."
+     },
+     {
+      "t": "h",
+      "text": "13. Changes to these terms"
+     },
+     {
+      "t": "p",
+      "text": "We may update these Terms. For subscribers, a significant change is announced by e-mail or in the app before it applies."
+     },
+     {
+      "t": "h",
+      "text": "14. Applicable law and disputes"
+     },
+     {
+      "t": "p",
+      "text": "These Terms are governed by French law. If you are a consumer living in another country of the European Union, you also keep the protection of the mandatory rules of your country. In case of a problem, write to us first at support@vikstudios.com: we answer every request. If no solution is found, you can use a consumer mediator free of charge, or bring the matter before the competent courts."
+     },
+     {
+      "t": "h",
+      "text": "15. Contact"
+     },
+     {
+      "t": "p",
+      "text": "Vik Studios SAS, Paris, France. support@vikstudios.com"
+     },
+     {
+      "t": "p",
+      "text": "Last updated: December 2026"
+     }
+    ]
+   }
   },
   "contact": "support@vikstudios.com"
  },
