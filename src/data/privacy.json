@@ -4323,5 +4323,721 @@
     }
    ]
   }
+ },
+ "spinoza": {
+  "name": "Spinoza",
+  "heading": "Privacy Policy",
+  "contact": "support@vikstudios.com",
+  "languages": {
+   "fr": [
+    {
+     "t": "h",
+     "text": "1. Éditeur"
+    },
+    {
+     "t": "p",
+     "text": "Spinoza est une application pour découvrir la philosophie, éditée par Vik Studios SAS (Paris, France). Elle a aussi un site, spinoza-app.com. Contact : support@vikstudios.com"
+    },
+    {
+     "t": "h",
+     "text": "2. Sans compte, tout reste sur votre téléphone"
+    },
+    {
+     "t": "p",
+     "text": "Spinoza s'utilise sans compte. Dans ce cas, les informations suivantes sont enregistrées uniquement sur votre téléphone, et nous ne pouvons pas les lire :"
+    },
+    {
+     "t": "li",
+     "text": "Votre prénom"
+    },
+    {
+     "t": "li",
+     "text": "Vos réponses aux questions du début (par exemple les thèmes qui vous intéressent)"
+    },
+    {
+     "t": "li",
+     "text": "Votre progression : leçons lues, favoris, points, badges, jours d'activité, résultats des jeux et choix dans les dilemmes"
+    },
+    {
+     "t": "li",
+     "text": "Votre carnet de notes"
+    },
+    {
+     "t": "h",
+     "text": "3. Le compte, facultatif"
+    },
+    {
+     "t": "p",
+     "text": "Vous pouvez créer un compte pour retrouver votre progression et votre abonnement sur vos autres appareils et sur le site. La connexion se fait par un code envoyé par e-mail, sans mot de passe. Le compte conserve alors sur nos serveurs :"
+    },
+    {
+     "t": "li",
+     "text": "Votre adresse e-mail"
+    },
+    {
+     "t": "li",
+     "text": "Votre prénom et vos réponses du début"
+    },
+    {
+     "t": "li",
+     "text": "Votre progression (leçons, favoris, points, badges, jours d'activité, jeux, dilemmes)"
+    },
+    {
+     "t": "p",
+     "text": "Votre carnet de notes ne fait jamais partie du compte : il ne quitte pas votre téléphone. Les données du compte sont hébergées par Supabase, notre prestataire d'hébergement."
+    },
+    {
+     "t": "h",
+     "text": "4. Achats et abonnements"
+    },
+    {
+     "t": "p",
+     "text": "Dans l'application, le paiement passe par Apple. Sur le site spinoza-app.com, il passe par Stripe. Nous ne voyons jamais votre numéro de carte."
+    },
+    {
+     "t": "p",
+     "text": "RevenueCat, notre prestataire de gestion des abonnements, vérifie l'état de votre abonnement. Il reçoit un identifiant (aléatoire sans compte, celui de votre compte si vous en avez un) et les informations d'achat transmises par Apple ou Stripe : produit, dates, prix, pays. Pour un achat sur le site, votre adresse e-mail est transmise à Stripe et à RevenueCat pour le reçu et le suivi du paiement."
+    },
+    {
+     "t": "h",
+     "text": "5. Mesure publicitaire"
+    },
+    {
+     "t": "p",
+     "text": "Nous faisons de la publicité pour faire connaître Spinoza et nous mesurons ce qu'elle apporte."
+    },
+    {
+     "t": "p",
+     "text": "Apple : si une publicité de l'App Store vous a fait venir, Apple peut nous indiquer laquelle, par l'intermédiaire de RevenueCat, sans dire qui vous êtes."
+    },
+    {
+     "t": "p",
+     "text": "Meta (Facebook et Instagram) : l'application contient le kit de Meta. Il transmet à Meta l'ouverture de l'application et quelques étapes : la fin de l'accueil, l'affichage de l'offre d'abonnement et le début d'un achat. Les essais et les abonnements sont transmis à Meta par RevenueCat, avec un identifiant anonyme fourni par le kit de Meta. Ces envois s'accompagnent de données techniques : modèle de l'appareil, version d'iOS, langue, fuseau horaire, adresse IP."
+    },
+    {
+     "t": "p",
+     "text": "Votre identifiant publicitaire (IDFA) n'est lu que si vous l'autorisez dans la fenêtre affichée par iOS. Vous pouvez changer d'avis à tout moment dans Réglages > Confidentialité et sécurité > Suivi."
+    },
+    {
+     "t": "p",
+     "text": "Votre prénom, vos réponses, votre progression et votre carnet ne sont jamais envoyés à Meta. Sur le site, l'outil de mesure de Meta n'est chargé que si vous l'acceptez. Meta traite ces données selon sa propre politique : https://www.facebook.com/privacy/policy"
+    },
+    {
+     "t": "h",
+     "text": "6. Notifications"
+    },
+    {
+     "t": "p",
+     "text": "Si vous les acceptez, les rappels (la pensée du jour) sont préparés par l'application, sur votre téléphone. Aucun serveur n'est utilisé pour les envoyer. Vous pouvez les couper dans les réglages de l'application ou de l'iPhone."
+    },
+    {
+     "t": "h",
+     "text": "7. Ce que nous ne faisons pas"
+    },
+    {
+     "t": "p",
+     "text": "Spinoza n'utilise pas d'outil d'analyse d'audience pour suivre ce que vous lisez. L'application n'accède ni à vos contacts, ni à vos photos, ni à votre position. Nous ne vendons aucune donnée."
+    },
+    {
+     "t": "h",
+     "text": "8. Avec qui les données sont partagées"
+    },
+    {
+     "t": "p",
+     "text": "Les données ne sont transmises qu'aux prestataires nécessaires au service, chacun pour son rôle :"
+    },
+    {
+     "t": "li",
+     "text": "Apple : téléchargement, paiement dans l'application, mesure des publicités de l'App Store"
+    },
+    {
+     "t": "li",
+     "text": "Stripe : paiement sur le site"
+    },
+    {
+     "t": "li",
+     "text": "RevenueCat : gestion des abonnements"
+    },
+    {
+     "t": "li",
+     "text": "Supabase : hébergement des comptes"
+    },
+    {
+     "t": "li",
+     "text": "Meta : mesure des publicités Facebook et Instagram"
+    },
+    {
+     "t": "p",
+     "text": "Certains de ces prestataires sont établis aux États-Unis. Les transferts sont alors encadrés par les garanties prévues par le RGPD, comme les clauses contractuelles types de la Commission européenne."
+    },
+    {
+     "t": "h",
+     "text": "9. Durée de conservation"
+    },
+    {
+     "t": "p",
+     "text": "Les données du compte sont conservées tant que le compte existe. Dès que vous le supprimez, votre adresse e-mail et la progression enregistrée en ligne sont effacées. Les informations d'achat sont conservées le temps exigé par les règles comptables et fiscales."
+    },
+    {
+     "t": "h",
+     "text": "10. Vos droits"
+    },
+    {
+     "t": "p",
+     "text": "Conformément au RGPD, vous pouvez demander à consulter, corriger, recevoir ou effacer vos données, en limiter l'usage ou vous y opposer, et retirer votre consentement à tout moment. Écrivez à support@vikstudios.com. Nous répondons dans un délai d'un mois. Vous pouvez aussi saisir la CNIL (cnil.fr)."
+    },
+    {
+     "t": "h",
+     "text": "11. Supprimer votre compte et vos données"
+    },
+    {
+     "t": "p",
+     "text": "Dans l'application : Profil > Réglages > Mon compte > Supprimer mon compte. Sur le site : depuis la page de votre compte. Votre adresse e-mail et la progression enregistrée en ligne sont effacées aussitôt."
+    },
+    {
+     "t": "p",
+     "text": "Pour effacer ce qui est enregistré sur votre téléphone : Profil > Réglages > Tout effacer, ou supprimez l'application."
+    },
+    {
+     "t": "p",
+     "text": "La suppression du compte n'arrête pas un abonnement en cours : il se gère dans les réglages de l'App Store ou, pour un achat sur le site, depuis la page de votre compte."
+    },
+    {
+     "t": "h",
+     "text": "12. Sécurité"
+    },
+    {
+     "t": "p",
+     "text": "Les échanges avec nos serveurs sont chiffrés. Chaque compte ne peut lire et modifier que ses propres données. Votre session est conservée dans le trousseau sécurisé de l'iPhone."
+    },
+    {
+     "t": "h",
+     "text": "13. Enfants"
+    },
+    {
+     "t": "p",
+     "text": "Spinoza ne s'adresse pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment leurs données. Si vous pensez qu'un enfant nous a transmis des données, écrivez-nous pour qu'elles soient supprimées."
+    },
+    {
+     "t": "h",
+     "text": "14. Modifications"
+    },
+    {
+     "t": "p",
+     "text": "Cette politique peut évoluer. La date de mise à jour figure ci-dessous. En cas de changement important, nous vous en informerons dans l'application."
+    },
+    {
+     "t": "h",
+     "text": "15. Contact"
+    },
+    {
+     "t": "p",
+     "text": "Pour toute question : support@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "Dernière mise à jour : 23 décembre 2026"
+    }
+   ],
+   "en": [
+    {
+     "t": "h",
+     "text": "1. Publisher"
+    },
+    {
+     "t": "p",
+     "text": "Spinoza is an app for discovering philosophy, published by Vik Studios SAS (Paris, France). It also has a website, spinoza-app.com. Contact: support@vikstudios.com"
+    },
+    {
+     "t": "h",
+     "text": "2. Without an account, everything stays on your phone"
+    },
+    {
+     "t": "p",
+     "text": "Spinoza can be used without an account. In that case, the following information is stored only on your phone, and we cannot read it:"
+    },
+    {
+     "t": "li",
+     "text": "Your first name"
+    },
+    {
+     "t": "li",
+     "text": "Your answers to the opening questions (for example the themes you are interested in)"
+    },
+    {
+     "t": "li",
+     "text": "Your progress: lessons read, favorites, points, badges, days of activity, game results and choices in the dilemmas"
+    },
+    {
+     "t": "li",
+     "text": "Your notebook"
+    },
+    {
+     "t": "h",
+     "text": "3. The optional account"
+    },
+    {
+     "t": "p",
+     "text": "You can create an account to find your progress and your subscription on your other devices and on the website. You sign in with a code sent by email, with no password. The account then keeps on our servers:"
+    },
+    {
+     "t": "li",
+     "text": "Your email address"
+    },
+    {
+     "t": "li",
+     "text": "Your first name and your opening answers"
+    },
+    {
+     "t": "li",
+     "text": "Your progress (lessons, favorites, points, badges, days of activity, games, dilemmas)"
+    },
+    {
+     "t": "p",
+     "text": "Your notebook is never part of the account: it does not leave your phone. Account data is hosted by Supabase, our hosting provider."
+    },
+    {
+     "t": "h",
+     "text": "4. Purchases and subscriptions"
+    },
+    {
+     "t": "p",
+     "text": "In the app, payment goes through Apple. On spinoza-app.com, it goes through Stripe. We never see your card number."
+    },
+    {
+     "t": "p",
+     "text": "RevenueCat, our subscription management provider, checks the status of your subscription. It receives an identifier (a random one without an account, your account's identifier if you have one) and the purchase information passed on by Apple or Stripe: product, dates, price, country. For a purchase on the website, your email address is passed to Stripe and RevenueCat for the receipt and the payment follow-up."
+    },
+    {
+     "t": "h",
+     "text": "5. Advertising measurement"
+    },
+    {
+     "t": "p",
+     "text": "We advertise to make Spinoza known, and we measure what the ads bring."
+    },
+    {
+     "t": "p",
+     "text": "Apple: if an App Store ad brought you to the app, Apple can tell us which one, through RevenueCat, without saying who you are."
+    },
+    {
+     "t": "p",
+     "text": "Meta (Facebook and Instagram): the app contains Meta's kit. It tells Meta when the app is opened, and a few steps: the end of the welcome sequence, the display of the subscription offer and the start of a purchase. Trials and subscriptions are passed to Meta by RevenueCat, with an anonymous identifier provided by Meta's kit. These come with technical data: device model, iOS version, language, time zone, IP address."
+    },
+    {
+     "t": "p",
+     "text": "Your advertising identifier (IDFA) is read only if you allow it in the window shown by iOS. You can change your mind at any time in Settings > Privacy & Security > Tracking."
+    },
+    {
+     "t": "p",
+     "text": "Your first name, your answers, your progress and your notebook are never sent to Meta. On the website, Meta's measurement tool is loaded only if you accept it. Meta processes this data under its own policy: https://www.facebook.com/privacy/policy"
+    },
+    {
+     "t": "h",
+     "text": "6. Notifications"
+    },
+    {
+     "t": "p",
+     "text": "If you accept them, reminders (the thought of the day) are prepared by the app, on your phone. No server is used to send them. You can turn them off in the app's settings or the iPhone's."
+    },
+    {
+     "t": "h",
+     "text": "7. What we do not do"
+    },
+    {
+     "t": "p",
+     "text": "Spinoza does not use any audience analytics tool to follow what you read. The app does not access your contacts, your photos or your location. We do not sell any data."
+    },
+    {
+     "t": "h",
+     "text": "8. Who the data is shared with"
+    },
+    {
+     "t": "p",
+     "text": "Data is passed only to the providers the service needs, each for its role:"
+    },
+    {
+     "t": "li",
+     "text": "Apple: download, in-app payment, measurement of App Store ads"
+    },
+    {
+     "t": "li",
+     "text": "Stripe: payment on the website"
+    },
+    {
+     "t": "li",
+     "text": "RevenueCat: subscription management"
+    },
+    {
+     "t": "li",
+     "text": "Supabase: account hosting"
+    },
+    {
+     "t": "li",
+     "text": "Meta: measurement of Facebook and Instagram ads"
+    },
+    {
+     "t": "p",
+     "text": "Some of these providers are based in the United States. Transfers are then covered by the safeguards provided for by the GDPR, such as the European Commission's standard contractual clauses."
+    },
+    {
+     "t": "h",
+     "text": "9. How long data is kept"
+    },
+    {
+     "t": "p",
+     "text": "Account data is kept for as long as the account exists. As soon as you delete it, your email address and the progress saved online are erased. Purchase information is kept for as long as accounting and tax rules require."
+    },
+    {
+     "t": "h",
+     "text": "10. Your rights"
+    },
+    {
+     "t": "p",
+     "text": "Under the GDPR, you can ask to see, correct, receive or erase your data, restrict or object to its use, and withdraw your consent at any time. Write to support@vikstudios.com. We answer within one month. You can also lodge a complaint with the French data protection authority, the CNIL (cnil.fr)."
+    },
+    {
+     "t": "h",
+     "text": "11. Deleting your account and your data"
+    },
+    {
+     "t": "p",
+     "text": "In the app: Profil > Réglages > Mon compte > Supprimer mon compte. On the website: from your account page. Your email address and the progress saved online are erased straight away."
+    },
+    {
+     "t": "p",
+     "text": "To erase what is stored on your phone: Profil > Réglages > Tout effacer, or delete the app."
+    },
+    {
+     "t": "p",
+     "text": "Deleting the account does not stop a running subscription: manage it in the App Store settings or, for a purchase on the website, from your account page."
+    },
+    {
+     "t": "h",
+     "text": "12. Security"
+    },
+    {
+     "t": "p",
+     "text": "Exchanges with our servers are encrypted. Each account can read and change only its own data. Your session is kept in the iPhone's secure keychain."
+    },
+    {
+     "t": "h",
+     "text": "13. Children"
+    },
+    {
+     "t": "p",
+     "text": "Spinoza is not intended for children under 13, and we do not knowingly collect their data. If you believe a child has given us data, write to us so that it can be deleted."
+    },
+    {
+     "t": "h",
+     "text": "14. Changes"
+    },
+    {
+     "t": "p",
+     "text": "This policy may change. The date of the last update is shown below. If a change is significant, we will tell you in the app."
+    },
+    {
+     "t": "h",
+     "text": "15. Contact"
+    },
+    {
+     "t": "p",
+     "text": "For any question: support@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "Last updated: 23 December 2026"
+    }
+   ]
+  },
+  "terms": {
+   "heading": "Terms of Use",
+   "languages": {
+    "fr": [
+     {
+      "t": "h",
+      "text": "1. Acceptation"
+     },
+     {
+      "t": "p",
+      "text": "En téléchargeant ou en utilisant Spinoza (l'application et le site spinoza-app.com), vous acceptez ces conditions. Si vous ne les acceptez pas, n'utilisez pas le service."
+     },
+     {
+      "t": "h",
+      "text": "2. Le service"
+     },
+     {
+      "t": "p",
+      "text": "Spinoza est une application et un site pour découvrir la philosophie, édités par Vik Studios SAS (Paris, France). Une partie est gratuite. L'abonnement Premium ouvre toutes les leçons, les jeux et les citations sans limite."
+     },
+     {
+      "t": "h",
+      "text": "3. Les textes"
+     },
+     {
+      "t": "p",
+      "text": "Les citations sont données avec leur source ; « D'après » signale une traduction adaptée ou abrégée. Les leçons sont écrites pour Spinoza : elles présentent une lecture, et une objection. Elles ont un but de découverte et ne remplacent ni les œuvres, ni un enseignement, ni un conseil professionnel."
+     },
+     {
+      "t": "h",
+      "text": "4. Le compte"
+     },
+     {
+      "t": "p",
+      "text": "Spinoza s'utilise sans compte. Vous pouvez en créer un, avec votre adresse e-mail, pour retrouver votre progression et votre abonnement sur vos appareils. Vous êtes responsable de l'accès à votre boîte e-mail, qui sert à vous connecter."
+     },
+     {
+      "t": "h",
+      "text": "5. Abonnement"
+     },
+     {
+      "t": "p",
+      "text": "Le prix, la durée et l'essai gratuit éventuel sont affichés avant le paiement. L'abonnement se renouvelle automatiquement à la fin de chaque période, au même prix, tant que vous ne l'arrêtez pas. Si un essai gratuit est proposé, il devient un abonnement payant à la fin de l'essai, sauf si vous l'arrêtez avant."
+     },
+     {
+      "t": "p",
+      "text": "Dans l'application, le paiement est prélevé par Apple sur votre compte App Store. L'abonnement doit être arrêté au moins 24 heures avant la fin de la période en cours pour ne pas être renouvelé. Sur le site, le paiement passe par Stripe."
+     },
+     {
+      "t": "h",
+      "text": "6. Arrêter l'abonnement"
+     },
+     {
+      "t": "p",
+      "text": "Acheté dans l'application : dans les réglages d'abonnement de l'App Store. Acheté sur le site : depuis la page de votre compte. L'accès reste ouvert jusqu'à la fin de la période payée."
+     },
+     {
+      "t": "h",
+      "text": "7. Rétractation et remboursement"
+     },
+     {
+      "t": "p",
+      "text": "Pour un achat sur le site, vous avez 14 jours pour vous rétracter, sans donner de raison. Écrivez à support@vikstudios.com depuis l'adresse de votre compte : nous vous remboursons par le même moyen de paiement. Un achat fait dans l'application se rembourse auprès d'Apple, selon ses propres conditions, sur reportaproblem.apple.com."
+     },
+     {
+      "t": "h",
+      "text": "8. Propriété intellectuelle"
+     },
+     {
+      "t": "p",
+      "text": "Les textes des leçons, les illustrations, le logo, la marque et le logiciel de Spinoza sont protégés et restent la propriété de Vik Studios ou de ses partenaires. Vous disposez d'un droit d'usage personnel, non exclusif et non cessible. Les citations restent celles de leurs auteurs."
+     },
+     {
+      "t": "h",
+      "text": "9. Usages interdits"
+     },
+     {
+      "t": "p",
+      "text": "Vous ne pouvez pas :"
+     },
+     {
+      "t": "li",
+      "text": "Utiliser le service à des fins illégales ou frauduleuses"
+     },
+     {
+      "t": "li",
+      "text": "Tenter d'accéder à nos systèmes ou aux comptes d'autres personnes sans autorisation"
+     },
+     {
+      "t": "li",
+      "text": "Décompiler ou désassembler l'application"
+     },
+     {
+      "t": "li",
+      "text": "Extraire le contenu du service avec des robots, des scripts ou des outils automatiques, ou le republier"
+     },
+     {
+      "t": "h",
+      "text": "10. Responsabilité"
+     },
+     {
+      "t": "p",
+      "text": "Le service est fourni sans garantie de disponibilité continue ni d'absence d'erreur. Dans la limite permise par la loi, Vik Studios ne peut être tenu responsable des dommages indirects liés à l'usage du service. Rien dans ces conditions ne limite les droits que la loi accorde aux consommateurs."
+     },
+     {
+      "t": "h",
+      "text": "11. Suspension et fin"
+     },
+     {
+      "t": "p",
+      "text": "Nous pouvons suspendre ou supprimer un compte en cas de manquement à ces conditions. Vous pouvez arrêter d'utiliser Spinoza et supprimer votre compte à tout moment, depuis l'application ou le site."
+     },
+     {
+      "t": "h",
+      "text": "12. Droit applicable"
+     },
+     {
+      "t": "p",
+      "text": "Ces conditions sont soumises au droit français. Tout litige relève des tribunaux français, sous réserve des règles impératives qui protègent les consommateurs dans leur pays de résidence. Vous pouvez aussi recourir gratuitement à un médiateur de la consommation."
+     },
+     {
+      "t": "h",
+      "text": "13. Modifications"
+     },
+     {
+      "t": "p",
+      "text": "Ces conditions peuvent évoluer. Continuer d'utiliser le service après la publication d'une nouvelle version vaut acceptation."
+     },
+     {
+      "t": "h",
+      "text": "14. Contact"
+     },
+     {
+      "t": "p",
+      "text": "Pour toute question : support@vikstudios.com"
+     },
+     {
+      "t": "p",
+      "text": "Dernière mise à jour : 23 décembre 2026"
+     }
+    ],
+    "en": [
+     {
+      "t": "h",
+      "text": "1. Acceptance"
+     },
+     {
+      "t": "p",
+      "text": "By downloading or using Spinoza (the app and the website spinoza-app.com), you accept these terms. If you do not accept them, please do not use the service."
+     },
+     {
+      "t": "h",
+      "text": "2. The service"
+     },
+     {
+      "t": "p",
+      "text": "Spinoza is an app and a website for discovering philosophy, published by Vik Studios SAS (Paris, France). Part of it is free. The Premium subscription opens all the lessons, the games and the quotations without limit."
+     },
+     {
+      "t": "h",
+      "text": "3. The texts"
+     },
+     {
+      "t": "p",
+      "text": "Quotations are given with their source; \"D'après\" marks an adapted or shortened translation. The lessons are written for Spinoza: they present one reading, and an objection. They are meant for discovery and do not replace the works themselves, teaching or professional advice."
+     },
+     {
+      "t": "h",
+      "text": "4. The account"
+     },
+     {
+      "t": "p",
+      "text": "Spinoza can be used without an account. You can create one, with your email address, to find your progress and your subscription on your devices. You are responsible for access to your mailbox, which is used to sign in."
+     },
+     {
+      "t": "h",
+      "text": "5. Subscription"
+     },
+     {
+      "t": "p",
+      "text": "The price, the duration and any free trial are shown before payment. The subscription renews automatically at the end of each period, at the same price, until you cancel it. If a free trial is offered, it becomes a paid subscription at the end of the trial unless you cancel before."
+     },
+     {
+      "t": "p",
+      "text": "In the app, payment is charged by Apple to your App Store account. The subscription must be cancelled at least 24 hours before the end of the current period to avoid renewal. On the website, payment goes through Stripe."
+     },
+     {
+      "t": "h",
+      "text": "6. Cancelling"
+     },
+     {
+      "t": "p",
+      "text": "Bought in the app: in the App Store subscription settings. Bought on the website: from your account page. Access stays open until the end of the paid period."
+     },
+     {
+      "t": "h",
+      "text": "7. Withdrawal and refunds"
+     },
+     {
+      "t": "p",
+      "text": "For a purchase on the website, you have 14 days to withdraw, without giving a reason. Write to support@vikstudios.com from the address of your account: we refund you through the same means of payment. A purchase made in the app is refunded by Apple, under its own terms, at reportaproblem.apple.com."
+     },
+     {
+      "t": "h",
+      "text": "8. Intellectual property"
+     },
+     {
+      "t": "p",
+      "text": "The lesson texts, the illustrations, the logo, the brand and the software of Spinoza are protected and remain the property of Vik Studios or its partners. You have a personal, non-exclusive and non-transferable right of use. Quotations remain those of their authors."
+     },
+     {
+      "t": "h",
+      "text": "9. Prohibited uses"
+     },
+     {
+      "t": "p",
+      "text": "You may not:"
+     },
+     {
+      "t": "li",
+      "text": "Use the service for illegal or fraudulent purposes"
+     },
+     {
+      "t": "li",
+      "text": "Attempt to access our systems or other people's accounts without authorization"
+     },
+     {
+      "t": "li",
+      "text": "Decompile or disassemble the app"
+     },
+     {
+      "t": "li",
+      "text": "Extract the content of the service with robots, scripts or automated tools, or republish it"
+     },
+     {
+      "t": "h",
+      "text": "10. Liability"
+     },
+     {
+      "t": "p",
+      "text": "The service is provided without any guarantee of continuous availability or absence of errors. To the extent permitted by law, Vik Studios cannot be held liable for indirect damage linked to the use of the service. Nothing in these terms limits the rights the law grants to consumers."
+     },
+     {
+      "t": "h",
+      "text": "11. Suspension and termination"
+     },
+     {
+      "t": "p",
+      "text": "We may suspend or delete an account in the event of a breach of these terms. You can stop using Spinoza and delete your account at any time, from the app or the website."
+     },
+     {
+      "t": "h",
+      "text": "12. Governing law"
+     },
+     {
+      "t": "p",
+      "text": "These terms are governed by French law. Any dispute falls within the jurisdiction of the French courts, subject to the mandatory rules that protect consumers in their country of residence. You can also turn to a consumer mediator free of charge."
+     },
+     {
+      "t": "h",
+      "text": "13. Changes"
+     },
+     {
+      "t": "p",
+      "text": "These terms may change. Continuing to use the service after a new version is published constitutes acceptance."
+     },
+     {
+      "t": "h",
+      "text": "14. Contact"
+     },
+     {
+      "t": "p",
+      "text": "For any question: support@vikstudios.com"
+     },
+     {
+      "t": "p",
+      "text": "Last updated: 23 December 2026"
+     }
+    ]
+   }
+  },
+  "support": {
+   "deletePath": "Profil > Réglages > Mon compte > Supprimer mon compte",
+   "deleted": [
+    "Your email address and your sign-in identifier",
+    "Your first name and your opening answers saved online",
+    "Your progress saved online: lessons, favorites, points, badges, days of activity, games and dilemmas"
+   ]
+  }
  }
 }
