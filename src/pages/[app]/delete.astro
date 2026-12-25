@@ -1,7 +1,7 @@
 ---
 /**
  * Account and data deletion page of an app (e.g. /bovary/delete), as required by Google Play.
- * For the apps that have a `support` entry in src/data/privacy.json.
+ * For the apps whose `support` entry in src/data/privacy.json has a `deletePath` (apps with an account).
  */
 import Base from '../../layouts/Base.astro';
 import policies from '../../data/privacy.json';
@@ -9,7 +9,7 @@ import { site } from '../../config';
 
 export function getStaticPaths() {
   return Object.entries(policies)
-    .filter(([, p]) => 'support' in p)
+    .filter(([, p]) => 'support' in p && p.support.deletePath)
     .map(([app]) => ({ params: { app } }));
 }
 const { app } = Astro.params as { app: keyof typeof policies };

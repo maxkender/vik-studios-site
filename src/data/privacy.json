@@ -5039,5 +5039,510 @@
     "Your progress saved online: lessons, favorites, points, badges, days of activity, games and dilemmas"
    ]
   }
+ },
+ "dilectus": {
+  "name": "Dilectus",
+  "heading": "Privacy Policy",
+  "default": "en",
+  "contact": "support@vikstudios.com",
+  "languages": {
+   "en": [
+    {
+     "t": "h",
+     "text": "1. Publisher"
+    },
+    {
+     "t": "p",
+     "text": "Dilectus is an app for reading and discovering the Bible, published by Vik Studios SAS (Paris, France). Contact: support@vikstudios.com"
+    },
+    {
+     "t": "h",
+     "text": "2. In short"
+    },
+    {
+     "t": "p",
+     "text": "Dilectus has no account. What you do in the app stays on your iPhone, and we cannot read it. The app contains no advertising and no audience analytics tool."
+    },
+    {
+     "t": "h",
+     "text": "3. What stays on your iPhone"
+    },
+    {
+     "t": "p",
+     "text": "The following information is stored only on your device:"
+    },
+    {
+     "t": "li",
+     "text": "Your first name, if you give one"
+    },
+    {
+     "t": "li",
+     "text": "Your settings: language, Bible translation, appearance, daily goal, reminder time"
+    },
+    {
+     "t": "li",
+     "text": "The verses you like or save, your notes and your saved studies"
+    },
+    {
+     "t": "li",
+     "text": "Your progress: verses read, reading days and streak, reading plans, lessons, game results, points and badges"
+    },
+    {
+     "t": "p",
+     "text": "None of it is sent to us or to anyone else."
+    },
+    {
+     "t": "h",
+     "text": "4. Purchases and subscriptions"
+    },
+    {
+     "t": "p",
+     "text": "The Dilectus Pro subscription is paid through Apple, with your App Store account. Apple tells the app whether a subscription is active. We never receive your name, your email address or your card number. Apple gives us sales figures that do not identify you."
+    },
+    {
+     "t": "h",
+     "text": "5. Notifications"
+    },
+    {
+     "t": "p",
+     "text": "If you accept them, the daily reminder (the verse of the day) is prepared by the app, on your iPhone. No server is used to send it. You can turn it off in the app's settings or the iPhone's."
+    },
+    {
+     "t": "h",
+     "text": "6. Widget"
+    },
+    {
+     "t": "p",
+     "text": "The verse of the day widget shows a verse chosen on your iPhone. It sends nothing."
+    },
+    {
+     "t": "h",
+     "text": "7. What we do not do"
+    },
+    {
+     "t": "p",
+     "text": "Dilectus does not access your contacts, your photos or your location. It does not track you across other apps or websites. We do not sell any data and share none with third parties."
+    },
+    {
+     "t": "h",
+     "text": "8. Apple"
+    },
+    {
+     "t": "p",
+     "text": "Like every app, Dilectus is downloaded from the App Store. Apple may collect data on downloads, purchases and, if you have agreed to share it, on how the app is used and when it crashes. Apple processes it under its own privacy policy."
+    },
+    {
+     "t": "h",
+     "text": "9. Erasing your data"
+    },
+    {
+     "t": "p",
+     "text": "Your data lives only on your iPhone: delete the app to erase all of it. If your iPhone is backed up to iCloud or to a computer, the backup may contain a copy, which you manage in your iPhone's settings. Deleting the app does not cancel a subscription: manage it in Settings > your name > Subscriptions."
+    },
+    {
+     "t": "h",
+     "text": "10. Your rights"
+    },
+    {
+     "t": "p",
+     "text": "Under the GDPR, you can ask to see, correct or erase your data and object to its use. Since we hold none of the data stored in the app, you exercise these rights directly on your iPhone. If you write to us, we keep your email address and your message for as long as it takes to answer you. For any question: support@vikstudios.com. You can also lodge a complaint with the French data protection authority, the CNIL (cnil.fr)."
+    },
+    {
+     "t": "h",
+     "text": "11. Children"
+    },
+    {
+     "t": "p",
+     "text": "Dilectus is not intended for children under 13, and we do not collect their data."
+    },
+    {
+     "t": "h",
+     "text": "12. Changes"
+    },
+    {
+     "t": "p",
+     "text": "This policy may change, for example if the app later offers an account or new services. The date of the last update is shown below. If a change is significant, we will tell you in the app."
+    },
+    {
+     "t": "h",
+     "text": "13. Contact"
+    },
+    {
+     "t": "p",
+     "text": "For any question: support@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "Last updated: 25 December 2026"
+    }
+   ],
+   "fr": [
+    {
+     "t": "h",
+     "text": "1. Éditeur"
+    },
+    {
+     "t": "p",
+     "text": "Dilectus est une application pour lire et découvrir la Bible, éditée par Vik Studios SAS (Paris, France). Contact : support@vikstudios.com"
+    },
+    {
+     "t": "h",
+     "text": "2. En bref"
+    },
+    {
+     "t": "p",
+     "text": "Dilectus n'a pas de compte. Ce que vous faites dans l'application reste sur votre iPhone, et nous ne pouvons pas le lire. L'application ne contient ni publicité, ni outil d'analyse d'audience."
+    },
+    {
+     "t": "h",
+     "text": "3. Ce qui reste sur votre iPhone"
+    },
+    {
+     "t": "p",
+     "text": "Les informations suivantes sont enregistrées uniquement sur votre appareil :"
+    },
+    {
+     "t": "li",
+     "text": "Votre prénom, si vous en indiquez un"
+    },
+    {
+     "t": "li",
+     "text": "Vos réglages : langue, traduction de la Bible, apparence, objectif quotidien, heure du rappel"
+    },
+    {
+     "t": "li",
+     "text": "Les versets que vous aimez ou enregistrez, vos notes et vos études enregistrées"
+    },
+    {
+     "t": "li",
+     "text": "Votre progression : versets lus, jours de lecture et série, plans de lecture, leçons, résultats des jeux, points et badges"
+    },
+    {
+     "t": "p",
+     "text": "Rien de tout cela n'est envoyé, ni à nous, ni à personne d'autre."
+    },
+    {
+     "t": "h",
+     "text": "4. Achats et abonnements"
+    },
+    {
+     "t": "p",
+     "text": "L'abonnement Dilectus Pro se paie par Apple, avec votre compte App Store. Apple indique à l'application si un abonnement est actif. Nous ne recevons jamais votre nom, votre adresse e-mail ni votre numéro de carte. Apple nous communique des chiffres de vente qui ne vous identifient pas."
+    },
+    {
+     "t": "h",
+     "text": "5. Notifications"
+    },
+    {
+     "t": "p",
+     "text": "Si vous les acceptez, le rappel quotidien (le verset du jour) est préparé par l'application, sur votre iPhone. Aucun serveur n'est utilisé pour l'envoyer. Vous pouvez le couper dans les réglages de l'application ou de l'iPhone."
+    },
+    {
+     "t": "h",
+     "text": "6. Widget"
+    },
+    {
+     "t": "p",
+     "text": "Le widget du verset du jour affiche un verset choisi sur votre iPhone. Il n'envoie rien."
+    },
+    {
+     "t": "h",
+     "text": "7. Ce que nous ne faisons pas"
+    },
+    {
+     "t": "p",
+     "text": "Dilectus n'accède ni à vos contacts, ni à vos photos, ni à votre position. L'application ne vous suit pas dans d'autres applications ou sur d'autres sites. Nous ne vendons aucune donnée et n'en partageons aucune avec des tiers."
+    },
+    {
+     "t": "h",
+     "text": "8. Apple"
+    },
+    {
+     "t": "p",
+     "text": "Comme toute application, Dilectus se télécharge sur l'App Store. Apple peut collecter des données sur les téléchargements, les achats et, si vous avez accepté de les partager, sur l'utilisation et les plantages de l'application. Apple les traite selon sa propre politique de confidentialité."
+    },
+    {
+     "t": "h",
+     "text": "9. Effacer vos données"
+    },
+    {
+     "t": "p",
+     "text": "Vos données n'existent que sur votre iPhone : supprimez l'application pour tout effacer. Si votre iPhone est sauvegardé sur iCloud ou sur un ordinateur, la sauvegarde peut en contenir une copie, que vous gérez dans les réglages de l'iPhone. Supprimer l'application n'arrête pas un abonnement : il se gère dans Réglages > votre nom > Abonnements."
+    },
+    {
+     "t": "h",
+     "text": "10. Vos droits"
+    },
+    {
+     "t": "p",
+     "text": "Conformément au RGPD, vous pouvez demander à consulter, corriger ou effacer vos données et vous opposer à leur usage. Comme nous ne détenons aucune des données enregistrées dans l'application, vous exercez ces droits directement sur votre iPhone. Si vous nous écrivez, nous conservons votre adresse e-mail et votre message le temps de vous répondre. Pour toute question : support@vikstudios.com. Vous pouvez aussi saisir la CNIL (cnil.fr)."
+    },
+    {
+     "t": "h",
+     "text": "11. Enfants"
+    },
+    {
+     "t": "p",
+     "text": "Dilectus ne s'adresse pas aux enfants de moins de 13 ans, et nous ne collectons pas leurs données."
+    },
+    {
+     "t": "h",
+     "text": "12. Modifications"
+    },
+    {
+     "t": "p",
+     "text": "Cette politique peut évoluer, par exemple si l'application propose plus tard un compte ou de nouveaux services. La date de mise à jour figure ci-dessous. En cas de changement important, nous vous en informerons dans l'application."
+    },
+    {
+     "t": "h",
+     "text": "13. Contact"
+    },
+    {
+     "t": "p",
+     "text": "Pour toute question : support@vikstudios.com"
+    },
+    {
+     "t": "p",
+     "text": "Dernière mise à jour : 25 décembre 2026"
+    }
+   ]
+  },
+  "terms": {
+   "heading": "Terms of Use",
+   "languages": {
+    "en": [
+     {
+      "t": "h",
+      "text": "1. Acceptance"
+     },
+     {
+      "t": "p",
+      "text": "By downloading or using Dilectus, you accept these terms. If you do not accept them, please do not use the app."
+     },
+     {
+      "t": "h",
+      "text": "2. The service"
+     },
+     {
+      "t": "p",
+      "text": "Dilectus is an iPhone app for reading and discovering the Bible, published by Vik Studios SAS (Paris, France). Reading the Bible in the app is free. The Dilectus Pro subscription opens all the lessons, games and reading plans."
+     },
+     {
+      "t": "h",
+      "text": "3. The texts"
+     },
+     {
+      "t": "p",
+      "text": "The Bible is given in public-domain translations (King James Version in English, Louis Segond 1910 in French). The lessons, studies, devotionals and games are written for Dilectus: they are meant for discovery and personal reading. They do not speak for any church and do not replace pastoral, medical or psychological advice."
+     },
+     {
+      "t": "h",
+      "text": "4. No account"
+     },
+     {
+      "t": "p",
+      "text": "Dilectus is used without an account. Your notes and your progress are stored on your iPhone only: they are lost if you delete the app without a backup of your iPhone, and we cannot restore them."
+     },
+     {
+      "t": "h",
+      "text": "5. Subscription"
+     },
+     {
+      "t": "p",
+      "text": "The price, the duration and any free trial are shown before payment. Payment is charged by Apple to your App Store account. The subscription renews automatically at the end of each period, at the same price, unless it is cancelled at least 24 hours before the end of the current period. If a free trial is offered, it becomes a paid subscription at the end of the trial unless you cancel before."
+     },
+     {
+      "t": "h",
+      "text": "6. Cancelling and refunds"
+     },
+     {
+      "t": "p",
+      "text": "You can cancel at any time in Settings > your name > Subscriptions. Access stays open until the end of the paid period. Purchases are processed by Apple: refund requests are handled by Apple under its own terms, at reportaproblem.apple.com."
+     },
+     {
+      "t": "h",
+      "text": "7. Intellectual property"
+     },
+     {
+      "t": "p",
+      "text": "The lesson and study texts, the illustrations, the logo, the brand and the software of Dilectus are protected and remain the property of Vik Studios or its partners. You have a personal, non-exclusive and non-transferable right of use. The public-domain Bible texts remain free for everyone."
+     },
+     {
+      "t": "h",
+      "text": "8. Prohibited uses"
+     },
+     {
+      "t": "p",
+      "text": "You may not:"
+     },
+     {
+      "t": "li",
+      "text": "Use the app for illegal or fraudulent purposes"
+     },
+     {
+      "t": "li",
+      "text": "Decompile or disassemble the app"
+     },
+     {
+      "t": "li",
+      "text": "Extract the content written for Dilectus with robots, scripts or automated tools, or republish it"
+     },
+     {
+      "t": "h",
+      "text": "9. Liability"
+     },
+     {
+      "t": "p",
+      "text": "The app is provided without any guarantee of continuous availability or absence of errors. To the extent permitted by law, Vik Studios cannot be held liable for indirect damage linked to the use of the app. Nothing in these terms limits the rights the law grants to consumers."
+     },
+     {
+      "t": "h",
+      "text": "10. Governing law"
+     },
+     {
+      "t": "p",
+      "text": "These terms are governed by French law. Any dispute falls within the jurisdiction of the French courts, subject to the mandatory rules that protect consumers in their country of residence. You can also turn to a consumer mediator free of charge."
+     },
+     {
+      "t": "h",
+      "text": "11. Changes"
+     },
+     {
+      "t": "p",
+      "text": "These terms may change. Continuing to use the app after a new version is published constitutes acceptance."
+     },
+     {
+      "t": "h",
+      "text": "12. Contact"
+     },
+     {
+      "t": "p",
+      "text": "For any question: support@vikstudios.com"
+     },
+     {
+      "t": "p",
+      "text": "Last updated: 25 December 2026"
+     }
+    ],
+    "fr": [
+     {
+      "t": "h",
+      "text": "1. Acceptation"
+     },
+     {
+      "t": "p",
+      "text": "En téléchargeant ou en utilisant Dilectus, vous acceptez ces conditions. Si vous ne les acceptez pas, n'utilisez pas l'application."
+     },
+     {
+      "t": "h",
+      "text": "2. Le service"
+     },
+     {
+      "t": "p",
+      "text": "Dilectus est une application iPhone pour lire et découvrir la Bible, éditée par Vik Studios SAS (Paris, France). La lecture de la Bible dans l'application est gratuite. L'abonnement Dilectus Pro ouvre toutes les leçons, les jeux et les plans de lecture."
+     },
+     {
+      "t": "h",
+      "text": "3. Les textes"
+     },
+     {
+      "t": "p",
+      "text": "La Bible est proposée dans des traductions du domaine public (King James Version en anglais, Louis Segond 1910 en français). Les leçons, les études, les méditations et les jeux sont écrits pour Dilectus : ils ont un but de découverte et de lecture personnelle. Ils ne parlent au nom d'aucune Église et ne remplacent pas un accompagnement pastoral, médical ou psychologique."
+     },
+     {
+      "t": "h",
+      "text": "4. Pas de compte"
+     },
+     {
+      "t": "p",
+      "text": "Dilectus s'utilise sans compte. Vos notes et votre progression sont enregistrées uniquement sur votre iPhone : elles sont perdues si vous supprimez l'application sans sauvegarde de votre iPhone, et nous ne pouvons pas les restaurer."
+     },
+     {
+      "t": "h",
+      "text": "5. Abonnement"
+     },
+     {
+      "t": "p",
+      "text": "Le prix, la durée et l'essai gratuit éventuel sont affichés avant le paiement. Le paiement est prélevé par Apple sur votre compte App Store. L'abonnement se renouvelle automatiquement à la fin de chaque période, au même prix, sauf s'il est arrêté au moins 24 heures avant la fin de la période en cours. Si un essai gratuit est proposé, il devient un abonnement payant à la fin de l'essai, sauf si vous l'arrêtez avant."
+     },
+     {
+      "t": "h",
+      "text": "6. Arrêt et remboursement"
+     },
+     {
+      "t": "p",
+      "text": "Vous pouvez arrêter l'abonnement à tout moment dans Réglages > votre nom > Abonnements. L'accès reste ouvert jusqu'à la fin de la période payée. Les achats sont traités par Apple : les demandes de remboursement sont gérées par Apple, selon ses propres conditions, sur reportaproblem.apple.com."
+     },
+     {
+      "t": "h",
+      "text": "7. Propriété intellectuelle"
+     },
+     {
+      "t": "p",
+      "text": "Les textes des leçons et des études, les illustrations, le logo, la marque et le logiciel de Dilectus sont protégés et restent la propriété de Vik Studios ou de ses partenaires. Vous disposez d'un droit d'usage personnel, non exclusif et non cessible. Les textes bibliques du domaine public restent libres pour tous."
+     },
+     {
+      "t": "h",
+      "text": "8. Usages interdits"
+     },
+     {
+      "t": "p",
+      "text": "Vous ne pouvez pas :"
+     },
+     {
+      "t": "li",
+      "text": "Utiliser l'application à des fins illégales ou frauduleuses"
+     },
+     {
+      "t": "li",
+      "text": "Décompiler ou désassembler l'application"
+     },
+     {
+      "t": "li",
+      "text": "Extraire le contenu écrit pour Dilectus avec des robots, des scripts ou des outils automatiques, ou le republier"
+     },
+     {
+      "t": "h",
+      "text": "9. Responsabilité"
+     },
+     {
+      "t": "p",
+      "text": "L'application est fournie sans garantie de disponibilité continue ni d'absence d'erreur. Dans la limite permise par la loi, Vik Studios ne peut être tenu responsable des dommages indirects liés à l'usage de l'application. Rien dans ces conditions ne limite les droits que la loi accorde aux consommateurs."
+     },
+     {
+      "t": "h",
+      "text": "10. Droit applicable"
+     },
+     {
+      "t": "p",
+      "text": "Ces conditions sont soumises au droit français. Tout litige relève des tribunaux français, sous réserve des règles impératives qui protègent les consommateurs dans leur pays de résidence. Vous pouvez aussi recourir gratuitement à un médiateur de la consommation."
+     },
+     {
+      "t": "h",
+      "text": "11. Modifications"
+     },
+     {
+      "t": "p",
+      "text": "Ces conditions peuvent évoluer. Continuer d'utiliser l'application après la publication d'une nouvelle version vaut acceptation."
+     },
+     {
+      "t": "h",
+      "text": "12. Contact"
+     },
+     {
+      "t": "p",
+      "text": "Pour toute question : support@vikstudios.com"
+     },
+     {
+      "t": "p",
+      "text": "Dernière mise à jour : 25 décembre 2026"
+     }
+    ]
+   }
+  },
+  "support": {
+   "deletePath": "",
+   "deleted": []
+  }
  }
 }
