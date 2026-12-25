@@ -5097,7 +5097,7 @@
     },
     {
      "t": "p",
-     "text": "The Dilectus Pro subscription is paid through Apple, with your App Store account. Apple tells the app whether a subscription is active. We never receive your name, your email address or your card number. Apple gives us sales figures that do not identify you."
+     "text": "The Dilectus Pro subscription is paid through Apple, with your App Store account. Apple tells the app whether a subscription is active. We never receive your name, your email address or your card number. Apple gives us sales figures that do not identify you. To manage subscriptions, the app also sends your Dilectus purchase history and an anonymous identifier to our provider RevenueCat, based in the United States. RevenueCat receives neither your name, nor your email address, nor your card number, nor what you read or write in the app. Transfers outside the European Union are covered by the safeguards provided for by the GDPR."
     },
     {
      "t": "h",
@@ -5121,7 +5121,7 @@
     },
     {
      "t": "p",
-     "text": "Dilectus does not access your contacts, your photos or your location. It does not track you across other apps or websites. We do not sell any data and share none with third parties."
+     "text": "Dilectus does not access your contacts, your photos or your location. It does not track you across other apps or websites. We do not sell any data. Apart from the purchase information described in section 4, we share none with third parties."
     },
     {
      "t": "h",
@@ -5137,7 +5137,7 @@
     },
     {
      "t": "p",
-     "text": "Your data lives only on your iPhone: delete the app to erase all of it. If your iPhone is backed up to iCloud or to a computer, the backup may contain a copy, which you manage in your iPhone's settings. Deleting the app does not cancel a subscription: manage it in Settings > your name > Subscriptions."
+     "text": "What you do in the app lives only on your iPhone: delete the app to erase it. For your purchase history, write to support@vikstudios.com. If your iPhone is backed up to iCloud or to a computer, the backup may contain a copy, which you manage in your iPhone's settings. Deleting the app does not cancel a subscription: manage it in Settings > your name > Subscriptions."
     },
     {
      "t": "h",
@@ -5227,7 +5227,7 @@
     },
     {
      "t": "p",
-     "text": "L'abonnement Dilectus Pro se paie par Apple, avec votre compte App Store. Apple indique à l'application si un abonnement est actif. Nous ne recevons jamais votre nom, votre adresse e-mail ni votre numéro de carte. Apple nous communique des chiffres de vente qui ne vous identifient pas."
+     "text": "L'abonnement Dilectus Pro se paie par Apple, avec votre compte App Store. Apple indique à l'application si un abonnement est actif. Nous ne recevons jamais votre nom, votre adresse e-mail ni votre numéro de carte. Apple nous communique des chiffres de vente qui ne vous identifient pas. Pour gérer les abonnements, l'application transmet aussi l'historique de vos achats dans Dilectus et un identifiant anonyme à notre prestataire RevenueCat, établi aux États-Unis. RevenueCat ne reçoit ni votre nom, ni votre adresse e-mail, ni votre numéro de carte, ni ce que vous lisez ou écrivez dans l'application. Les transferts hors de l'Union européenne sont encadrés par les garanties prévues par le RGPD."
     },
     {
      "t": "h",
@@ -5251,7 +5251,7 @@
     },
     {
      "t": "p",
-     "text": "Dilectus n'accède ni à vos contacts, ni à vos photos, ni à votre position. L'application ne vous suit pas dans d'autres applications ou sur d'autres sites. Nous ne vendons aucune donnée et n'en partageons aucune avec des tiers."
+     "text": "Dilectus n'accède ni à vos contacts, ni à vos photos, ni à votre position. L'application ne vous suit pas dans d'autres applications ou sur d'autres sites. Nous ne vendons aucune donnée. En dehors des informations d'achat décrites au point 4, nous n'en partageons aucune avec des tiers."
     },
     {
      "t": "h",
@@ -5267,7 +5267,7 @@
     },
     {
      "t": "p",
-     "text": "Vos données n'existent que sur votre iPhone : supprimez l'application pour tout effacer. Si votre iPhone est sauvegardé sur iCloud ou sur un ordinateur, la sauvegarde peut en contenir une copie, que vous gérez dans les réglages de l'iPhone. Supprimer l'application n'arrête pas un abonnement : il se gère dans Réglages > votre nom > Abonnements."
+     "text": "Ce que vous faites dans l'application n'existe que sur votre iPhone : supprimez l'application pour l'effacer. Pour l'historique de vos achats, écrivez à support@vikstudios.com. Si votre iPhone est sauvegardé sur iCloud ou sur un ordinateur, la sauvegarde peut en contenir une copie, que vous gérez dans les réglages de l'iPhone. Supprimer l'application n'arrête pas un abonnement : il se gère dans Réglages > votre nom > Abonnements."
     },
     {
      "t": "h",
