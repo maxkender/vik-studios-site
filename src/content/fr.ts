@@ -3,9 +3,9 @@ import type { Content } from './en';
 const fr: Content = {
   meta: {
     home: {
-      title: "Vik Studios — Des apps pour apprendre et aller plus loin",
+      title: "Vik Studios — Des apps qui vous font grandir",
       description:
-        "Nous créons des apps pour apprendre et aller plus loin : Sophia, Artura et Bovary. Un studio indépendant à Paris.",
+        "Des apps qui vous font grandir : Sophia, Artura et Bovary. Un studio indépendant à Paris.",
     },
     apps: {
       title: 'Nos apps — Vik Studios',
@@ -35,7 +35,7 @@ const fr: Content = {
     skip: 'Aller au contenu',
   },
   home: {
-    title: "Nous créons des apps pour apprendre et aller plus loin.",
+    title: "Des apps qui vous font grandir.",
     intro: "Avec Sophia, Artura et Bovary, dix minutes sur votre téléphone suffisent pour apprendre et retenir.",
     discover: "Découvrir nos apps",
     join: "Nous rejoindre",
@@ -256,7 +256,7 @@ const fr: Content = {
     required: "Ce champ est obligatoire."
   },
   footer: {
-    tagline: "Nous créons des apps pour apprendre et aller plus loin.",
+    tagline: "Des apps qui vous font grandir.",
     rights: 'Tous droits réservés.',
     privacy: 'Confidentialité',
     top: 'Retour en haut',
