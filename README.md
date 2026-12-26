@@ -13,14 +13,11 @@ Static site built with [Astro](https://astro.build). English is the base languag
 
 ## The idea
 
-The home page opens on the three apps side by side, then shows them one at a time. Each app has three panels of its own colour: the phone stays still while you scroll, and its screen and the words change. Each `.panel` clips its own fixed stage (`clip-path` in `src/styles/global.css`, section 4), so there is no scroll script. The site itself is white and navy; colour only comes from the apps.
+The home page is the landing page: the promise, the proof, one card per app, the mission, the founders, "Join us". It opens once per visit on a splash screen (`src/components/Splash.astro`): the logo builds itself, then its blue tile becomes the hero. The movement is CSS (`src/styles/global.css`, section 4); the only script counts up the number. The site is white and navy; colour comes from the apps and the logo.
 
 ## The contact forms
 
-"Join us" (home and Careers) and "Work with us" post to `api/contact.js`, a small Vercel function that emails both founders through [Brevo](https://www.brevo.com). In Vercel > Settings > Environment Variables:
-
-- `BREVO_API_KEY`: the Brevo API key. Without it nothing is sent, and the form offers to open an email with the message already written.
-- `CONTACT_FROM`: the sender, an address verified in Brevo (default `maximilien@vikstudios.com`).
+"Join us" (home and Careers) and "Work with us" post to `api/contact.js`, a small Vercel function that stores each message in the founders' private dashboard, QG Vik (`maxkender/qg-vik`, page "Candidatures"). The key in that file is Supabase's publishable key: it can add a message, never read one. If sending fails, the form offers to open an email with the message already written.
 
 ## Run it
 
@@ -47,7 +44,7 @@ Requires Node 20+.
 | One file per page | `src/components/views/*.astro` |
 | Shared pieces (nav, footer, phone, …) | `src/components/*.astro` |
 | Styles (tokens at the top) | `src/styles/global.css` |
-| Mobile menu, keyboard on the home page | `src/scripts/main.ts` |
+| Mobile menu, count-up | `src/scripts/main.ts`, `src/scripts/home.ts` |
 | Contact forms | `src/components/ContactForm.astro`, `src/scripts/form.ts`, `api/contact.js` |
 | Logo, favicons, share image | `public/brand/`, `public/` |
 
@@ -66,7 +63,7 @@ npm run sync:apps
 1. Add its App Store id to `APPS` in `scripts/sync-app-store.mjs` and run `npm run sync:apps`.
 2. Add an entry to `src/data/apps.ts` (name, colours, Google Play link if there is one).
 3. Add its three screens and four captures to `public/screens/` and `public/shots/`, in both languages.
-4. Add its copy under `apps.items` and `home.steps` in both content files.
+4. Add its copy under `apps.items` and `home.headlines` in both content files.
 
 **Add a Google Play link** — set `play` on the app in `src/data/apps.ts`; an empty value hides the button.
 

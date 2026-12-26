@@ -2,13 +2,15 @@
    Vik Studios — global styles
    1. Tokens and base  2. Shared pieces  3. Navigation  4. Home
    5. Inner pages  6. Legal pages  7. Footer
-   The site is white and navy. Colour only ever comes from the apps.
+   The site is white and navy. Colour only comes from the apps and the logo.
    ========================================================================== */
 
 /* 1. Tokens and base ------------------------------------------------------- */
 :root {
   --navy: #00113d;
   --white: #ffffff;
+  /* The logo's blue: the hero */
+  --blue: #004dff;
   --bg: var(--white);
   --fg: var(--navy);
   --accent: var(--navy);
@@ -336,164 +338,210 @@ img {
 }
 
 /* 4. Home ------------------------------------------------------------------ */
-/* The first screen: the sentence, then the three apps standing side by side */
-.hero {
-  display: flex;
-  flex-direction: column;
-  height: calc(100svh - var(--nav));
-  min-height: 560px;
-  max-height: 1100px;
+/* The opening: the logo builds itself, then its blue tile flies at the screen and becomes the hero */
+.splash {
+  --logo: min(74vw, 900px);
+  position: fixed;
+  z-index: 60;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--white);
+  animation:
+    splash-fill 0.01s 1.95s forwards,
+    splash-end 0.2s 2s forwards;
 }
-.statement {
-  padding-block: clamp(20px, 4svh, 52px) clamp(24px, 4.6svh, 56px);
-  font-size: clamp(2.5rem, min(6.3vw, 11svh), 7.4rem);
-  line-height: 0.96;
-  letter-spacing: -0.055em;
-}
-.wall {
-  flex: 1;
-  display: flex;
-  min-height: 0;
-}
-.wall li {
-  flex: 1;
-  background: var(--c);
-  color: var(--fg);
-  transition: flex-grow 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-.wall a {
-  --pw: min(19vw, 40svh, 380px);
+/* The mark starts in the middle of the screen, then makes room for the words. It sits at 31.4% of the logo. */
+.splash__logo {
   position: relative;
-  display: block;
-  height: 100%;
+  width: var(--logo);
+  animation: make-room 0.7s 0.6s cubic-bezier(0.3, 0.8, 0.2, 1) both;
+}
+.splash__word {
+  width: 100%;
+  fill: var(--navy);
+  animation:
+    word-open 0.7s 0.6s cubic-bezier(0.3, 0.8, 0.2, 1) both,
+    word-out 0.2s 1.5s forwards;
+}
+.splash .mark {
+  position: absolute;
+  top: 50%;
+  left: 31.37%;
+  width: 12.73%;
+  margin: -6.365% 0 0 -6.365%;
+  transform-origin: 83.2% 49.8%;
+  animation: fly 0.62s 1.42s cubic-bezier(0.75, 0, 0.9, 0.6) forwards;
+}
+.splash .mark path {
+  animation: tile-in 0.55s calc(0.07s * var(--i)) cubic-bezier(0.2, 0.9, 0.25, 1.15) both;
+}
+@keyframes tile-in {
+  from {
+    opacity: 0;
+    transform: translate(-40px, 40px);
+  }
+}
+@keyframes make-room {
+  from {
+    transform: translateX(18.63%);
+  }
+}
+@keyframes word-open {
+  from {
+    clip-path: inset(0 68.6% 0 31.4%);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes word-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes fly {
+  to {
+    transform: scale(150);
+  }
+}
+@keyframes splash-fill {
+  to {
+    background: var(--blue);
+  }
+}
+@keyframes splash-end {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+.is-locked {
   overflow: hidden;
 }
-.wall a:focus-visible {
-  outline-offset: -6px;
+.is-splash :is(.hero__copy > *) {
+  animation: rise-in 0.6s calc(2.1s + var(--d, 0s)) cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
-.wall__name {
-  position: absolute;
-  top: clamp(16px, 2.4vw, 32px);
-  left: clamp(16px, 2.4vw, 32px);
-  display: grid;
-  gap: 10px;
-  font-size: clamp(1.1rem, 1.7vw, 1.6rem);
-  font-weight: 600;
-  letter-spacing: -0.03em;
+.hero__copy > :nth-child(2) {
+  --d: 0.08s;
 }
-.wall__name img {
-  width: clamp(44px, 4.4vw, 68px);
-  border-radius: 23%;
+.hero__copy > :nth-child(3) {
+  --d: 0.16s;
 }
-.wall .phone {
-  top: clamp(24px, 5svh, 56px);
-  right: clamp(16px, 3vw, 48px);
-  bottom: auto;
-  animation: rise 0.7s calc(0.08s * var(--i)) cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
-  transition: translate 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+.is-splash .hero__phone {
+  animation: phone-in 0.8s calc(1.95s + 0.09s * var(--i)) cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
-.wall .phone__screen {
-  background: var(--white);
-}
-@keyframes rise {
+@keyframes rise-in {
   from {
-    translate: 0 60%;
+    opacity: 0;
+    transform: translateY(26px);
   }
 }
-@media (hover: hover) {
-  .wall li:hover {
-    flex-grow: 1.28;
-  }
-  .wall li:hover .phone {
-    translate: 0 -10px;
-  }
-}
-@media (max-width: 760px), (max-aspect-ratio: 1) {
-  .wall a {
-    --pw: 52vw;
-  }
-  .wall__name {
-    top: 14px;
-    left: 12px;
-    gap: 8px;
-  }
-  .wall .phone {
-    top: 116px;
-    right: auto;
-    left: 12px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .wall li,
-  .wall .phone {
-    animation: none;
-    transition: none;
+@keyframes phone-in {
+  from {
+    transform: translate(-50%, 90%);
   }
 }
 
-/* One app after the other */
-/*
-   Each panel is a window onto its own fixed stage: `clip-path` also clips fixed children.
-   All the stages share one layout, so the phone looks like a single object that stays
-   put while its screen, the words and the colour are swapped at the edge of the panel.
-*/
-.panel {
-  --c: var(--white);
-  /* The phone's width; a quarter of its height always runs off the bottom of the window. */
-  --pw: min(33vw, 47svh, 520px);
+/* The promise */
+.hero {
+  --pw: clamp(180px, min(23vw, 46svh), 400px);
+  --fg: var(--white);
+  --accent: var(--white);
   position: relative;
-  height: 122svh;
-  background: var(--c);
-  color: var(--fg);
-  clip-path: inset(0);
-}
-.panel__stage {
-  position: fixed;
-  top: var(--nav);
-  left: 0;
-  right: 0;
-  height: calc(100lvh - var(--nav));
   overflow: hidden;
-  background: var(--c);
+  background: var(--blue);
+  color: var(--white);
+  text-align: center;
 }
-.panel__copy {
-  position: absolute;
-  top: 0;
-  left: max(var(--gutter), (100vw - 1520px) / 2 + var(--gutter));
-  width: 52vw;
-  max-width: 750px;
-  height: calc(100svh - var(--nav));
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: clamp(18px, 2.8svh, 30px);
-  /* From the top, so the name and the title stay put from one screen to the next */
-  padding-top: 19svh;
+.hero__copy {
+  position: relative;
+  z-index: 1;
+  padding-top: clamp(32px, 7svh, 92px);
 }
-.panel__app {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  font-size: clamp(1.4rem, 2vw, 1.9rem);
-  font-weight: 600;
-  letter-spacing: -0.03em;
-}
-.panel__app img {
-  width: clamp(52px, 5vw, 72px);
-  border-radius: 23%;
-}
-.panel__title {
-  max-width: 9.5em;
-  color: var(--accent);
-  font-size: min(7.3vw, 14.5svh, 7.4rem);
-  line-height: 0.95;
+.hero h1 {
+  max-width: 17em;
+  margin-inline: auto;
+  font-size: clamp(2.7rem, min(5.5vw, 10.4svh), 6.4rem);
+  line-height: 0.97;
   letter-spacing: -0.055em;
+}
+.hero .lede {
+  max-width: 31em;
+  margin: clamp(16px, 2.6svh, 28px) auto 0;
+}
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: clamp(20px, 3.4svh, 36px);
+}
+.hero__stage {
+  position: relative;
+  height: calc(var(--pw) * 1.62);
+  margin-top: clamp(44px, 8svh, 100px);
+}
+.hero__phone {
+  position: absolute;
+  top: calc(var(--pw) * 0.24);
+  left: calc(50% + (var(--i) - 1) * var(--pw) * 1.3);
+  transform: translate(-50%, 0) rotate(calc((var(--i) - 1) * 5deg));
+}
+.hero__phone::before {
+  content: '';
+  position: absolute;
+  top: calc(var(--pw) * 0.42);
+  left: calc(var(--pw) * -0.12);
+  width: calc(var(--pw) * 1.24);
+  aspect-ratio: 1;
+  border-radius: 10%;
+  background: var(--tile);
+  rotate: 45deg;
+}
+.hero__phone:nth-child(1) {
+  --tile: #21afff;
+}
+.hero__phone:nth-child(2) {
+  --tile: #ffbb45;
+  z-index: 1;
+  top: 0;
+}
+.hero__phone:nth-child(3) {
+  --tile: #ff5050;
+}
+.hero .phone {
+  position: relative;
+}
+.hero .phone__screen {
+  position: relative;
+}
+.hero .phone__screen img {
+  position: absolute;
+  inset: 0 0 auto;
+  opacity: 0;
+  animation: turn 15s calc(var(--n) * 5s - var(--i) * 1.6s - 15s) infinite;
+}
+.hero .phone__screen img:first-child {
+  opacity: 1;
+  z-index: -1;
+}
+@keyframes turn {
+  0%,
+  33% {
+    opacity: 1;
+  }
+  37%,
+  96% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 
 .phone {
-  position: absolute;
-  right: max(calc(var(--gutter) + 2vw), (100vw - 1520px) / 2 + var(--gutter) + 2vw);
-  bottom: calc(var(--pw) * -0.3);
   width: var(--pw);
   aspect-ratio: 640 / 1350;
   padding: calc(var(--pw) * 0.028);
@@ -501,121 +549,391 @@ img {
   background: #101014;
   box-shadow:
     inset 0 0 0 1.5px #55565c,
-    0 30px 70px -20px rgb(0 0 0 / 0.38);
+    0 30px 60px -18px rgb(0 8 40 / 0.45);
 }
 .phone__screen {
-  container-type: inline-size;
+  isolation: isolate;
   height: 100%;
   overflow: hidden;
   border-radius: calc(var(--pw) * 0.14);
-  background: #000;
+  background: var(--white);
 }
 .phone__screen > img {
   width: 100%;
 }
-/* Portrait screens: the words above, the phone below */
-@media (max-width: 760px), (max-aspect-ratio: 1) {
-  .panel {
-    --pw: min(74vw, (100svh - var(--nav) - 370px) / 1.55, 560px);
+
+/* The proof */
+.proof {
+  display: grid;
+  gap: clamp(28px, 4vw, 56px);
+  padding-block: clamp(64px, 9vw, 140px) 0;
+}
+.proof__big {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px 28px;
+}
+.proof__big b {
+  font-size: min(15.6vw, 15.4rem);
+  font-weight: 650;
+  line-height: 0.86;
+  letter-spacing: -0.07em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.proof__big span {
+  max-width: 7em;
+  line-height: 1.1;
+  font-size: clamp(1.3rem, 2.3vw, 2.2rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+.proof ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  padding-top: clamp(24px, 3vw, 40px);
+  border-top: 1px solid var(--line);
+}
+.proof li b {
+  display: block;
+  margin-bottom: 6px;
+  font-size: clamp(2.2rem, 4.2vw, 4rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+/* One card per app; the next card slides over the one before */
+.cards {
+  padding-top: var(--gap);
+}
+.cards h2 span {
+  display: block;
+}
+.cards h2 {
+  margin-bottom: clamp(32px, 5vw, 72px);
+}
+.card {
+  --pw: min(23vw, 44svh, 370px);
+  position: sticky;
+  top: calc(var(--nav) + 8px);
+  height: calc(100svh - var(--nav) - 16px);
+  min-height: 560px;
+  max-height: 900px;
+  margin: 0 clamp(8px, 1.4vw, 24px) 24px;
+  scroll-margin-top: 8px;
+}
+.card__in {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border-radius: clamp(26px, 3.4vw, 52px);
+  background: var(--c);
+  color: var(--fg);
+}
+.card__copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: clamp(16px, 2.6svh, 28px);
+  width: 48%;
+  height: 100%;
+  padding-left: clamp(28px, 5vw, 88px);
+}
+.card__app {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(1.4rem, 2vw, 1.9rem);
+}
+.card__app img {
+  width: clamp(48px, 4.6vw, 68px);
+  border-radius: 23%;
+}
+.card__title {
+  color: var(--accent);
+  font-size: clamp(2.7rem, min(5.9vw, 11svh), 6.4rem);
+  font-weight: 600;
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+.card .lede {
+  max-width: 27em;
+  font-size: clamp(1.06rem, 1.3vw, 1.3rem);
+}
+.card__rating {
+  font-weight: 500;
+}
+.card__phones .phone {
+  position: absolute;
+  top: 50%;
+  right: calc(clamp(28px, 5vw, 88px) + var(--pw) * var(--at));
+  translate: 0 calc(-50% + var(--pw) * var(--down));
+  rotate: var(--turn, 0deg);
+}
+/* Sophia: a fan */
+.card__phones .phone:nth-child(1) {
+  --at: -0.32;
+  --down: 0.42;
+  --turn: 13deg;
+}
+.card__phones .phone:nth-child(2) {
+  --at: 0.16;
+  --down: 0.2;
+  --turn: 4deg;
+}
+.card__phones .phone:nth-child(3) {
+  --at: 0.68;
+  --down: 0.12;
+  --turn: -6deg;
+}
+/* Artura: pictures hung on a wall, at different heights */
+.card--artura .phone:nth-child(1) {
+  --at: -0.28;
+  --down: -0.62;
+  --turn: 0deg;
+}
+.card--artura .phone:nth-child(2) {
+  --at: 0.82;
+  --down: 0.5;
+  --turn: 0deg;
+}
+.card--artura .phone:nth-child(3) {
+  --at: -0.28;
+  --down: 1.56;
+  --turn: 0deg;
+}
+/* Bovary: pages turning */
+.card--bovary .phone:nth-child(1) {
+  --at: -0.36;
+  --down: -0.34;
+  --turn: -9deg;
+}
+.card--bovary .phone:nth-child(2) {
+  --at: 0.14;
+  --down: 0.12;
+  --turn: -9deg;
+}
+.card--bovary .phone:nth-child(3) {
+  --at: 0.64;
+  --down: 0.58;
+  --turn: -9deg;
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .card:not(:last-child) .card__in {
+      animation: step-back linear both;
+      animation-timeline: view();
+      animation-range: exit-crossing 0% exit-crossing 100%;
+      transform-origin: 50% 0;
+    }
+    .card__phones {
+      position: absolute;
+      inset: 0;
+      animation: lift linear both;
+      animation-timeline: view();
+      animation-range: entry 10% entry 100%;
+    }
+    .mission-line span {
+      animation: light linear both;
+      animation-timeline: --mission;
+      animation-range: cover calc(24% + var(--p) * 26%) cover calc(32% + var(--p) * 26%);
+    }
+    .founders img {
+      animation: settle linear both;
+      animation-timeline: view();
+    }
   }
-  .panel__copy {
-    left: var(--gutter);
-    right: var(--gutter);
-    width: auto;
+}
+@keyframes step-back {
+  to {
+    transform: scale(0.93);
+  }
+}
+@keyframes lift {
+  from {
+    transform: translateY(34%);
+  }
+}
+@keyframes light {
+  from {
+    opacity: 0.16;
+  }
+}
+@keyframes settle {
+  from {
+    transform: scale(1.16);
+  }
+}
+
+/* The mission, lit word by word */
+.mission-line {
+  padding-block: calc(var(--gap) * 1.15);
+  view-timeline: --mission;
+}
+.mission-line p {
+  max-width: 15em;
+  font-size: clamp(2.3rem, 6.2vw, 6.6rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.052em;
+}
+
+/* The founders */
+.founders {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: min(100svh, 62vw);
+  overflow: hidden;
+  background: #0b0e17;
+  color: var(--white);
+}
+.founders img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 72% 40%;
+}
+.founders::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  inset: 40% 0 0;
+  background: linear-gradient(transparent, rgb(5 8 18 / 0.82) 70%);
+}
+.founders__copy {
+  position: relative;
+  z-index: 1;
+  padding-block: 0 clamp(36px, 5vw, 80px);
+}
+.founders h2 {
+  font-size: clamp(2.7rem, 7vw, 7rem);
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+}
+.founders .lede {
+  margin-block: 18px 28px;
+}
+
+@media (max-width: 760px), (max-aspect-ratio: 1) {
+  .hero {
+    --pw: min(52vw, 44svh);
+  }
+  .hero__stage {
+    height: calc(var(--pw) * 1.66);
+  }
+  .hero__phone {
+    left: calc(50% + (var(--i) - 1) * var(--pw) * 0.98);
+  }
+  .proof__big {
+    flex-wrap: wrap;
+  }
+  .proof__big span {
     max-width: none;
+  }
+  .proof ul {
+    grid-template-columns: 1fr 1fr;
+  }
+  .card {
+    --pw: min(62vw, 37svh, 330px);
+    min-height: 600px;
+  }
+  .card__copy {
+    width: auto;
     height: auto;
     gap: 14px;
-    padding: 22px 0 0;
+    padding: 26px 24px 0;
   }
-  .panel__app {
-    font-size: 1.25rem;
-    gap: 12px;
+  .card__title {
+    font-size: clamp(2.5rem, min(11.6vw, 7.4svh), 5.6rem);
   }
-  .panel__app img {
-    width: 44px;
+  .card .lede {
+    font-size: 1.03rem;
+    line-height: 1.4;
   }
-  .panel__title {
-    max-width: none;
-    min-height: 1.9em;
-    font-size: min(12.4vw, 5.4rem);
+  .card__rating {
+    display: none;
   }
-  .panel .lede {
-    min-height: 2.84em;
-  }
-  .panel .badges {
+  .card .badges {
     flex-wrap: nowrap;
     align-self: stretch;
     max-width: 380px;
     gap: 8px;
   }
-  .panel .badge {
+  .card .badge {
     flex: 1;
     gap: 9px;
     padding-inline: 12px;
     white-space: nowrap;
   }
-  .phone {
-    right: calc(50vw - var(--pw) / 2);
+  .card .card__phones .phone {
+    top: auto;
+    right: auto;
+    bottom: calc(var(--pw) * -0.76);
+    left: calc(50% - var(--pw) / 2 + var(--pw) * var(--at));
+    translate: 0 calc(var(--pw) * var(--down));
+  }
+  .card .phone:nth-child(1) {
+    --at: 0.84;
+    --down: 0.2;
+  }
+  .card .phone:nth-child(2) {
+    --at: -0.84;
+    --down: 0.2;
+  }
+  .card .phone:nth-child(3) {
+    --at: 0;
+    --down: 0;
+    --turn: 0deg;
+  }
+  .card--sophia .phone:nth-child(2) {
+    --turn: -8deg;
+  }
+  .card--sophia .phone:nth-child(1) {
+    --turn: 8deg;
+  }
+  .card--bovary .phone:nth-child(-n + 2) {
+    --turn: 0deg;
+  }
+  .founders {
+    min-height: 88svh;
   }
 }
-@media (min-width: 761px) and (max-aspect-ratio: 1) {
-  .panel {
-    --pw: min(60vw, (100svh - var(--nav) - 490px) / 1.81, 560px);
-  }
-}
-/* Too low for a fixed stage (a phone on its side): an ordinary page */
-@media (max-height: 480px) {
-  .panel {
-    height: auto;
-    clip-path: none;
-    overflow: hidden;
-  }
-  .panel__stage {
+/* A phone on its side, or a very low window: ordinary cards, no sliding */
+@media (max-height: 600px) {
+  .card {
     position: relative;
     top: 0;
-    height: 420px;
-  }
-  .panel__copy {
-    height: 420px;
-  }
-  .panel {
-    --pw: 200px;
-  }
-  .panel__title {
-    font-size: 3rem;
+    height: 560px;
   }
 }
-
-/* The number */
-.million {
-  overflow: hidden;
-  padding-block: clamp(64px, 9vw, 150px);
-  background: var(--navy);
-  color: var(--white);
-}
-.million__value {
-  margin-left: -0.05em;
-  font-size: min(17.9vw, 18.4rem);
-  font-weight: 650;
-  line-height: 0.86;
-  letter-spacing: -0.075em;
-  white-space: nowrap;
-}
-.million__side {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px 48px;
-  margin-top: clamp(28px, 4vw, 60px);
-}
-.million .lede {
-  max-width: 25em;
+@media (prefers-reduced-motion: reduce) {
+  .splash {
+    display: none;
+  }
+  .hero .phone__screen img {
+    animation: none;
+  }
 }
 
 /* Join us (home and Careers) */
 .join {
   padding-block: var(--gap);
+  background: #ffbb45;
+}
+.join__form {
+  align-self: start;
+  padding: clamp(22px, 3.4vw, 52px);
+  border-radius: var(--radius);
+  background: var(--white);
 }
 .join__title {
   font-size: clamp(4rem, 15vw, 15rem);
@@ -1170,6 +1488,33 @@ img {
   padding-block: clamp(56px, 7vw, 104px) 28px;
   background: var(--navy);
   color: var(--fg);
+}
+.footer__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 28px;
+}
+.footer__linkedin {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 0 26px 0 20px;
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--navy);
+  font-size: 1.15rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+.footer__linkedin:hover {
+  background: #dfe6f7;
+}
+.footer__linkedin svg {
+  width: 26px;
+  height: 26px;
 }
 .footer__tagline {
   max-width: 15em;

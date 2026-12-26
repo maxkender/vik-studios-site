@@ -12,21 +12,24 @@ interface Props {
 }
 const { locale, page, c } = Astro.props;
 const other: Locale = locale === 'en' ? 'fr' : 'en';
-const socials = Object.entries(site.socials).filter(([, url]) => url);
-const labels: Record<string, string> = { linkedin: 'LinkedIn', instagram: 'Instagram', tiktok: 'TikTok', x: 'X' };
 const year = new Date().getFullYear();
 ---
 
 <footer class="footer">
   <div class="wrap">
-    <p class="footer__tagline">{c.footer.tagline}</p>
+    <div class="footer__head">
+      <p class="footer__tagline">{c.footer.tagline}</p>
+      <a class="footer__linkedin" href={site.socials.linkedin} target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM2.9 9.9h4.2V21H2.9zM9.6 9.9h4v1.55h.06c.56-1.02 1.93-1.9 3.86-1.9 4.1 0 4.86 2.6 4.86 6V21h-4.2v-4.9c0-1.17-.02-2.68-1.66-2.68-1.67 0-1.92 1.27-1.92 2.59V21h-5z"/></svg>
+        LinkedIn
+      </a>
+    </div>
     <div class="footer__cols">
       <ul>
         <li><a href={href(locale, 'apps')}>{c.nav.apps}</a></li>
         <li><a href={href(locale, 'about')}>{c.nav.about}</a></li>
         <li><a href={href(locale, 'careers')}>{c.nav.careers}</a></li>
         <li><a href={href(locale, 'work')}>{c.nav.work}</a></li>
-        {socials.map(([name, url]) => <li><a href={url} target="_blank" rel="noopener">{labels[name]}</a></li>)}
       </ul>
       <ul>
         {apps.map((app) => <li><a href={`${href(locale, 'apps')}#${app.slug}`}>{app.name}</a></li>)}

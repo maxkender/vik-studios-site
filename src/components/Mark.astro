@@ -1,0 +1,16 @@
+---
+/** The logo's mark, in six separate tiles so that each can move. Same geometry as the full logo. */
+import { MARK_RADIUS as r } from '../data/logo';
+const tiles = [
+  ['#8B45FF', `M0 20H10V30H${r}A${r} ${r} 0 0 1 0 ${30 - r}Z`],
+  ['#8B45FF', `M${r} 0H10.05V10H0V${r}A${r} ${r} 0 0 1 ${r} 0Z`],
+  ['#21AFFF', 'M10 0H20.05V10H10Z'],
+  ['#004DFF', `M20 0H${30 - r}A${r} ${r} 0 0 1 30 ${r}V10.05H20Z`],
+  ['#FFBB45', 'M20 10H30V20.05H20Z'],
+  ['#FF5050', `M20 20H30V${30 - r}A${r} ${r} 0 0 1 ${30 - r} 30H20Z`],
+];
+---
+
+<svg class="mark" viewBox="-21.3 0 42.6 42.6" aria-hidden="true">
+  <g transform="rotate(45)">{tiles.map(([fill, d], i) => <path fill={fill} d={d} style={`--i:${i}`} />)}</g>
+</svg>

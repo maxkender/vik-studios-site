@@ -1,4 +1,4 @@
-/* The mobile menu, and the keyboard on the home page. Everything else is plain HTML and CSS. */
+/* The mobile menu. Everything else is plain HTML and CSS. */
 
 const burger = document.querySelector<HTMLButtonElement>('[data-burger]');
 const menu = document.querySelector<HTMLElement>('[data-menu]');
@@ -19,11 +19,4 @@ if (burger && menu) {
     }
   });
   matchMedia('(min-width: 941px)').addEventListener('change', () => set(false));
-}
-
-// The panels of the home page are fixed, so the browser does not scroll to a button reached with Tab.
-for (const panel of document.querySelectorAll<HTMLElement>('.panel')) {
-  panel.addEventListener('focusin', (e) => {
-    if ((e.target as HTMLElement).matches(':focus-visible')) panel.scrollIntoView({ behavior: 'instant', block: 'start' });
-  });
 }

@@ -34,55 +34,33 @@ const en = {
   },
   home: {
     title: "We make top-notch apps for personal growth and education.",
-    steps: {
-      sophia: [
-        [
-          "Get smarter every day.",
-          "One short course a day, in history, science, art or philosophy."
-        ],
-        [
-          "Ten minutes is enough.",
-          "More than 300 courses, written by professors and straight to the point."
-        ],
-        [
-          "And it sticks.",
-          "Every course ends with a quiz, so you remember what you read."
-        ]
-      ],
-      artura: [
-        [
-          "Every painting has a story.",
-          "One masterpiece a day, told in a few minutes."
-        ],
-        [
-          "Look closer.",
-          "The camera zooms in on the details that make it great."
-        ],
-        [
-          "Play to remember.",
-          "Quick games that train your eye."
-        ]
-      ],
-      bovary: [
-        [
-          "One new word a day.",
-          "Picked for your level, with its meaning and an example."
-        ],
-        [
-          "Every word has a past.",
-          "Where it comes from, and why people say it."
-        ],
-        [
-          "Yours for life.",
-          "Short quizzes, until you use it without thinking."
-        ]
-      ]
-    },
+    intro: "With Sophia, Artura and Bovary, ten minutes on your phone teach you something you keep.",
+    discover: "Discover our apps",
+    join: "Join us",
+    proofTitle: "Vik Studios in numbers",
     number: {
       value: "1,000,000",
-      text: "downloads in six months, in more than 40 countries. Two friends, €0 raised.",
-      link: "Who we are"
-    }
+      text: "downloads in six months",
+      link: "Who we are",
+    },
+    proof: [
+      ["40+", "countries"],
+      ["26", "languages"],
+      ["4.8★", "Artura on the App Store"],
+      ["4.7★", "Sophia on the App Store"],
+    ],
+    appsTitle: ["Three apps.", "One habit: learning."],
+    headlines: {
+      sophia: "Get smarter every day.",
+      artura: "Every painting has a story.",
+      bovary: "One new word a day.",
+    },
+    mission: "Your phone takes hours of your day. We make the ten minutes you are glad you spent.",
+    founders: {
+      title: "Two friends. €0 raised.",
+      text: "Maximilien and Adrien study at HEC Paris. They design, build and run every app themselves, with AI at every step.",
+      alt: "The two founders sitting on a plane wreck on a black beach near Vík, Iceland",
+    },
   },
   apps: {
     title: 'Our apps',

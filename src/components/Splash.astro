@@ -1,0 +1,41 @@
+---
+/**
+ * The opening of the site, once per visit: the logo builds itself, then its blue tile flies at the screen
+ * and becomes the hero. The movement is CSS (section 4 of global.css). A click or any key skips it.
+ */
+import Mark from './Mark.astro';
+import { LOGO_WORD_PATH } from '../data/logo';
+---
+
+<div class="splash" id="splash" aria-hidden="true">
+  <div class="splash__logo">
+    <svg class="splash__word" viewBox="6 8 1084 156"><path d={LOGO_WORD_PATH}></path></svg>
+    <Mark />
+  </div>
+</div>
+<script is:inline>
+  (() => {
+    const splash = document.getElementById('splash');
+    const root = document.documentElement;
+    let seen = location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches;
+    try {
+      seen ||= sessionStorage.getItem('splash');
+      sessionStorage.setItem('splash', '1');
+    } catch {}
+    if (seen) return splash.remove();
+    root.classList.add('is-splash');
+    const end = () => {
+      splash.remove();
+      root.classList.remove('is-locked');
+      removeEventListener('keydown', skip);
+    };
+    const skip = () => {
+      root.classList.remove('is-splash');
+      end();
+    };
+    root.classList.add('is-locked');
+    splash.addEventListener('click', skip);
+    splash.addEventListener('animationend', (e) => e.target === splash && end());
+    addEventListener('keydown', skip);
+  })();
+</script>

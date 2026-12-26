@@ -1,11 +1,10 @@
 /**
- * Receives the site's contact forms and emails them to the founders through Brevo.
- * Vercel serves this file at /api/contact. Two settings, in Vercel > Settings > Environment Variables:
- *   BREVO_API_KEY   the Brevo API key (required: without it the form offers to send an email instead)
- *   CONTACT_FROM    the sender, an address verified in Brevo (optional, default below)
+ * Receives the site's contact forms and stores them in the founders' private dashboard (QG Vik, "Candidatures").
+ * Vercel serves this file at /api/contact.
+ * The key below is Supabase's publishable key: it can only add a message (function `site_send`), never read one.
  */
-const TO = ['maximilien@vikstudios.com', 'adrien@vikstudios.com'];
-const FROM = process.env.CONTACT_FROM || 'maximilien@vikstudios.com';
+const QG = 'https://jvptwclrlxiyzahmqbbx.supabase.co';
+const KEY = 'sb_publishable_7i9X3OgwGk4ReGzOsaCRAA_Vqm0479e';
 const LIMITS = { name: 120, email: 200, link: 500, subject: 80, message: 5000 };
 
 const line = (value) => value.replace(/[\r\n]+/g, ' ');
@@ -32,27 +31,22 @@ export async function POST(request) {
   const tooLong = Object.entries(LIMITS).some(([name, max]) => data[name].length > max);
   if (!data.name || !data.message || tooLong || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) return answer(400, 'Please fill in every field.');
 
-  const key = process.env.BREVO_API_KEY;
-  if (!key) {
-    console.error('BREVO_API_KEY is not set: the message was not sent.');
-    return answer(503, 'Please write to us by email.');
-  }
-
-  const career = field('kind') === 'career';
-  const sent = await fetch('https://api.brevo.com/v3/smtp/email', {
+  const saved = await fetch(`${QG}/rest/v1/rpc/site_send`, {
     method: 'POST',
-    headers: { 'api-key': key, 'content-type': 'application/json', accept: 'application/json' },
+    headers: { apikey: KEY, 'content-type': 'application/json' },
     body: JSON.stringify({
-      sender: { name: 'vikstudios.com', email: FROM },
-      to: TO.map((email) => ({ email })),
-      replyTo: { email: data.email, name: line(data.name) },
-      subject: line(`${career ? 'Candidature' : 'Contact'} : ${data.subject} (${data.name})`),
-      textContent: [data.message, data.link && `Lien : ${data.link}`, `${data.name}\n${data.email}`].filter(Boolean).join('\n\n'),
+      p_kind: field('kind') === 'career' ? 'career' : 'work',
+      p_locale: field('locale') === 'fr' ? 'fr' : 'en',
+      p_subject: data.subject,
+      p_name: line(data.name),
+      p_email: data.email,
+      p_link: data.link,
+      p_message: data.message,
     }),
     signal: AbortSignal.timeout(10000),
-  }).catch((error) => ({ ok: false, status: error.name }));
-  if (!sent.ok) {
-    console.error('Brevo refused the message:', sent.status);
+  }).then(async (r) => r.ok && (await r.json()) === true, () => false);
+  if (!saved) {
+    console.error('The message was not saved.');
     return answer(502, 'Please write to us by email.');
   }
   return answer(200, 'Thank you. Your message was sent.');

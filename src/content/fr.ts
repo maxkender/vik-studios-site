@@ -36,55 +36,33 @@ const fr: Content = {
   },
   home: {
     title: "Nous créons des apps pour apprendre et aller plus loin.",
-    steps: {
-      sophia: [
-        [
-          "Plus cultivé chaque jour.",
-          "Un cours par jour, en histoire, en sciences, en art ou en philosophie."
-        ],
-        [
-          "Dix minutes suffisent.",
-          "Plus de 300 cours écrits par des professeurs, qui vont droit au but."
-        ],
-        [
-          "Et ça reste.",
-          "Chaque cours se termine par un quiz, pour retenir ce qu’on a lu."
-        ]
-      ],
-      artura: [
-        [
-          "Chaque tableau a une histoire.",
-          "Un chef-d’œuvre par jour, raconté en quelques minutes."
-        ],
-        [
-          "Regardez de plus près.",
-          "La caméra zoome sur les détails qui font sa force."
-        ],
-        [
-          "Jouez pour retenir.",
-          "Des jeux rapides qui exercent l’œil."
-        ]
-      ],
-      bovary: [
-        [
-          "Un nouveau mot par jour.",
-          "Choisi pour votre niveau, avec son sens et un exemple."
-        ],
-        [
-          "Chaque mot a un passé.",
-          "D’où il vient, et pourquoi on le dit."
-        ],
-        [
-          "À vous pour la vie.",
-          "Des quiz courts, jusqu’à l’employer sans y penser."
-        ]
-      ]
-    },
+    intro: "Avec Sophia, Artura et Bovary, dix minutes sur votre téléphone suffisent pour apprendre et retenir.",
+    discover: "Découvrir nos apps",
+    join: "Nous rejoindre",
+    proofTitle: "Vik Studios en chiffres",
     number: {
-      value: "1 000 000",
-      text: "de téléchargements en six mois, dans plus de 40 pays. Deux amis, 0 € levés.",
-      link: "Qui sommes-nous"
-    }
+      value: "1 000 000",
+      text: "de téléchargements en six mois",
+      link: "Qui sommes-nous",
+    },
+    proof: [
+      ["40+", "pays"],
+      ["26", "langues"],
+      ["4,8★", "Artura sur l’App Store"],
+      ["4,7★", "Sophia sur l’App Store"],
+    ],
+    appsTitle: ["Trois apps.", "Une habitude : apprendre."],
+    headlines: {
+      sophia: "Plus cultivé chaque jour.",
+      artura: "Chaque tableau a une histoire.",
+      bovary: "Un nouveau mot par jour.",
+    },
+    mission: "Votre téléphone prend des heures de votre journée. Nous créons les dix minutes que vous ne regrettez pas.",
+    founders: {
+      title: "Deux amis. 0 € levés.",
+      text: "Maximilien et Adrien étudient à HEC Paris. Ils conçoivent, développent et gèrent eux-mêmes chaque app, avec l’IA à chaque étape.",
+      alt: "Les deux fondateurs assis sur une épave d’avion, sur une plage noire près de Vík, en Islande",
+    },
   },
   apps: {
     title: 'Nos apps',
