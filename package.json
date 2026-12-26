@@ -20,7 +20,7 @@
     "sharp": "^0.35.5",
     "typescript": "^6.0.3"
   },
-  "description": "Website of Vik Studios, the app studio behind Sophia, Micabo and UnSwipe.",
+  "description": "Website of Vik Studios, the app studio behind Sophia, Artura and Bovary.",
   "engines": {
     "node": ">=22"
   }

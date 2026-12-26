@@ -1,0 +1,84 @@
+---
+/**
+ * The contact form: `career` (Join us, Careers) or `work` (Work with us).
+ * It posts to api/contact.js, which emails the founders. src/scripts/form.ts handles the answer.
+ */
+import { site, type Locale } from '../config';
+import type { Content } from '../content/en';
+
+interface Props {
+  kind: 'career' | 'work';
+  locale: Locale;
+  c: Content;
+}
+const { kind, locale, c } = Astro.props;
+const f = c.form;
+const career = kind === 'career';
+const choices = career
+  ? [...c.careers.roles.map((r) => ({ id: r.id, label: r.title })), { id: 'open', label: c.careers.open }]
+  : c.work.topics.map((label, i) => ({ id: `topic-${i}`, label }));
+---
+
+<form
+  class="form"
+  id="form"
+  action="/api/contact"
+  method="post"
+  novalidate
+  data-form
+  data-emails={site.emails.join(',')}
+  data-required={f.required}
+  data-invalid={f.invalidEmail}
+>
+  <input type="hidden" name="kind" value={kind} />
+  <input type="hidden" name="locale" value={locale} />
+  <p class="form__trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off" /></label></p>
+
+  <fieldset class="choices">
+    <legend>{career ? f.role : f.topic}</legend>
+    {choices.map((choice, i) => (
+      <label>
+        <input type="radio" name="subject" value={choice.label} data-choice={choice.id} checked={i === 0} />
+        <span>{choice.label}</span>
+      </label>
+    ))}
+  </fieldset>
+
+  <div class="form__pair">
+    <p class="field">
+      <label for="f-name">{f.name}</label>
+      <input id="f-name" name="name" autocomplete="name" maxlength="120" required />
+    </p>
+    <p class="field">
+      <label for="f-email">{f.email}</label>
+      <input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required />
+    </p>
+  </div>
+
+  {career && (
+    <p class="field">
+      <label for="f-link">{f.link} <small>({f.optional})</small></label>
+      <input id="f-link" name="link" inputmode="url" autocomplete="url" maxlength="500" placeholder={f.linkHelp} />
+    </p>
+  )}
+
+  <p class="field">
+    <label for="f-message">{career ? f.messageCareer : f.messageWork}</label>
+    <textarea id="f-message" name="message" rows="5" maxlength="5000" required></textarea>
+  </p>
+
+  <div class="form__end">
+    <button class="btn" type="submit" data-sending={f.sending}>{career ? f.sendCareer : f.sendWork}</button>
+    <p class="form__note">{f.privacy} <a href="/privacy">{f.privacyLink}</a></p>
+  </div>
+
+  <p class="form__error" role="alert" data-error hidden>{f.error} <a href={`mailto:${site.emails.join(',')}`}>{f.errorLink}</a></p>
+</form>
+<div class="form__done" tabindex="-1" data-done hidden>
+  <h3>{f.okTitle}</h3>
+  <p>{f.ok}</p>
+</div>
+
+<script>
+  import '../scripts/form';
+</script>

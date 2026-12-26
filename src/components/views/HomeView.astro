@@ -1,15 +1,18 @@
 ---
 /**
- * The home page is one phone. Every panel holds the same fixed stage (words on one side, the phone
- * on the other) and shows only the part of it that lies inside the panel (`clip-path` in global.css).
- * So nothing moves while you scroll: a line sweeps up the page and swaps one app for the next.
+ * Home: the three apps side by side, then one after the other, then the number, then "Join us".
+ * Each app is three panels of the same colour. Every panel holds the same fixed stage (words on one
+ * side, the phone on the other) and shows only the part of it that lies inside the panel (`clip-path`
+ * in global.css). So the phone never moves while you scroll: a line sweeps up the page and swaps its
+ * screen and the words. There is no scroll script.
  */
 import Base from '../../layouts/Base.astro';
+import Keep from '../Keep.astro';
 import Phone from '../Phone.astro';
-import HomeScreen from '../HomeScreen.astro';
 import StoreButtons from '../StoreButtons.astro';
+import ContactForm from '../ContactForm.astro';
 import { apps, storeData } from '../../data/apps';
-import { site, href, type Locale } from '../../config';
+import { href, type Locale } from '../../config';
 import { t } from '../../content';
 
 interface Props {
@@ -18,46 +21,75 @@ interface Props {
 const { locale } = Astro.props;
 const c = t(locale);
 const h = c.home;
+const j = c.careers;
+const colours = (app: (typeof apps)[number]) => `--c:${app.bg};--fg:${app.fg};--accent:${app.accent}`;
 ---
 
 <Base locale={locale} page="home" title={c.meta.home.title} description={c.meta.home.description}>
-  <section class="panel panel--hero" id="top">
-    <div class="panel__stage">
-      <div class="panel__copy">
-        <h1 class="statement">{h.title.split(/(\S+-\S+)/).map((part, i) => (i % 2 ? <span class="keep">{part}</span> : part))}</h1>
-        <p class="lede">{h.intro}</p>
-        <p><a class="btn" href={`#${apps[0].slug}`}>{h.primary}</a></p>
+  <section class="hero" id="top">
+    <h1 class="statement wrap"><Keep text={h.title} /></h1>
+    <ul class="wall">
+      {apps.map((app, i) => (
+        <li style={`${colours(app)};--i:${i}`}>
+          <a href={`#${app.slug}`}>
+            <span class="wall__name">
+              <img src={storeData(app.slug, locale).icon} alt="" width="512" height="512" decoding="async" />
+              {app.name}
+            </span>
+            <Phone><img src={`/screens/${app.slug}-${locale}-1.webp`} alt="" width="640" height="1216" decoding="async" /></Phone>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {apps.map((app, a) =>
+    h.steps[app.slug].map(([title, text], i) => (
+      <section class="panel" id={i ? `${app.slug}-${i + 1}` : app.slug} style={colours(app)}>
+        <div class="panel__stage">
+          <div class="panel__copy">
+            <p class="panel__app" aria-hidden={i ? 'true' : undefined}>
+              <img src={storeData(app.slug, locale).icon} alt="" width="512" height="512" loading="lazy" decoding="async" />
+              {app.name}
+            </p>
+            <h2 class="panel__title">{title}</h2>
+            <p class="lede">{text}</p>
+            <StoreButtons slug={app.slug} name={app.name} locale={locale} c={c} copy={i > 0} />
+          </div>
+          <Phone><img src={`/screens/${app.slug}-${locale}-${i + 1}.webp`} alt="" width="640" height="1216" loading={a + i ? 'lazy' : 'eager'} decoding="async" /></Phone>
+        </div>
+      </section>
+    ))
+  )}
+
+  <section class="million">
+    <div class="wrap">
+      <p class="million__value">{h.number.value}</p>
+      <div class="million__side">
+        <p class="lede">{h.number.text}</p>
+        <a class="btn btn--light" href={href(locale, 'about')}>{h.number.link}</a>
       </div>
-      <Phone><HomeScreen locale={locale} c={c} /></Phone>
     </div>
   </section>
 
-  {apps.map((app, i) => {
-    const item = c.apps.items[app.slug];
-    return (
-      <section class="panel" id={app.slug} style={`--c:${app.bg};--fg:${app.fg};--accent:${app.accent}`} aria-labelledby={`${app.slug}-name`}>
-        <div class="panel__stage">
-          <div class="panel__copy">
-            <h2 class="panel__app" id={`${app.slug}-name`}>
-              <img src={storeData(app.slug, locale).icon} alt="" width="512" height="512" decoding="async" />
-              {app.name}
-            </h2>
-            <p class="panel__verb">{item.verb}</p>
-            <p class="lede">{item.tagline}</p>
-            <StoreButtons slug={app.slug} name={app.name} locale={locale} c={c} />
-          </div>
-          <Phone><img src={`/screens/${app.slug}-${locale}.webp`} alt={`${app.name} — ${item.tagline}`} width="640" height="1216" loading={i < 2 ? 'eager' : 'lazy'} decoding="async" /></Phone>
-        </div>
-      </section>
-    );
-  })}
-
-  <section class="studio wrap">
-    <h2 class="display">{h.studio.title}</h2>
-    <div class="studio__side">
-      <p class="lede">{h.studio.text}</p>
-      <p><a class="btn" href={href(locale, 'about')}>{h.studio.link}</a></p>
+  <section class="join wrap" id="join">
+    <div class="join__head">
+      <h2 class="join__title"><Keep text={j.title} /></h2>
+      <p class="mission"><Keep text={j.mission} /></p>
     </div>
-    <img class="photo" src={site.photos.story.src} alt={site.photos.story.alt} loading="lazy" decoding="async" />
+    <ul class="traits">
+      {j.traits.map((trait) => <li><h3>{trait.title}</h3><p>{trait.text}</p></li>)}
+    </ul>
+    <div class="join__cols">
+      <div>
+        <h3 class="join__sub">{j.rolesTitle}</h3>
+        <ul class="rolelist">
+          {j.roles.map((role) => (
+            <li><a href={`${href(locale, 'careers')}#${role.id}`}><b>{role.title}</b><span>{role.summary}</span></a></li>
+          ))}
+        </ul>
+      </div>
+      <div><ContactForm kind="career" locale={locale} c={c} /></div>
+    </div>
   </section>
 </Base>

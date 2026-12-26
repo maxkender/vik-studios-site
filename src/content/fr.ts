@@ -5,24 +5,29 @@ const fr: Content = {
     home: {
       title: "Vik Studios — Des apps pour apprendre et aller plus loin",
       description:
-        "Nous créons des apps pour apprendre et aller plus loin : Sophia, Atala, Artura, Bovary, Micabo, Spinoza et UnSwipe. Un studio indépendant à Paris.",
+        "Nous créons des apps pour apprendre et aller plus loin : Sophia, Artura et Bovary. Un studio indépendant à Paris.",
     },
     apps: {
       title: 'Nos apps — Vik Studios',
-      description: "Sophia, Atala, Artura, Bovary, Micabo, Spinoza et UnSwipe : les apps mobiles conçues, développées et portées par Vik Studios.",
+      description: "Sophia, Artura et Bovary : les apps mobiles conçues, développées et portées par Vik Studios.",
     },
     about: {
       title: 'Qui sommes-nous — Vik Studios',
       description: 'Un petit studio d’apps parisien, autofinancé et rentable, fondé par deux étudiants d’HEC Paris.',
     },
+    careers: {
+      title: "Carrières — Vik Studios",
+      description: "Nous cherchons des gens brillants qui vivent avec l’IA : développement mobile, croissance, contenu et design chez Vik Studios.",
+    },
     work: {
       title: 'Travailler avec nous — Vik Studios',
-      description: 'Partenariats, presse et talents : comment joindre Vik Studios.',
+      description: 'Partenariat, presse ou idée : écrivez à Vik Studios.',
     },
   },
   nav: {
     apps: 'Apps',
     about: 'Qui sommes-nous',
+    careers: 'Carrières',
     work: 'Travailler avec nous',
     menu: 'Menu',
     close: 'Fermer',
@@ -31,19 +36,59 @@ const fr: Content = {
   },
   home: {
     title: "Nous créons des apps pour apprendre et aller plus loin.",
-    intro: "Touchez une app, ou faites défiler.",
-    primary: "Voir nos apps",
-    /** The widget on the phone's home screen. */
-    widget: { value: "1 000 000", unit: "téléchargements en 6 mois" },
-    studio: {
-      title: "Deux amis, sept apps, 0 € levés.",
-      text: "Nous concevons, développons et faisons grandir chaque app nous-mêmes, en 26 langues, pour des utilisateurs dans plus de 40 pays. Le studio est rentable et n’a aucun investisseur.",
-      link: "Qui sommes-nous",
+    steps: {
+      sophia: [
+        [
+          "Plus cultivé chaque jour.",
+          "Un cours par jour, en histoire, en sciences, en art ou en philosophie."
+        ],
+        [
+          "Dix minutes suffisent.",
+          "Plus de 300 cours écrits par des professeurs, qui vont droit au but."
+        ],
+        [
+          "Et ça reste.",
+          "Chaque cours se termine par un quiz, pour retenir ce qu’on a lu."
+        ]
+      ],
+      artura: [
+        [
+          "Chaque tableau a une histoire.",
+          "Un chef-d’œuvre par jour, raconté en quelques minutes."
+        ],
+        [
+          "Regardez de plus près.",
+          "La caméra zoome sur les détails qui font sa force."
+        ],
+        [
+          "Jouez pour retenir.",
+          "Des jeux rapides qui exercent l’œil."
+        ]
+      ],
+      bovary: [
+        [
+          "Un nouveau mot par jour.",
+          "Choisi pour votre niveau, avec son sens et un exemple."
+        ],
+        [
+          "Chaque mot a un passé.",
+          "D’où il vient, et pourquoi on le dit."
+        ],
+        [
+          "À vous pour la vie.",
+          "Des quiz courts, jusqu’à l’employer sans y penser."
+        ]
+      ]
     },
+    number: {
+      value: "1 000 000",
+      text: "de téléchargements en six mois, dans plus de 40 pays. Deux amis, 0 € levés.",
+      link: "Qui sommes-nous"
+    }
   },
   apps: {
     title: 'Nos apps',
-    intro: "Sept apps, chacune conçue, développée et gérée par nous.",
+    intro: "Trois apps, chacune conçue, développée et gérée par nous.",
     download: 'Télécharger dans l’',
     store: 'App Store',
     getPlay: 'Disponible sur',
@@ -51,32 +96,13 @@ const fr: Content = {
     shots: 'captures d’écran',
     items: {
       sophia: {
-        /** One word for what the app helps you do: the big word on the home page. */
-        verb: "Savoir",
         category: 'Éducation',
         tagline: 'La culture générale, dix minutes par jour.',
         description:
           'Des leçons courtes en histoire, sciences, philosophie, géopolitique ou économie. Chacune se termine par un quiz, pour retenir l’essentiel.',
         rating: "Notée 4,7★ sur l’App Store",
       },
-      micabo: {
-        verb: "Réviser",
-        category: 'Éducation · IA',
-        tagline: 'Vos cours, transformés en fiches et en cartes de révision.',
-        description:
-          'Importez un PDF, une photo du tableau ou une vidéo. Micabo rédige la fiche, crée les cartes et planifie vos révisions jusqu’au jour de l’examen.',
-        rating: "",
-      },
-      unswipe: {
-        verb: "Décrocher",
-        category: 'Productivité',
-        tagline: 'Vos réseaux sociaux, sans le défilement infini.',
-        description:
-          'UnSwipe retire les Reels, les Shorts et les fils « Pour toi » d’Instagram, TikTok, YouTube et X. Vos messages et vos abonnements, eux, ne changent pas.',
-        rating: "",
-      },
       artura: {
-        verb: "Regarder",
         category: "Éducation · Art",
         tagline: "Un chef-d’œuvre par jour, et l’histoire qui se cache derrière.",
         description:
@@ -84,27 +110,10 @@ const fr: Content = {
         rating: "Notée 4,8★ sur l’App Store",
       },
       bovary: {
-        verb: "Parler",
         category: "Éducation · Vocabulaire",
         tagline: "Enrichir son vocabulaire, un mot à la fois, en une minute par jour.",
         description:
           "Chaque jour, des mots adaptés à votre niveau, avec leur sens, leur prononciation, un exemple et leur origine. Dix thèmes, des émotions aux sciences en passant par la littérature, et de petits jeux pour les retenir.",
-        rating: "",
-      },
-      atala: {
-        verb: "Courir",
-        category: "Santé · Running",
-        tagline: "Un coach de running dans la poche.",
-        description:
-          "Donnez à Atala votre objectif, votre niveau et les jours où vous pouvez courir : il construit un plan qui s'adapte à votre vie, puis vous guide à chaque séance, avec l'allure en direct et un coach qui répond à vos questions.",
-        rating: "",
-      },
-      spinoza: {
-        verb: "Penser",
-        category: "Éducation · Philosophie",
-        tagline: "La philosophie, trois minutes à la fois.",
-        description:
-          "Des leçons courtes et illustrées sur les grands penseurs et les questions qui comptent : le bonheur, la liberté, la justice, la vérité. Des dilemmes, une pensée du jour et de petits jeux aident à retenir les idées.",
         rating: "",
       },
     },
@@ -147,34 +156,126 @@ const fr: Content = {
       items: [
         { date: "Avril 2026", text: "Sophia arrive sur l’App Store." },
         { date: "Mai 2026", text: "Lancement d’Artura." },
-        { date: "Septembre 2026", text: "Lancement de Micabo." },
-        { date: "Octobre 2026", text: "Lancement d’UnSwipe." },
-        { date: "Décembre 2026", text: "Lancement de Bovary, Atala et Spinoza. 1 000 000 de téléchargements, dans plus de 40 pays." },
+        { date: "Décembre 2026", text: "Lancement de Bovary. 1 000 000 de téléchargements, dans plus de 40 pays." },
       ],
     },
   },
   work: {
-    title: 'Travailler avec nous',
-    intro:
-      'Pour les partenariats, la presse et le recrutement, écrivez-nous directement.',
-    lanes: [
-      {
-        title: 'Partenariats',
-        text: 'Marques, écoles, créateurs et partenaires de distribution qui veulent toucher nos utilisateurs, ou proposer l’une de nos apps aux leurs.',
-      },
-      {
-        title: 'Presse',
-        text: 'Vous écrivez sur les apps grand public, les produits conçus avec l’IA ou les fondateurs étudiants ? Parlons-en.',
-      },
-      {
-        title: 'Nous rejoindre',
-        text: 'Nous aimons rencontrer des designers, des développeurs et des profils growth qui livrent. Envoyez-nous ce que vous avez construit.',
-      },
+    title: "Travailler avec nous",
+    intro: "Un partenariat, un article, une idée pour l’une de nos apps : racontez-nous. Nous lisons tous les deux chaque message.",
+    topics: [
+      "Partenariat",
+      "Presse",
+      "Autre"
     ],
-    contact: {
-      title: 'Écrivez-nous',
-      text: 'Écrivez à l’un de nous deux.',
-    },
+    careers: "Vous cherchez un poste ?",
+    careersLink: "Voir les rôles ouverts",
+    direct: "Ou écrivez-nous directement"
+  },
+  careers: {
+    title: "Rejoignez-nous",
+    mission: "Nous cherchons des gens brillants, qui vivent avec l’IA, pour embarquer avec nous dans cette mission.",
+    traits: [
+      {
+        title: "L’IA, une obsession",
+        text: "Vous l’utilisez tous les jours, vous savez en tirer le meilleur, et vous testez les nouveaux outils la semaine de leur sortie."
+      },
+      {
+        title: "La polyvalence",
+        text: "Vous excellez sur un sujet et vous êtes utile sur cinq. Produit, code, design, croissance : vous allez là où l’app a besoin de vous."
+      },
+      {
+        title: "L’autonomie",
+        text: "Vous prenez un problème et vous revenez avec quelque chose qui marche. Personne n’a besoin de vous dire quoi faire ensuite."
+      }
+    ],
+    rolesTitle: "Les rôles que nous cherchons",
+    does: "Ce que vous ferez",
+    you: "C’est pour vous si",
+    apply: "Postuler à ce rôle",
+    all: "Voir les rôles",
+    roles: [
+      {
+        id: "engineer",
+        title: "Développement mobile",
+        summary: "Construire les apps, de l’idée jusqu’au store.",
+        does: [
+          "Concevoir, développer et publier des fonctionnalités sur iOS et Android",
+          "Coder avec l’IA toute la journée, et relire ce qu’elle écrit",
+          "Garder des apps rapides, stables et agréables"
+        ],
+        you: [
+          "Vous avez déjà publié une app ou un vrai projet personnel",
+          "Vous passez d’une idée à une version qui marche en quelques jours"
+        ]
+      },
+      {
+        id: "growth",
+        title: "Croissance",
+        summary: "Amener le prochain million de personnes sur nos apps.",
+        does: [
+          "Piloter nos campagnes sur Meta, TikTok et les stores",
+          "Tester chaque semaine de nouveaux angles, prix et fiches de store",
+          "Lire les chiffres et décider ce qu’on arrête"
+        ],
+        you: [
+          "Vous êtes aussi à l’aise avec un tableur qu’avec une publicité",
+          "Vous testez dix idées avec l’IA quand les autres en testent une"
+        ]
+      },
+      {
+        id: "content",
+        title: "Création de contenu",
+        summary: "Faire des vidéos qu’on regarde jusqu’au bout.",
+        does: [
+          "Écrire, tourner et monter des vidéos courtes pour TikTok, Instagram et YouTube",
+          "Trouver les formats qui marchent, puis les décliner en plusieurs langues",
+          "Créer avec l’IA : images, voix, vidéo"
+        ],
+        you: [
+          "Vous savez ce qui fait décoller une vidéo, et vous pouvez nous en montrer une",
+          "Vous publiez souvent et vous apprenez de ce qui rate"
+        ]
+      },
+      {
+        id: "design",
+        title: "Design produit",
+        summary: "Rendre l’apprentissage aussi agréable que le scroll.",
+        does: [
+          "Concevoir des fonctionnalités entières, du parcours à la dernière animation",
+          "Prototyper avec l’IA et tester avec de vrais utilisateurs",
+          "Donner à chaque app son propre style"
+        ],
+        you: [
+          "Vous avez conçu quelque chose que des gens utilisent",
+          "Vous savez transformer votre maquette en quelque chose qui tourne"
+        ]
+      }
+    ],
+    open: "Candidature libre",
+    openText: "Rien ne vous correspond vraiment ? Dites-nous ce que vous feriez ici."
+  },
+  form: {
+    name: "Votre nom",
+    email: "Votre e-mail",
+    role: "Le rôle",
+    topic: "C’est à quel sujet ?",
+    link: "Un lien vers votre travail",
+    linkHelp: "LinkedIn, GitHub, portfolio, app, vidéo…",
+    messageCareer: "Qu’avez-vous construit avec l’IA ?",
+    messageWork: "Votre message",
+    sendCareer: "Envoyer ma candidature",
+    sendWork: "Envoyer mon message",
+    sending: "Envoi…",
+    optional: "facultatif",
+    okTitle: "Message envoyé.",
+    ok: "Merci. Maximilien ou Adrien vous répondra par e-mail.",
+    error: "Votre message n’a pas pu partir d’ici. Envoyez-le par e-mail : tout ce que vous avez écrit y est déjà.",
+    errorLink: "Ouvrir l’e-mail",
+    privacy: "Ces informations servent uniquement à vous répondre.",
+    privacyLink: "Confidentialité",
+    invalidEmail: "Indiquez une adresse e-mail valide.",
+    required: "Ce champ est obligatoire."
   },
   footer: {
     tagline: "Nous créons des apps pour apprendre et aller plus loin.",

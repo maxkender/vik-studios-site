@@ -24,6 +24,7 @@ const year = new Date().getFullYear();
       <ul>
         <li><a href={href(locale, 'apps')}>{c.nav.apps}</a></li>
         <li><a href={href(locale, 'about')}>{c.nav.about}</a></li>
+        <li><a href={href(locale, 'careers')}>{c.nav.careers}</a></li>
         <li><a href={href(locale, 'work')}>{c.nav.work}</a></li>
         {socials.map(([name, url]) => <li><a href={url} target="_blank" rel="noopener">{labels[name]}</a></li>)}
       </ul>

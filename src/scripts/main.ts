@@ -18,7 +18,7 @@ if (burger && menu) {
       burger.focus();
     }
   });
-  matchMedia('(min-width: 761px)').addEventListener('change', () => set(false));
+  matchMedia('(min-width: 941px)').addEventListener('change', () => set(false));
 }
 
 // The panels of the home page are fixed, so the browser does not scroll to a button reached with Tab.

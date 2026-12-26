@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import Keep from '../Keep.astro';
+import ContactForm from '../ContactForm.astro';
+import type { Locale } from '../../config';
+import { t } from '../../content';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const c = t(locale);
+const j = c.careers;
+---
+
+<Base locale={locale} page="careers" title={c.meta.careers.title} description={c.meta.careers.description}>
+  <section class="careers" id="top">
+    <div class="wrap">
+      <h1 class="join__title"><Keep text={j.title} /></h1>
+      <p class="mission"><Keep text={j.mission} /></p>
+      <a class="btn btn--light" href="#roles">{j.all}</a>
+    </div>
+  </section>
+
+  <ul class="traits wrap">
+    {j.traits.map((trait) => <li><h2>{trait.title}</h2><p>{trait.text}</p></li>)}
+  </ul>
+
+  <section class="roles wrap" id="roles">
+    <h2 class="heading">{j.rolesTitle}</h2>
+    {j.roles.map((role) => (
+      <details class="role" id={role.id} name="role">
+        <summary><b>{role.title}</b><span>{role.summary}</span></summary>
+        <div class="role__body">
+          <div>
+            <h3>{j.does}</h3>
+            <ul>{role.does.map((x) => <li>{x}</li>)}</ul>
+          </div>
+          <div>
+            <h3>{j.you}</h3>
+            <ul>{role.you.map((x) => <li>{x}</li>)}</ul>
+          </div>
+          <a class="btn" href="#apply" data-pick={role.id}>{j.apply}</a>
+        </div>
+      </details>
+    ))}
+  </section>
+
+  <section class="apply wrap" id="apply">
+    <div>
+      <h2 class="heading">{j.open}</h2>
+      <p class="lede">{j.openText}</p>
+    </div>
+    <div><ContactForm kind="career" locale={locale} c={c} /></div>
+  </section>
+</Base>

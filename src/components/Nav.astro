@@ -13,6 +13,7 @@ const other: Locale = locale === 'en' ? 'fr' : 'en';
 const links: { key: PageKey; label: string }[] = [
   { key: 'apps', label: c.nav.apps },
   { key: 'about', label: c.nav.about },
+  { key: 'careers', label: c.nav.careers },
   { key: 'work', label: c.nav.work },
 ];
 ---
@@ -31,7 +32,7 @@ const links: { key: PageKey; label: string }[] = [
         <span class:list={{ 'is-on': locale === 'fr' }}>FR</span>
       </a>
       <nav class="nav__links" aria-label={c.nav.menu}>
-        {links.slice(0, 2).map((l) => (
+        {links.slice(0, 3).map((l) => (
           <a class="nav__link" href={href(locale, l.key)} aria-current={page === l.key ? 'page' : undefined}>
             {l.label}
           </a>

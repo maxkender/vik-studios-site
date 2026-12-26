@@ -41,6 +41,7 @@ export const pages = {
   home: '',
   apps: 'apps/',
   about: 'about/',
+  careers: 'careers/',
   work: 'work-with-us/',
 } as const;
 export type PageKey = keyof typeof pages;

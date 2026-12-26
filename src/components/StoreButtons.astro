@@ -8,14 +8,16 @@ interface Props {
   name: string;
   locale: Locale;
   c: Content;
+  /** A repeat of buttons already on the page: visible, but skipped by the keyboard and screen readers. */
+  copy?: boolean;
 }
-const { slug, name, locale, c } = Astro.props;
+const { slug, name, locale, c, copy = false } = Astro.props;
 const store = storeData(slug, locale);
 ---
 
 {store.url && (
-  <div class="badges">
-    <a class="badge" href={store.url} target="_blank" rel="noopener" aria-label={`${name} — ${c.apps.download}${c.apps.store}`}>
+  <div class="badges" aria-hidden={copy ? 'true' : undefined}>
+    <a class="badge" href={store.url} target="_blank" rel="noopener" tabindex={copy ? -1 : undefined} aria-label={`${name} — ${c.apps.download}${c.apps.store}`}>
       <svg aria-hidden="true"><use href="#i-apple" /></svg>
       <span>
         <small>{c.apps.download}</small>
@@ -23,7 +25,7 @@ const store = storeData(slug, locale);
       </span>
     </a>
     {store.play && (
-      <a class="badge" href={store.play} target="_blank" rel="noopener" aria-label={`${name} — ${c.apps.getPlay} ${c.apps.play}`}>
+      <a class="badge" href={store.play} target="_blank" rel="noopener" tabindex={copy ? -1 : undefined} aria-label={`${name} — ${c.apps.getPlay} ${c.apps.play}`}>
         <svg aria-hidden="true"><use href="#i-play" /></svg>
         <span>
           <small>{c.apps.getPlay}</small>

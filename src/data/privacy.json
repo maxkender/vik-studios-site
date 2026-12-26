@@ -19,7 +19,7 @@
     },
     {
      "t": "li",
-     "text": "When you write to us by email: your email address, your name and the content of your message"
+     "text": "When you write to us by email or through a form on this website: your email address, your name and the content of your message"
     },
     {
      "t": "li",
@@ -123,7 +123,7 @@
     },
     {
      "t": "p",
-     "text": "Last updated: November 2026"
+     "text": "Last updated: December 2026"
     }
    ],
    "fr": [
@@ -141,7 +141,7 @@
     },
     {
      "t": "li",
-     "text": "Lorsque vous nous écrivez par e-mail : votre adresse e-mail, votre nom et le contenu de votre message"
+     "text": "Lorsque vous nous écrivez par e-mail ou via un formulaire de ce site : votre adresse e-mail, votre nom et le contenu de votre message"
     },
     {
      "t": "li",
@@ -245,7 +245,7 @@
     },
     {
      "t": "p",
-     "text": "Dernière mise à jour : novembre 2026"
+     "text": "Dernière mise à jour : décembre 2026"
     }
    ]
   }

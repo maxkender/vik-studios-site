@@ -3,24 +3,29 @@ const en = {
     home: {
       title: "Vik Studios — Top-notch apps for personal growth and education",
       description:
-        "We make top-notch apps for personal growth and education: Sophia, Atala, Artura, Bovary, Micabo, Spinoza and UnSwipe. An independent studio in Paris.",
+        "We make top-notch apps for personal growth and education: Sophia, Artura and Bovary. An independent studio in Paris.",
     },
     apps: {
       title: 'Our apps — Vik Studios',
-      description: "Sophia, Atala, Artura, Bovary, Micabo, Spinoza and UnSwipe: the mobile apps designed, built and grown by Vik Studios.",
+      description: "Sophia, Artura and Bovary: the mobile apps designed, built and grown by Vik Studios.",
     },
     about: {
       title: 'Who we are — Vik Studios',
       description: 'A small, bootstrapped and profitable app studio from Paris, founded by two HEC Paris students.',
     },
+    careers: {
+      title: "Careers — Vik Studios",
+      description: "We are looking for smart, AI-driven people: mobile engineer, growth, content and design roles at Vik Studios.",
+    },
     work: {
       title: 'Work with us — Vik Studios',
-      description: 'Partnerships, press and people who want to build with us: how to reach Vik Studios.',
+      description: 'Partnerships, press or an idea: write to Vik Studios.',
     },
   },
   nav: {
     apps: 'Apps',
     about: 'Who we are',
+    careers: 'Careers',
     work: 'Work with us',
     menu: 'Menu',
     close: 'Close',
@@ -29,19 +34,59 @@ const en = {
   },
   home: {
     title: "We make top-notch apps for personal growth and education.",
-    intro: "Tap an app to open it, or just scroll.",
-    primary: "See our apps",
-    /** The widget on the phone's home screen. */
-    widget: { value: "1,000,000", unit: "downloads in 6 months" },
-    studio: {
-      title: "Two friends, seven apps, €0 raised.",
-      text: "We design, build and grow every app ourselves, in up to 26 languages, for people in more than 40 countries. The studio is profitable and has no investors.",
-      link: "Who we are",
+    steps: {
+      sophia: [
+        [
+          "Get smarter every day.",
+          "One short course a day, in history, science, art or philosophy."
+        ],
+        [
+          "Ten minutes is enough.",
+          "More than 300 courses, written by professors and straight to the point."
+        ],
+        [
+          "And it sticks.",
+          "Every course ends with a quiz, so you remember what you read."
+        ]
+      ],
+      artura: [
+        [
+          "Every painting has a story.",
+          "One masterpiece a day, told in a few minutes."
+        ],
+        [
+          "Look closer.",
+          "The camera zooms in on the details that make it great."
+        ],
+        [
+          "Play to remember.",
+          "Quick games that train your eye."
+        ]
+      ],
+      bovary: [
+        [
+          "One new word a day.",
+          "Picked for your level, with its meaning and an example."
+        ],
+        [
+          "Every word has a past.",
+          "Where it comes from, and why people say it."
+        ],
+        [
+          "Yours for life.",
+          "Short quizzes, until you use it without thinking."
+        ]
+      ]
     },
+    number: {
+      value: "1,000,000",
+      text: "downloads in six months, in more than 40 countries. Two friends, €0 raised.",
+      link: "Who we are"
+    }
   },
   apps: {
     title: 'Our apps',
-    intro: "Seven apps, each designed, built and run in-house.",
+    intro: "Three apps, each designed, built and run in-house.",
     download: 'Download on the',
     store: 'App Store',
     getPlay: 'Get it on',
@@ -49,32 +94,13 @@ const en = {
     shots: 'screenshots',
     items: {
       sophia: {
-        /** One word for what the app helps you do: the big word on the home page. */
-        verb: "Know",
         category: 'Education',
         tagline: 'General knowledge, ten minutes a day.',
         description:
           'Short lessons in history, science, philosophy, geopolitics and economics. Each one ends with a quiz, so the essentials stay with you.',
         rating: "Rated 4.7★ on the App Store",
       },
-      micabo: {
-        verb: "Study",
-        category: 'Education · AI',
-        tagline: 'Your courses, turned into summaries and flashcards.',
-        description:
-          'Import a PDF, a photo of the whiteboard or a video. Micabo writes the summary, creates the cards and plans your revision up to exam day.',
-        rating: "",
-      },
-      unswipe: {
-        verb: "Unplug",
-        category: 'Productivity',
-        tagline: 'Your social apps, without the endless scroll.',
-        description:
-          'UnSwipe removes Reels, Shorts and For You feeds from Instagram, TikTok, YouTube and X. Your messages and the accounts you follow stay exactly as they are.',
-        rating: "",
-      },
       artura: {
-        verb: "Look",
         category: "Education · Art",
         tagline: "One masterpiece a day, and the story behind it.",
         description:
@@ -82,27 +108,10 @@ const en = {
         rating: "Rated 4.8★ on the App Store",
       },
       bovary: {
-        verb: "Speak",
         category: "Education · Vocabulary",
         tagline: "A richer vocabulary, one word at a time, in about a minute a day.",
         description:
           "Every day, words suited to your level, each with its meaning, its pronunciation, an example and its origin. Ten topics, from emotions to science and literature, and short games that make the words stick.",
-        rating: "",
-      },
-      atala: {
-        verb: "Run",
-        category: "Health · Running",
-        tagline: "A running coach in your pocket.",
-        description:
-          "Tell Atala your goal, your level and the days you can run: it builds a training plan that fits your life, then guides you through every session, with live pace guidance and a coach who answers when life gets in the way.",
-        rating: "",
-      },
-      spinoza: {
-        verb: "Think",
-        category: "Education · Philosophy",
-        tagline: "Philosophy, three minutes at a time.",
-        description:
-          "Short, illustrated lessons on the great thinkers and the questions that matter: happiness, freedom, justice, truth. Moral dilemmas, a thought of the day and quick games help the ideas stay with you.",
         rating: "",
       },
     },
@@ -145,34 +154,126 @@ const en = {
       items: [
         { date: "April 2026", text: "Sophia launches on the App Store." },
         { date: "May 2026", text: "Artura launches." },
-        { date: "September 2026", text: "Micabo launches." },
-        { date: "October 2026", text: "UnSwipe launches." },
-        { date: "December 2026", text: "Bovary, Atala and Spinoza launch. 1,000,000 downloads, in 40+ countries." },
+        { date: "December 2026", text: "Bovary launches. 1,000,000 downloads, in 40+ countries." },
       ],
     },
   },
   work: {
-    title: 'Work with us',
-    intro:
-      'For partnerships, press and hiring, write to us directly.',
-    lanes: [
-      {
-        title: 'Partnerships',
-        text: 'Brands, schools, creators and distribution partners who want to reach our users, or bring one of our apps to theirs.',
-      },
-      {
-        title: 'Press',
-        text: 'Writing about consumer apps, AI-built products or student founders? We are happy to talk.',
-      },
-      {
-        title: 'Join us',
-        text: 'We like meeting designers, engineers and growth people who ship. Send us what you have built.',
-      },
+    title: "Work with us",
+    intro: "A partnership, an article, an idea for one of our apps: tell us about it. We both read every message.",
+    topics: [
+      "Partnership",
+      "Press",
+      "Other"
     ],
-    contact: {
-      title: 'Write to us',
-      text: 'Write to either of us.',
-    },
+    careers: "Looking for a job?",
+    careersLink: "See our open roles",
+    direct: "Or write to us directly"
+  },
+  careers: {
+    title: "Join us",
+    mission: "We are looking for smart, AI-driven people to embark on this mission with us.",
+    traits: [
+      {
+        title: "Obsessed with AI",
+        text: "You use it every day, you know how to get the best out of it, and you try the new tools the week they come out."
+      },
+      {
+        title: "Versatile",
+        text: "You are great at one thing and useful at five. Product, code, design, growth: you go where the app needs you."
+      },
+      {
+        title: "Autonomous",
+        text: "You take a problem and come back with something that works. Nobody has to tell you what to do next."
+      }
+    ],
+    rolesTitle: "Roles we are looking for",
+    does: "What you will do",
+    you: "You are a fit if",
+    apply: "Apply for this role",
+    all: "See the roles",
+    roles: [
+      {
+        id: "engineer",
+        title: "Mobile Engineer",
+        summary: "Build the apps, from the first idea to the store.",
+        does: [
+          "Design, build and ship features on iOS and Android",
+          "Work with AI coding tools all day, and review what they write",
+          "Keep the apps fast, stable and pleasant to use"
+        ],
+        you: [
+          "You have already shipped an app or a serious side project",
+          "You move from an idea to a working version in days"
+        ]
+      },
+      {
+        id: "growth",
+        title: "Growth Manager",
+        summary: "Bring the next million people to our apps.",
+        does: [
+          "Run our campaigns on Meta, TikTok and the app stores",
+          "Test new angles, prices and store pages every week",
+          "Read the numbers and decide what to stop"
+        ],
+        you: [
+          "You are as comfortable with a spreadsheet as with an ad",
+          "You use AI to test ten ideas while others test one"
+        ]
+      },
+      {
+        id: "content",
+        title: "Content Creator",
+        summary: "Make videos people watch to the end.",
+        does: [
+          "Write, film and edit short videos for TikTok, Instagram and YouTube",
+          "Find the formats that work, then repeat them in several languages",
+          "Create with AI: images, voices, video"
+        ],
+        you: [
+          "You know what makes a video take off, and you can show us one",
+          "You publish often and learn from what fails"
+        ]
+      },
+      {
+        id: "design",
+        title: "Product Designer",
+        summary: "Make learning feel as good as scrolling.",
+        does: [
+          "Design whole features, from the flow to the last animation",
+          "Prototype with AI and test with real users",
+          "Give each app its own look"
+        ],
+        you: [
+          "You have designed something people use",
+          "You can turn your design into something that runs"
+        ]
+      }
+    ],
+    open: "Open application",
+    openText: "None of these is quite you? Tell us what you would do here."
+  },
+  form: {
+    name: "Your name",
+    email: "Your email",
+    role: "The role",
+    topic: "What is it about?",
+    link: "A link to your work",
+    linkHelp: "LinkedIn, GitHub, portfolio, app, video…",
+    messageCareer: "What have you built with AI?",
+    messageWork: "Your message",
+    sendCareer: "Send my application",
+    sendWork: "Send my message",
+    sending: "Sending…",
+    optional: "optional",
+    okTitle: "Message sent.",
+    ok: "Thank you. Maximilien or Adrien will answer you by email.",
+    error: "Your message could not be sent from here. Send it by email instead: everything you wrote is already in it.",
+    errorLink: "Open the email",
+    privacy: "We only use this to answer you.",
+    privacyLink: "Privacy policy",
+    invalidEmail: "Enter a valid email address.",
+    required: "This field is required."
   },
   footer: {
     tagline: "We make top-notch apps for personal growth and education.",

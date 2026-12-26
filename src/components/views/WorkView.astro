@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
-import PageHead from '../PageHead.astro';
-import { site, type Locale } from '../../config';
+import ContactForm from '../ContactForm.astro';
+import { site, href, type Locale } from '../../config';
 import { t } from '../../content';
 
 interface Props {
@@ -13,18 +13,16 @@ const w = c.work;
 ---
 
 <Base locale={locale} page="work" title={c.meta.work.title} description={c.meta.work.description}>
-  <PageHead title={w.title} intro={w.intro} />
-
-  <section class="wrap mails">
-    {site.emails.map((email) => <a href={`mailto:${email}`}>{email}</a>)}
+  <section class="work wrap" id="top">
+    <div class="work__side">
+      <h1 class="display">{w.title}</h1>
+      <p class="lede">{w.intro}</p>
+      <div class="work__more">
+        <p>{w.direct}</p>
+        {site.emails.map((email) => <a href={`mailto:${email}`}>{email}</a>)}
+      </div>
+      <p>{w.careers} <a href={href(locale, 'careers')}>{w.careersLink}</a></p>
+    </div>
+    <div><ContactForm kind="work" locale={locale} c={c} /></div>
   </section>
-
-  <ul class="wrap lanes">
-    {w.lanes.map((lane) => (
-      <li>
-        <h2>{lane.title}</h2>
-        <p>{lane.text}</p>
-      </li>
-    ))}
-  </ul>
 </Base>
