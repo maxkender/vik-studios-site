@@ -3,9 +3,9 @@ import type { Content } from './en';
 const fr: Content = {
   meta: {
     home: {
-      title: "Vik Studios — Des apps d’exception pour progresser et apprendre",
+      title: "Vik Studios — Des apps pour apprendre et aller plus loin",
       description:
-        "Nous créons des apps d’exception pour progresser et apprendre : Sophia, Atala, Artura, Bovary, Micabo, Spinoza et UnSwipe. Un studio indépendant à Paris.",
+        "Nous créons des apps pour apprendre et aller plus loin : Sophia, Atala, Artura, Bovary, Micabo, Spinoza et UnSwipe. Un studio indépendant à Paris.",
     },
     apps: {
       title: 'Nos apps — Vik Studios',
@@ -30,7 +30,7 @@ const fr: Content = {
     skip: 'Aller au contenu',
   },
   home: {
-    title: "Nous créons des apps d’exception pour progresser et apprendre.",
+    title: "Nous créons des apps pour apprendre et aller plus loin.",
     intro: "Touchez une app, ou faites défiler.",
     primary: "Voir nos apps",
     /** The widget on the phone's home screen. */
@@ -177,7 +177,7 @@ const fr: Content = {
     },
   },
   footer: {
-    tagline: "Nous créons des apps d’exception pour progresser et apprendre.",
+    tagline: "Nous créons des apps pour apprendre et aller plus loin.",
     rights: 'Tous droits réservés.',
     privacy: 'Confidentialité',
     top: 'Retour en haut',
