@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import Mark from '../components/Mark.astro';
 import { t } from '../content';
 
 const c = t('en');
@@ -8,9 +7,8 @@ const f = t('fr');
 ---
 
 <Base locale="en" title="404 — Vik Studios" description={c.notFound.text} noindex>
-  <section class="lost">
-    <Mark class="lost__mark" />
-    <h1 class="h2">{c.notFound.title}</h1>
+  <section class="lost wrap">
+    <h1 class="display">{c.notFound.title}</h1>
     <p class="lede">{c.notFound.text}</p>
     <div class="lost__links">
       <a class="btn" href="/">{c.notFound.back}</a>

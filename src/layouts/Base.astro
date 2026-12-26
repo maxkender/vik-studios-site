@@ -1,6 +1,5 @@
 ---
 import '@fontsource-variable/geist/wght.css';
-import '@fontsource-variable/geist-mono/wght.css';
 import '../styles/global.css';
 import Sprite from '../components/Sprite.astro';
 import Nav from '../components/Nav.astro';
@@ -35,7 +34,7 @@ const jsonLd = {
 ---
 
 <!doctype html>
-<html lang={locale} class="no-js">
+<html lang={locale}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -55,7 +54,7 @@ const jsonLd = {
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#F5F8FF" />
+    <meta name="theme-color" content="#FFFFFF" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={site.name} />
@@ -72,15 +71,6 @@ const jsonLd = {
     <meta name="twitter:image" content={ogImage} />
 
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
-    <script is:inline>
-      (function (d) {
-        d.classList.replace('no-js', 'js');
-        // If the main script never arrives, show everything anyway.
-        setTimeout(function () {
-          if (!d.classList.contains('is-ready')) d.classList.add('is-ready', 'is-bailed');
-        }, 6000);
-      })(document.documentElement);
-    </script>
   </head>
   <body>
     <Sprite />

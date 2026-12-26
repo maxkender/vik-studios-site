@@ -1,10 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PageHead from '../PageHead.astro';
-import StoryPhotos from '../StoryPhotos.astro';
-import Founders from '../Founders.astro';
-import CtaBand from '../CtaBand.astro';
-import type { Locale } from '../../config';
+import { site, type Locale } from '../../config';
 import { t } from '../../content';
 
 interface Props {
@@ -13,83 +10,44 @@ interface Props {
 const { locale } = Astro.props;
 const c = t(locale);
 const a = c.about;
-
-/** Lit cells of the 3×3 logo grid for each principle: one tile, a few, the mark, the full grid. */
-const glyphs: Record<string, string>[] = [
-  { '0,2': 'violet' },
-  { '0,2': 'violet', '0,0': 'violet', '1,0': 'cyan' },
-  { '0,2': 'violet', '0,0': 'violet', '1,0': 'cyan', '2,0': 'blue', '2,1': 'amber', '2,2': 'coral' },
-  { '0,2': 'violet', '0,0': 'violet', '1,0': 'cyan', '2,0': 'blue', '2,1': 'amber', '2,2': 'coral', '0,1': 'cyan', '1,1': 'blue', '1,2': 'amber' },
-];
-const cells = [0, 1, 2].flatMap((y) => [0, 1, 2].map((x) => `${x},${y}`));
 ---
 
 <Base locale={locale} page="about" title={c.meta.about.title} description={c.meta.about.description}>
-  <PageHead label={a.label} title={a.title} intro={a.intro} />
+  <PageHead title={a.title} intro={a.intro} />
 
-  <section class="section section--tight">
-    <div class="wrap">
-      <StoryPhotos caption={a.photoCaption} />
+  <figure class="wrap figure">
+    <img class="photo" src={site.photos.story.src} alt={site.photos.story.alt} decoding="async" />
+    <figcaption>{a.photoCaption}</figcaption>
+  </figure>
 
-      <div class="story">
-        <h2 class="h2" data-reveal>{a.story.title}</h2>
-        <div class="story__text" data-reveal>
-          {a.story.text.map((p) => <p>{p}</p>)}
-        </div>
-      </div>
+  <section class="row wrap">
+    <h2>{a.story.title}</h2>
+    <div class="row__text">
+      {a.story.text.map((p) => <p class="lede">{p}</p>)}
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <header class="section__head" data-reveal>
-        <div>
-          <p class="label">{a.principles.label}</p>
-          <h2 class="h2">{a.principles.title}</h2>
-        </div>
-      </header>
-      <ul class="principles">
-        {a.principles.items.map((item, i) => (
-          <li class="principle" data-reveal>
-            <div class="glyph" aria-hidden="true">
-              {cells.map((cell) => (
-                <i class:list={[glyphs[i][cell] && 'is-on']} style={glyphs[i][cell] ? `--c: var(--${glyphs[i][cell]})` : undefined} />
-              ))}
-            </div>
-            <h3>{item.title}</h3>
-            <p>{item.text}</p>
-          </li>
-        ))}
-      </ul>
-    </div>
+  <section class="row wrap">
+    <h2>{a.principles.title}</h2>
+    <ul class="pairs">
+      {a.principles.items.map((item) => (
+        <li>
+          <h3>{item.title}</h3>
+          <p>{item.text}</p>
+        </li>
+      ))}
+    </ul>
   </section>
 
-  <section class="section">
-    <div class="wrap timeline">
-      <header data-reveal>
-        <p class="label">{a.timeline.label}</p>
-        <h2 class="h2">{a.timeline.title}</h2>
-      </header>
-      <ol class="timeline__list">
-        {a.timeline.items.map((item) => (
-          <li data-reveal>
-            <span class="timeline__date">{item.date}</span>
-            <p>{item.text}</p>
-          </li>
-        ))}
-      </ol>
-    </div>
+  <section class="row wrap">
+    <h2>{a.timeline.title}</h2>
+    <ol class="dates">
+      {a.timeline.items.map((item) => (
+        <li>
+          <span>{item.date}</span>
+          <p>{item.text}</p>
+        </li>
+      ))}
+    </ol>
   </section>
-
-  <section class="section">
-    <div class="wrap who">
-      <div class="who__copy" data-reveal>
-        <p class="label">{a.founders.label}</p>
-        <h2 class="h2">{a.founders.title}</h2>
-      </div>
-      <Founders role={a.founders.role} />
-    </div>
-  </section>
-
-  <CtaBand locale={locale} c={c} />
 </Base>

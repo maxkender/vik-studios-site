@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04",
+  "syncedAt": "2026-12-26",
   "apps": {
     "sophia": {
       "id": 6760919622,
@@ -47,6 +47,42 @@
       "fr": {
         "name": "Artura - Apprendre l'art",
         "url": "https://apps.apple.com/fr/app/artura-apprendre-lart/id6767235995"
+      }
+    },
+    "bovary": {
+      "id": 6839957053,
+      "icon": "/apps/bovary/icon-512.webp",
+      "en": {
+        "name": "Bovary: Learn New Words",
+        "url": "https://apps.apple.com/us/app/bovary-learn-new-words/id6839957053"
+      },
+      "fr": {
+        "name": "Bovary : apprenez des mots",
+        "url": "https://apps.apple.com/fr/app/bovary-apprenez-des-mots/id6839957053"
+      }
+    },
+    "atala": {
+      "id": 6836222539,
+      "icon": "/apps/atala/icon-512.webp",
+      "en": {
+        "name": "Atala: AI Running Coach",
+        "url": "https://apps.apple.com/us/app/atala-ai-running-coach/id6836222539"
+      },
+      "fr": {
+        "name": "Atala : Coach Running IA",
+        "url": "https://apps.apple.com/fr/app/atala-coach-running-ia/id6836222539"
+      }
+    },
+    "spinoza": {
+      "id": 6851276200,
+      "icon": "/apps/spinoza/icon-512.webp",
+      "en": {
+        "name": "Spinoza: Learn Philosophy",
+        "url": "https://apps.apple.com/us/app/spinoza-learn-philosophy/id6851276200"
+      },
+      "fr": {
+        "name": "Spinoza : Apprends la philo",
+        "url": "https://apps.apple.com/fr/app/spinoza-apprends-la-philo/id6851276200"
       }
     }
   }

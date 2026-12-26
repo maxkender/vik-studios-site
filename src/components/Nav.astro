@@ -30,14 +30,13 @@ const links: { key: PageKey; label: string }[] = [
         <span class:list={{ 'is-on': locale === 'en' }}>EN</span>
         <span class:list={{ 'is-on': locale === 'fr' }}>FR</span>
       </a>
-      <nav class="nav__pill" aria-label={c.nav.menu}>
-        {links.slice(0, 2).map((l, i) => (
+      <nav class="nav__links" aria-label={c.nav.menu}>
+        {links.slice(0, 2).map((l) => (
           <a class="nav__link" href={href(locale, l.key)} aria-current={page === l.key ? 'page' : undefined}>
             {l.label}
-            <sup aria-hidden="true">0{i + 1}</sup>
           </a>
         ))}
-        <a class="nav__cta" href={href(locale, 'work')}>{c.nav.work}</a>
+        <a class="btn btn--small" href={href(locale, 'work')} aria-current={page === 'work' ? 'page' : undefined}>{c.nav.work}</a>
       </nav>
       <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-burger>
         <span class="sr-only" data-open={c.nav.menu} data-close={c.nav.close}>{c.nav.menu}</span>

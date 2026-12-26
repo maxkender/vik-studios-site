@@ -33,26 +33,6 @@ export const site = {
   },
 };
 
-export const founders = [
-  {
-    name: 'Adrien',
-    initial: 'A',
-    school: 'HEC Paris',
-    /** Portrait, about 4:5 — e.g. '/photos/adrien.jpg'. */
-    photo: '',
-    linkedin: '',
-    color: 'violet',
-  },
-  {
-    name: 'Maximilien',
-    initial: 'M',
-    school: 'HEC Paris',
-    photo: '',
-    linkedin: '',
-    color: 'blue',
-  },
-] as const;
-
 export type Locale = 'en' | 'fr';
 export const locales: Locale[] = ['en', 'fr'];
 

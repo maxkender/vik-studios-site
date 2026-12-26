@@ -6,4 +6,3 @@ export const LOGO_MARK_TRANSFORM = 'translate(346 27.5) rotate(45) scale(3.2527)
 
 /** The mark lives on a 3×3 grid of 10-unit tiles, rotated 45°. */
 export const MARK_RADIUS = 2.2;
-export const MARK_HALF = 21.213;

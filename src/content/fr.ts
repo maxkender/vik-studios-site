@@ -3,13 +3,13 @@ import type { Content } from './en';
 const fr: Content = {
   meta: {
     home: {
-      title: 'Vik Studios — Nous créons les apps que vous aimez',
+      title: "Vik Studios — Des apps d’exception pour progresser et apprendre",
       description:
-        'Vik Studios est un petit studio d’apps parisien. Nous concevons, développons et faisons grandir des apps mobiles disponibles en 26 langues, utilisées dans plus de 40 pays.',
+        "Nous créons des apps d’exception pour progresser et apprendre : Sophia, Atala, Artura, Bovary, Micabo, Spinoza et UnSwipe. Un studio indépendant à Paris.",
     },
     apps: {
       title: 'Nos apps — Vik Studios',
-      description: 'Sophia, Micabo, UnSwipe, Artura, Bovary et Atala : les apps mobiles conçues, développées et portées par Vik Studios.',
+      description: "Sophia, Atala, Artura, Bovary, Micabo, Spinoza et UnSwipe : les apps mobiles conçues, développées et portées par Vik Studios.",
     },
     about: {
       title: 'Qui sommes-nous — Vik Studios',
@@ -30,107 +30,86 @@ const fr: Content = {
     skip: 'Aller au contenu',
   },
   home: {
-    title: ['Nous créons les apps', 'que vous aimez'],
-    intro:
-      'Vik Studios est un petit studio d’apps parisien. Nous concevons, développons et faisons grandir des apps mobiles disponibles en 26 langues, utilisées dans plus de 40 pays. Autofinancé, rentable, et ce n’est que le début.',
-    primary: 'Voir nos apps',
-    secondary: 'Travailler avec nous',
-    stats: [
-      { value: '40+', label: 'pays' },
-      { value: '26', label: 'langues' },
-      { value: '4,7★', label: 'pour Sophia' },
-      { value: '0 €', label: 'levés' },
-    ],
-    figures: {
-      label: 'En chiffres',
-      value: '1 000 000',
-      unit: 'téléchargements',
-      note: 'en 6 mois',
-      statement: 'L’un des studios d’apps à la croissance la plus rapide, entièrement autofinancé.',
-    },
-    marquee: ['Sophia', 'Micabo', 'UnSwipe', 'Plus de 40 pays', '26 langues'],
-    apps: {
-      label: 'Nos apps',
-      title: 'Nos apps',
-      cta: 'Voir toutes les apps',
-    },
-    cta: {
-      title: 'Nous contacter',
-      text: 'Partenariats, presse et recrutement.',
-      button: 'Travailler avec nous',
+    title: "Nous créons des apps d’exception pour progresser et apprendre.",
+    intro: "Touchez une app, ou faites défiler.",
+    primary: "Voir nos apps",
+    /** The widget on the phone's home screen. */
+    widget: { value: "1 000 000", unit: "téléchargements en 6 mois" },
+    studio: {
+      title: "Deux amis, sept apps, 0 € levés.",
+      text: "Nous concevons, développons et faisons grandir chaque app nous-mêmes, en 26 langues, pour des utilisateurs dans plus de 40 pays. Le studio est rentable et n’a aucun investisseur.",
+      link: "Qui sommes-nous",
     },
   },
   apps: {
-    label: 'Nos apps',
     title: 'Nos apps',
-    intro:
-      'Six apps, chacune conçue, développée et gérée par nous.',
+    intro: "Sept apps, chacune conçue, développée et gérée par nous.",
     download: 'Télécharger dans l’',
     store: 'App Store',
     getPlay: 'Disponible sur',
     play: 'Google Play',
-    soon: 'Bientôt sur l’App Store',
-    soonTag: 'Bientôt',
-    soonLead: 'Bientôt sur l’',
+    shots: 'captures d’écran',
     items: {
       sophia: {
+        /** One word for what the app helps you do: the big word on the home page. */
+        verb: "Savoir",
         category: 'Éducation',
-        line: 'La culture générale, au quotidien',
         tagline: 'La culture générale, dix minutes par jour.',
         description:
           'Des leçons courtes en histoire, sciences, philosophie, géopolitique ou économie. Chacune se termine par un quiz, pour retenir l’essentiel.',
-        features: ['Des centaines de leçons', 'Un quiz après chaque cours', 'Notée 4,7★ sur l’App Store'],
-        demo: ["Pourquoi Rome est-elle tombée ?", "C’est quoi l’indice de Gini ?", "Kant en cinq minutes", "Qui a tracé les frontières de l’Afrique ?"],
+        rating: "Notée 4,7★ sur l’App Store",
       },
       micabo: {
+        verb: "Réviser",
         category: 'Éducation · IA',
-        line: 'Réviser avec l’IA',
         tagline: 'Vos cours, transformés en fiches et en cartes de révision.',
         description:
           'Importez un PDF, une photo du tableau ou une vidéo. Micabo rédige la fiche, crée les cartes et planifie vos révisions jusqu’au jour de l’examen.',
-        features: ['Import PDF, photo, Word ou YouTube', 'Fiches et cartes générées par l’IA', 'Répétition espacée et mode examen'],
-        demo: ["biologie.pdf → 12 cartes", "tableau.jpg → fiche de révision", "cours.mp4 → plan d’examen"],
+        rating: "",
       },
       unswipe: {
+        verb: "Décrocher",
         category: 'Productivité',
-        line: 'Les réseaux, sans le scroll',
         tagline: 'Vos réseaux sociaux, sans le défilement infini.',
         description:
           'UnSwipe retire les Reels, les Shorts et les fils « Pour toi » d’Instagram, TikTok, YouTube et X. Vos messages et vos abonnements, eux, ne changent pas.',
-        features: ['Reels, Shorts et « Pour toi » masqués', 'Des réglages application par application', 'Un mode strict pour tenir dans la durée'],
-        demo: ["Reels Instagram · masqués", "« Pour toi » TikTok · masqué", "Shorts YouTube · masqués", "Messages · intacts"],
+        rating: "",
       },
       artura: {
+        verb: "Regarder",
         category: "Éducation · Art",
-        line: "Un chef-d’œuvre par jour",
         tagline: "Un chef-d’œuvre par jour, et l’histoire qui se cache derrière.",
         description:
           "Faites défiler les grands tableaux, puis laissez la caméra zoomer sur ce qui les rend grandioses : la touche, la lumière, les symboles cachés. Un petit quiz aide à tout retenir.",
-        features: ["Un nouveau chef-d’œuvre chaque jour", "Des zooms guidés dans chaque détail", "Notée 4,8★ sur l’App Store"],
-        demo: ["La Nuit étoilée · Van Gogh, 1889", "La Jeune Fille à la perle · Vermeer, v. 1665", "La Grande Vague · Hokusai, v. 1831", "Les Ménines · Velázquez, 1656"],
+        rating: "Notée 4,8★ sur l’App Store",
       },
       bovary: {
+        verb: "Parler",
         category: "Éducation · Vocabulaire",
-        line: "Vocabulaire en 1 min par jour",
         tagline: "Enrichir son vocabulaire, un mot à la fois, en une minute par jour.",
         description:
           "Chaque jour, des mots adaptés à votre niveau, avec leur sens, leur prononciation, un exemple et leur origine. Dix thèmes, des émotions aux sciences en passant par la littérature, et de petits jeux pour les retenir.",
-        features: ["Des mots adaptés à votre niveau, chaque jour", "Dix thèmes, des émotions à la littérature", "De petits jeux pour retenir les mots"],
-        demo: ["Ineffable — qu’on ne peut exprimer par des mots", "Pétrichor — l’odeur de la pluie sur la terre sèche", "Sérendipité — trouver ce qu’on ne cherchait pas", "Alcyon — un calme heureux"],
+        rating: "",
       },
       atala: {
+        verb: "Courir",
         category: "Santé · Running",
-        line: "Ton coach de running",
         tagline: "Un coach de running dans la poche.",
         description:
           "Donnez à Atala votre objectif, votre niveau et les jours où vous pouvez courir : il construit un plan qui s'adapte à votre vie, puis vous guide à chaque séance, avec l'allure en direct et un coach qui répond à vos questions.",
-        features: ["Un plan construit autour de votre objectif et de votre semaine", "L'allure guidée en direct à chaque sortie", "Un coach qui ajuste le plan à la demande"],
-        demo: ["Premier 5 km · semaine 3 sur 8", "Fractionné · 6 × 400 m à 5:10/km", "Sortie longue · 10 km en endurance", "Prédiction · 10 km en 54:30"],
+        rating: "",
+      },
+      spinoza: {
+        verb: "Penser",
+        category: "Éducation · Philosophie",
+        tagline: "La philosophie, trois minutes à la fois.",
+        description:
+          "Des leçons courtes et illustrées sur les grands penseurs et les questions qui comptent : le bonheur, la liberté, la justice, la vérité. Des dilemmes, une pensée du jour et de petits jeux aident à retenir les idées.",
+        rating: "",
       },
     },
   },
   about: {
-    label: 'Qui sommes-nous',
     title: 'Maximilien et Adrien',
     intro:
       'Vik Studios est un petit studio d’apps parisien. Nous concevons, développons et faisons grandir des apps mobiles disponibles en 26 langues, utilisées dans plus de 40 pays. Autofinancé, rentable, et ce n’est que le début.',
@@ -143,7 +122,6 @@ const fr: Content = {
       ],
     },
     principles: {
-      label: 'Notre façon de faire',
       title: 'Notre façon de travailler',
       items: [
         {
@@ -165,23 +143,17 @@ const fr: Content = {
       ],
     },
     timeline: {
-      label: 'Jusqu’ici',
       title: 'Chronologie',
       items: [
-        { date: 'Avril 2026', text: 'Sophia arrive sur l’App Store.' },
-        { date: 'Septembre 2026', text: 'Lancement de Micabo.' },
-        { date: 'Octobre 2026', text: 'Lancement d’UnSwipe.' },
-        { date: 'Aujourd’hui', text: '1 000 000 de téléchargements, dans plus de 40 pays.' },
+        { date: "Avril 2026", text: "Sophia arrive sur l’App Store." },
+        { date: "Mai 2026", text: "Lancement d’Artura." },
+        { date: "Septembre 2026", text: "Lancement de Micabo." },
+        { date: "Octobre 2026", text: "Lancement d’UnSwipe." },
+        { date: "Décembre 2026", text: "Lancement de Bovary, Atala et Spinoza. 1 000 000 de téléchargements, dans plus de 40 pays." },
       ],
-    },
-    founders: {
-      label: 'Les fondateurs',
-      title: 'Les fondateurs',
-      role: 'Co-fondateur',
     },
   },
   work: {
-    label: 'Travailler avec nous',
     title: 'Travailler avec nous',
     intro:
       'Pour les partenariats, la presse et le recrutement, écrivez-nous directement.',
@@ -202,14 +174,11 @@ const fr: Content = {
     contact: {
       title: 'Écrivez-nous',
       text: 'Écrivez à l’un de nous deux.',
-      copy: 'Copier l’adresse',
-      copied: 'Copié',
     },
   },
   footer: {
-    tagline: 'Nous créons les apps que vous aimez',
+    tagline: "Nous créons des apps d’exception pour progresser et apprendre.",
     rights: 'Tous droits réservés.',
-    developer: 'App Store',
     privacy: 'Confidentialité',
     top: 'Retour en haut',
   },

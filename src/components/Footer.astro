@@ -1,6 +1,6 @@
 ---
 import Logo from './Logo.astro';
-import { apps, storeData } from '../data/apps';
+import { apps } from '../data/apps';
 import policies from '../data/privacy.json';
 import { site, href, type Locale, type PageKey } from '../config';
 import type { Content } from '../content/en';
@@ -13,51 +13,36 @@ interface Props {
 const { locale, page, c } = Astro.props;
 const other: Locale = locale === 'en' ? 'fr' : 'en';
 const socials = Object.entries(site.socials).filter(([, url]) => url);
+const labels: Record<string, string> = { linkedin: 'LinkedIn', instagram: 'Instagram', tiktok: 'TikTok', x: 'X' };
 const year = new Date().getFullYear();
 ---
 
 <footer class="footer">
   <div class="wrap">
-    <div class="footer__top">
-      <div class="footer__brand">
-        <p class="footer__tagline">{c.footer.tagline}</p>
-        {socials.length > 0 && (
-          <div class="socials">
-            {socials.map(([name, url]) => (
-              <a href={url} target="_blank" rel="noopener" aria-label={name}>
-                <svg aria-hidden="true"><use href={`#i-${name}`} /></svg>
-              </a>
-            ))}
-          </div>
-        )}
-      </div>
-      <div class="footer__cols">
-        <ul>
-          <li><a href={href(locale, 'apps')}>{c.nav.apps}</a></li>
-          <li><a href={href(locale, 'about')}>{c.nav.about}</a></li>
-          <li><a href={href(locale, 'work')}>{c.nav.work}</a></li>
-        </ul>
-        <ul>
-          {apps.map((app) => (
-            <li>
-              {storeData(app.slug, locale).url ? <a href={storeData(app.slug, locale).url} target="_blank" rel="noopener">{app.name}</a> : <a href={`${href(locale, 'apps')}#${app.slug}`}>{app.name}</a>}
-            </li>
-          ))}
-        </ul>
-        <ul>
-          {Object.entries(policies).filter(([, p]) => !('footer' in p)).map(([slug, p]) => (
-            <li><a href={`/${slug}`}>{p.name} — {c.footer.privacy}</a></li>
-          ))}
-        </ul>
-        <ul>
-          <li><a href={site.appStoreDeveloper[locale]} target="_blank" rel="noopener">{c.footer.developer}</a></li>
-          {site.emails.map((email) => <li><a href={`mailto:${email}`}>{email}</a></li>)}
+    <p class="footer__tagline">{c.footer.tagline}</p>
+    <div class="footer__cols">
+      <ul>
+        <li><a href={href(locale, 'apps')}>{c.nav.apps}</a></li>
+        <li><a href={href(locale, 'about')}>{c.nav.about}</a></li>
+        <li><a href={href(locale, 'work')}>{c.nav.work}</a></li>
+        {socials.map(([name, url]) => <li><a href={url} target="_blank" rel="noopener">{labels[name]}</a></li>)}
+      </ul>
+      <ul>
+        {apps.map((app) => <li><a href={`${href(locale, 'apps')}#${app.slug}`}>{app.name}</a></li>)}
+      </ul>
+      <div>
+        <h2>{c.footer.privacy}</h2>
+        <ul class="footer__legal">
+          {Object.entries(policies).filter(([, p]) => !('footer' in p)).map(([slug, p]) => <li><a href={`/${slug}`}>{p.name}</a></li>)}
         </ul>
       </div>
+      <ul>
+        {site.emails.map((email) => <li><a href={`mailto:${email}`}>{email}</a></li>)}
+      </ul>
     </div>
 
     {/* The logo, as wide as the page. */}
-    <a class="footer__logo" href="#top" aria-label={c.footer.top} data-footer-logo><Logo /></a>
+    <a class="footer__logo" href="#top" aria-label={c.footer.top}><Logo /></a>
 
     <div class="footer__bottom">
       <span>© {year} {site.legalName}. {c.footer.rights}</span>

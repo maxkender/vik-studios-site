@@ -21,8 +21,7 @@ const subject = `Delete my ${entry.name} account`;
 
 <Base locale="en" title={`${entry.name} — Delete your account — Vik Studios`} description={`How to delete your ${entry.name} account and the data linked to it.`}>
   <article class="legal wrap">
-    <p class="label">Account deletion</p>
-    <h1 class="pagehead__title">{entry.name}</h1>
+    <h1 class="legal__title">{entry.name}</h1>
     <nav class="legal__tabs" aria-label={entry.name}>
       <a href={`/${app}`}>{entry.heading}</a>
       {terms && <a href={`/${app}/terms`}>{terms.heading}</a>}

@@ -34,8 +34,7 @@ const tabs = entry.terms
 
 <Base locale="en" title={`${entry.name} — ${doc.heading} — Vik Studios`} description={`${doc.heading} — ${entry.name}, Vik Studios.`}>
   <article class="legal wrap">
-    <p class="label">{doc.heading}</p>
-    <h1 class="pagehead__title">{entry.name}</h1>
+    <h1 class="legal__title">{entry.name}</h1>
     {tabs.length > 0 && (
       <nav class="legal__tabs" aria-label={entry.name}>
         {tabs.map((t) => <a href={t.href} aria-current={t.on ? 'page' : undefined}>{t.label}</a>)}

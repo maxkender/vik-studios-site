@@ -1,8 +1,8 @@
 # Vik Studios — website
 
-Website for [Vik Studios](https://vikstudios.com), the app studio behind Sophia, Micabo and UnSwipe.
+Website for [Vik Studios](https://vikstudios.com), the app studio behind Sophia, Atala, Artura, Bovary, Micabo, Spinoza and UnSwipe.
 
-Static site built with [Astro](https://astro.build). Animation uses [GSAP](https://gsap.com). English is the base language at `/`; French mirrors every page under `/fr/`.
+Static site built with [Astro](https://astro.build). English is the base language at `/`; French mirrors every page under `/fr/`.
 
 | Page | English | French |
 | --- | --- | --- |
@@ -10,6 +10,10 @@ Static site built with [Astro](https://astro.build). Animation uses [GSAP](https
 | Apps | `/apps/` | `/fr/apps/` |
 | Who we are | `/about/` | `/fr/about/` |
 | Work with us | `/work-with-us/` | `/fr/work-with-us/` |
+
+## The idea
+
+The home page is one phone. It stays still while you scroll: its screen, the words and the colour of the page change from app to app, one verb each. Each `.panel` clips its own fixed stage (`clip-path` in `src/styles/global.css`, section 4), so there is no scroll script. The site itself is white and navy; colour only comes from the apps.
 
 ## Run it
 
@@ -27,24 +31,19 @@ Requires Node 20+.
 
 | What | Where |
 | --- | --- |
-| Contact email, social links, founders, photo slots | `src/config.ts` |
-| All copy, including the headline numbers | `src/content/en.ts`, `src/content/fr.ts` |
-| App list, Google Play links, colours | `src/data/apps.ts` |
+| Contact email, social links, photo | `src/config.ts` |
+| All copy, including the verbs and the headline numbers | `src/content/en.ts`, `src/content/fr.ts` |
+| App list, Google Play links, each app's colours | `src/data/apps.ts` |
+| What the phone shows for each app (640 x 1216, top of a real screen) | `public/screens/<slug>-<locale>.webp` |
+| App Store captures of the Apps page (480 x 1040) | `public/shots/<slug>-<locale>-<1 to 4>.webp` |
 | App icons and App Store links | `src/data/app-store.json` — generated |
 | One file per page | `src/components/views/*.astro` |
-| Shared pieces (nav, footer, hero orbit, …) | `src/components/*.astro` |
+| Shared pieces (nav, footer, phone, …) | `src/components/*.astro` |
 | Styles (tokens at the top) | `src/styles/global.css` |
-| All animation (intro, hero, rolling numbers, marquee, app deck) | `src/scripts/main.ts` |
+| Mobile menu, keyboard on the home page | `src/scripts/main.ts` |
 | Logo, favicons, share image | `public/brand/`, `public/` |
 
 ## Common edits
-
-**Add the photos** — put the files in `public/photos/`, then in `src/config.ts`:
-
-- founders' portraits (about 4:5): `photo: '/photos/adrien.jpg'` on each founder;
-- the wide studio picture on "Who we are" (about 16:9): `photos.studio: '/photos/studio.jpg'`.
-
-Until a path is set, the page shows a branded panel in its place.
 
 **Change a number or a line of copy** — edit `src/content/en.ts`, then mirror it in `src/content/fr.ts`.
 
@@ -57,17 +56,18 @@ npm run sync:apps
 **Add an app**
 
 1. Add its App Store id to `APPS` in `scripts/sync-app-store.mjs` and run `npm run sync:apps`.
-2. Add an entry to `src/data/apps.ts` (name, colour, Google Play link if there is one, position around the logo).
-3. Add its copy under `apps.items` in both content files.
+2. Add an entry to `src/data/apps.ts` (name, colours, Google Play link if there is one).
+3. Add its screen and captures to `public/screens/` and `public/shots/`, in both languages.
+4. Add its copy under `apps.items` in both content files.
 
 **Add a Google Play link** — set `play` on the app in `src/data/apps.ts`; an empty value hides the button.
 
-**Add social or LinkedIn links** — fill `site.socials` and the founders' `linkedin` in `src/config.ts`; empty ones stay hidden.
+**Add social links** — fill `site.socials` in `src/config.ts`; empty ones stay hidden.
 
 ## Brand
 
 - Navy `#00113D` · violet `#8B45FF` · cyan `#21AFFF` · blue `#004DFF` · amber `#FFBB45` · coral `#FF5050`
-- Type: Geist, with Geist Mono for small labels.
+- Type: Geist.
 - `public/brand/logo.svg` and `logo-white.svg` are vector traces of the supplied JPG logo. If you have the original vector file, replace them and update the path in `src/data/logo.ts`.
 
 ## Deploy
@@ -76,5 +76,5 @@ Any static host works. On Vercel, Netlify or Cloudflare Pages: import the reposi
 
 ## Accessibility notes
 
-- With `prefers-reduced-motion`, the intro and scroll animations are switched off.
+- With `prefers-reduced-motion`, smooth scrolling and the icons' entrance are switched off.
 - Works without JavaScript: every page is server-rendered.
